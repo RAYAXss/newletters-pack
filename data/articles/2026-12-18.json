@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T00:00:00Z",
+  "categories": {
+    "ia": [
+      {
+        "title": "OpenAI dit ne pas viser \"l'auto-amélioration récursive complète\" de ses modèles",
+        "summary": "OpenAI précise sa position sur l'auto-amélioration de ses IA, tandis qu'Anthropic est accusé d'\"hypocrisie\" sur ce même sujet.",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26.amp",
+        "published": "2026-12-15",
+        "tag": "recherche"
+      },
+      {
+        "title": "Anthropic pousse pour une loi imposant des contrôleurs de sécurité indépendants aux géants de l'IA",
+        "summary": "Anthropic plaide pour une régulation obligeant les grandes entreprises d'IA à se soumettre à des \"safety watchdogs\" externes.",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp",
+        "published": "2026-12-16",
+        "tag": "business"
+      },
+      {
+        "title": "Bernie Sanders soutient une action en justice de quatre États contre l'IA",
+        "summary": "Le sénateur affirme que les \"oligarques de la tech\" ne peuvent pas s'autoréguler sur l'IA.",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp",
+        "published": "2026-12-16",
+        "tag": "business"
+      },
+      {
+        "title": "Nvidia, Microsoft, OpenAI et Notion lancent \"Interoperable Context\"",
+        "summary": "Un nouveau standard d'interopérabilité pour le contexte des IA, construit sur les bases des standards Anthropic mais sans sa participation.",
+        "source": "MarketingProfs",
+        "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week",
+        "published": "2026-12-11",
+        "tag": "lancement"
+      }
+    ],
+    "cyber": [
+      {
+        "title": "Zero-day critique sur Microsoft Exchange activement exploité",
+        "summary": "La faille de spoofing CVE-2026-145693 (CVSS 9.3) est exploitée en quelques heures après sa divulgation ; des centaines d'organisations touchées.",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+        "published": "2026-12-14",
+        "tag": "faille"
+      },
+      {
+        "title": "Fuite massive chez Australia Post",
+        "summary": "Environ 5 millions de clients et 335 000 employés actuels ou anciens concernés par une violation de données.",
+        "source": "eSecurity Planet",
+        "url": "https://www.esecurityplanet.com/weekly-roundup/ai-assisted-attacks-massive-breaches-and-supply-chain-risks-escalate/",
+        "published": "2026-12-11",
+        "tag": "faille"
+      },
+      {
+        "title": "Violation de données chez l'US Air Force (Cloud One) et McDonald's Japon",
+        "summary": "Deux incidents distincts début décembre, dont une fuite suspectée d'être assistée par IA chez College Board.",
+        "source": "eSecurity Planet",
+        "url": "https://www.esecurityplanet.com/weekly-roundup/exchange-zero-day-ai-attacks-and-mega-breaches-define-the-week/",
+        "published": "2026-12-04",
+        "tag": "faille"
+      }
+    ],
+    "ia_cyber_risques": [
+      {
+        "title": "Google suspend ses travaux avec le partenaire IA Mercor après une cyberattaque",
+        "summary": "Google enquête sur une cyberattaque visant son partenaire IA Mercor et suspend la collaboration en attendant les résultats.",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp",
+        "published": "2026-12-16",
+        "tag": "incident"
+      },
+      {
+        "title": "Attaque DoorDash décrite comme \"assistée par IA\"",
+        "summary": "Une attaque ayant exposé des données utilisateurs dans plusieurs pays est attribuée à des techniques assistées par IA.",
+        "source": "eSecurity Planet",
+        "url": "https://www.esecurityplanet.com/weekly-roundup/ai-assisted-attacks-massive-breaches-and-supply-chain-risks-escalate/",
+        "published": "2026-12-11",
+        "tag": "tendance"
+      }
+    ]
+  }
+}
