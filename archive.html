@@ -7,47 +7,59 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="scanlines"></div>
 
-<header class="site-header">
+<button class="sidebar-toggle" id="sidebar-toggle" aria-label="Menu">☰</button>
+
+<aside class="sidebar" id="sidebar">
   <div class="brand">
     <span class="brand-glyph">&lt;/&gt;</span>
     <div>
-      <h1>Veille <span class="accent-ia">IA</span> &amp; <span class="accent-cyber">Cyber</span></h1>
-      <p class="tagline">Archives — toutes les éditions passées.</p>
+      <h1>Veille <span class="accent-ia">IA</span><br>&amp; <span class="accent-cyber">Cyber</span></h1>
     </div>
   </div>
+
   <nav class="site-nav">
-    <a href="index.html">Aujourd'hui</a>
-    <a href="archive.html" class="active">Archives</a>
-    <a href="index.html#subscribe">S'abonner</a>
+    <a href="index.html"><span class="nav-ico">⌁</span> Aujourd'hui</a>
+    <a href="archive.html" class="active"><span class="nav-ico">▤</span> Archives</a>
+    <a href="index.html#subscribe"><span class="nav-ico">✉</span> S'abonner</a>
   </nav>
-</header>
+
+  <div class="sidebar-cats">
+    <p class="sidebar-label">Catégories</p>
+    <a href="#cat-ia-section" class="cat-link"><span class="dot dot-ia"></span> Intelligence Artificielle</a>
+    <a href="#cat-cyber-section" class="cat-link"><span class="dot dot-cyber"></span> Cybersécurité</a>
+    <a href="#cat-ia_cyber_risques-section" class="cat-link"><span class="dot dot-risk"></span> Risques IA × Cyber</a>
+  </div>
+
+  <p class="sidebar-foot">Archivage quotidien en JSON.<br>Rien n'est jamais supprimé.</p>
+</aside>
 
 <main>
+  <p class="tagline">Archives — toutes les éditions passées.</p>
+
   <section class="archive-list" id="archive-list">
     <p class="loading">Chargement des archives…</p>
   </section>
 
   <section class="categories" id="archive-view" style="display:none;">
-    <div class="category-column" data-cat="ia">
+    <div class="category-column" data-cat="ia" id="cat-ia-section">
       <h2 class="cat-title accent-ia">Intelligence Artificielle</h2>
       <div class="cards" id="cat-ia"></div>
     </div>
-    <div class="category-column" data-cat="cyber">
+    <div class="category-column" data-cat="cyber" id="cat-cyber-section">
       <h2 class="cat-title accent-cyber">Cybersécurité</h2>
       <div class="cards" id="cat-cyber"></div>
     </div>
-    <div class="category-column" data-cat="ia_cyber_risques">
+    <div class="category-column" data-cat="ia_cyber_risques" id="cat-ia_cyber_risques-section">
       <h2 class="cat-title accent-risk">Risques IA × Cyber</h2>
       <div class="cards" id="cat-ia_cyber_risques"></div>
     </div>
   </section>
-</main>
 
-<footer>
-  <p>Archivage quotidien en JSON — rien n'est jamais supprimé.</p>
-</footer>
+  <footer>
+    <p>Archivage quotidien en JSON — rien n'est jamais supprimé.</p>
+  </footer>
+</main>
 
 <script src="js/archive.js"></script>
 </body>
