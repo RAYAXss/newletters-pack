@@ -8,16 +8,17 @@ function escapeHtml(str) {
     .replace(/"/g, "&quot;");
 }
 
-function renderCard(item) {
+function renderCard(item, cat, date, idx) {
+  const href = `article.html?d=${encodeURIComponent(date)}&c=${encodeURIComponent(cat)}&i=${idx}`;
   return `
-    <div class="card">
-      <a class="card-title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">${escapeHtml(item.title)}</a>
+    <a class="card" href="${href}">
+      <span class="card-title">${escapeHtml(item.title)}</span>
       <p class="card-summary">${escapeHtml(item.summary)}</p>
       <div class="card-meta">
         <span>${escapeHtml(item.source)} · ${escapeHtml(item.published)}</span>
         <span class="tag">${escapeHtml(item.tag || "")}</span>
       </div>
-    </div>`;
+    </a>`;
 }
 
 function renderEdition(edition) {
@@ -29,7 +30,7 @@ function renderEdition(edition) {
     const el = document.getElementById(`cat-${cat}`);
     const items = edition.categories[cat] || [];
     el.innerHTML = items.length
-      ? items.map(renderCard).join("")
+      ? items.map((item, idx) => renderCard(item, cat, edition.date, idx)).join("")
       : `<p class="card-summary">Pas d'actu dans cette catégorie aujourd'hui.</p>`;
   });
 }
@@ -53,9 +54,3 @@ async function loadLatest() {
 }
 
 loadLatest();
-
-const toggle = document.getElementById("sidebar-toggle");
-const sidebar = document.getElementById("sidebar");
-if (toggle && sidebar) {
-  toggle.addEventListener("click", () => sidebar.classList.toggle("open"));
-}

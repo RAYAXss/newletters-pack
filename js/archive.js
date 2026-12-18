@@ -8,16 +8,17 @@ function escapeHtml(str) {
     .replace(/"/g, "&quot;");
 }
 
-function renderCard(item) {
+function renderCard(item, cat, date, idx) {
+  const href = `article.html?d=${encodeURIComponent(date)}&c=${encodeURIComponent(cat)}&i=${idx}`;
   return `
-    <div class="card">
-      <a class="card-title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">${escapeHtml(item.title)}</a>
+    <a class="card" href="${href}">
+      <span class="card-title">${escapeHtml(item.title)}</span>
       <p class="card-summary">${escapeHtml(item.summary)}</p>
       <div class="card-meta">
         <span>${escapeHtml(item.source)} · ${escapeHtml(item.published)}</span>
         <span class="tag">${escapeHtml(item.tag || "")}</span>
       </div>
-    </div>`;
+    </a>`;
 }
 
 function renderEdition(edition) {
@@ -25,7 +26,7 @@ function renderEdition(edition) {
     const el = document.getElementById(`cat-${cat}`);
     const items = edition.categories[cat] || [];
     el.innerHTML = items.length
-      ? items.map(renderCard).join("")
+      ? items.map((item, idx) => renderCard(item, cat, edition.date, idx)).join("")
       : `<p class="card-summary">Pas d'actu dans cette catégorie ce jour-là.</p>`;
   });
 }
@@ -34,6 +35,7 @@ async function showEdition(date) {
   const res = await fetch(`data/articles/${date}.json`);
   const edition = await res.json();
   document.getElementById("archive-list").style.display = "none";
+  document.getElementById("archive-catbar").style.display = "flex";
   const view = document.getElementById("archive-view");
   view.style.display = "grid";
   if (!document.getElementById("back-to-list")) {
@@ -43,6 +45,7 @@ async function showEdition(date) {
     back.textContent = "← Retour aux archives";
     back.onclick = () => {
       view.style.display = "none";
+      document.getElementById("archive-catbar").style.display = "none";
       document.getElementById("archive-list").style.display = "flex";
     };
     view.parentNode.insertBefore(back, view);
@@ -71,6 +74,10 @@ async function loadArchiveList() {
     listEl.querySelectorAll(".archive-item").forEach((el) => {
       el.addEventListener("click", () => showEdition(el.dataset.date));
     });
+
+    const params = new URLSearchParams(window.location.search);
+    const d = params.get("d");
+    if (d) showEdition(d);
   } catch (e) {
     listEl.innerHTML = "<p>Erreur de chargement des archives.</p>";
     console.error(e);
@@ -78,9 +85,3 @@ async function loadArchiveList() {
 }
 
 loadArchiveList();
-
-const toggle = document.getElementById("sidebar-toggle");
-const sidebar = document.getElementById("sidebar");
-if (toggle && sidebar) {
-  toggle.addEventListener("click", () => sidebar.classList.toggle("open"));
-}

@@ -26,7 +26,14 @@ Une édition quotidienne.
         "source": "Nom du média",
         "url": "https://...",
         "published": "2026-12-18",
-        "tag": "lancement | recherche | business"
+        "tag": "lancement | recherche | business",
+        "body": [
+          { "type": "paragraph", "text": "Paragraphe de contexte." },
+          { "type": "heading", "text": "Sous-titre optionnel" },
+          { "type": "video", "embed_url": "https://www.youtube.com/embed/VIDEO_ID", "caption": "Légende optionnelle" },
+          { "type": "diagram", "svg": "<svg>...</svg>", "caption": "Légende du schéma" },
+          { "type": "image", "url": "https://...", "alt": "texte alternatif", "caption": "Légende optionnelle" }
+        ]
       }
     ],
     "cyber": [ "... même structure ..." ],
@@ -36,6 +43,18 @@ Une édition quotidienne.
 ```
 
 Catégories valides : `ia`, `cyber`, `ia_cyber_risques`.
+
+### Le champ `body` (page article dédiée)
+
+Chaque titre s'ouvre sur sa propre page (`article.html?d=<date>&c=<catégorie>&i=<index>`), qui affiche `body` s'il est présent, sinon retombe sur `summary`. `body` est une liste de blocs, dans l'ordre d'affichage :
+
+- `paragraph` — texte simple (`text`).
+- `heading` — sous-titre (`text`).
+- `video` — vidéo intégrée. `embed_url` doit être une URL d'intégration (ex: `https://www.youtube.com/embed/<id>`), jamais un lien de page classique. N'ajouter une vidéo que si elle existe réellement et est directement pertinente — ne jamais inventer d'URL.
+- `diagram` — schéma dessiné en SVG inline (`svg`), sans dépendance externe (pas de librairie type Mermaid chargée depuis un CDN, le réseau de l'environnement ne le permet pas forcément). À utiliser pour illustrer un mécanisme (chaîne d'attaque, architecture, flux de données...).
+- `image` — image hébergée ailleurs (`url`, `alt`), à n'utiliser que pour des images dont la source/licence est claire.
+
+Tous les blocs ont un `caption` optionnel. Si un article ne justifie ni vidéo ni schéma, `body` ne contient que des `paragraph`/`heading` — ce n'est pas une obligation d'en ajouter à chaque fois.
 
 ## Politique de sauvegarde / archivage
 

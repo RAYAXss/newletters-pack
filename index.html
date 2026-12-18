@@ -8,35 +8,28 @@
 </head>
 <body>
 
-<button class="sidebar-toggle" id="sidebar-toggle" aria-label="Menu">☰</button>
-
-<aside class="sidebar" id="sidebar">
-  <div class="brand">
+<header class="site-header">
+  <a class="brand" href="index.html">
     <span class="brand-glyph">&lt;/&gt;</span>
     <div>
-      <h1>Veille <span class="accent-ia">IA</span><br>&amp; <span class="accent-cyber">Cyber</span></h1>
+      <h1>Veille <span class="accent-ia">IA</span> &amp; <span class="accent-cyber">Cyber</span></h1>
+      <p class="tagline">Les gros titres du jour, triés et archivés automatiquement.</p>
     </div>
-  </div>
-
+  </a>
   <nav class="site-nav">
-    <a href="index.html" class="active"><span class="nav-ico">⌁</span> Aujourd'hui</a>
-    <a href="archive.html"><span class="nav-ico">▤</span> Archives</a>
-    <a href="#subscribe"><span class="nav-ico">✉</span> S'abonner</a>
+    <a href="index.html" class="active">Aujourd'hui</a>
+    <a href="archive.html">Archives</a>
+    <a href="#subscribe">S'abonner</a>
   </nav>
+</header>
 
-  <div class="sidebar-cats">
-    <p class="sidebar-label">Catégories</p>
-    <a href="#cat-ia-section" class="cat-link"><span class="dot dot-ia"></span> Intelligence Artificielle</a>
-    <a href="#cat-cyber-section" class="cat-link"><span class="dot dot-cyber"></span> Cybersécurité</a>
-    <a href="#cat-ia_cyber_risques-section" class="cat-link"><span class="dot dot-risk"></span> Risques IA × Cyber</a>
-  </div>
-
-  <p class="sidebar-foot">Archivage quotidien en JSON.<br>Rien n'est jamais supprimé.</p>
-</aside>
+<nav class="cat-bar">
+  <a class="cat-chip" href="#cat-ia-section"><span class="dot dot-ia"></span> Intelligence Artificielle</a>
+  <a class="cat-chip" href="#cat-cyber-section"><span class="dot dot-cyber"></span> Cybersécurité</a>
+  <a class="cat-chip" href="#cat-ia_cyber_risques-section"><span class="dot dot-risk"></span> Risques IA × Cyber</a>
+</nav>
 
 <main>
-  <p class="tagline">Les gros titres du jour, triés et archivés automatiquement.</p>
-
   <section class="status-bar">
     <span id="edition-date" class="status-chip">Chargement…</span>
     <span id="headline-count" class="status-chip"></span>
