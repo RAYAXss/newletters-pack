@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archives — Veille IA &amp; Cyber</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600;1,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="poster">
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <div>
+        <h1>Veille <span class="accent-ia">IA</span> &amp; <span class="accent-cyber">Cyber</span></h1>
+        <p class="tagline">Archives — toutes les éditions passées.</p>
+      </div>
+    </a>
+    <nav class="site-nav">
+      <div class="nav-toggle">
+        <a href="index.html">Aujourd'hui</a>
+        <a href="archive.html" class="active">Archives</a>
+      </div>
+      <a class="btn btn-coral" href="index.html#subscribe">✉ S'abonner</a>
+    </nav>
+  </header>
+
+  <nav class="cat-bar" id="archive-catbar" style="display:none;">
+    <a class="cat-chip" href="#cat-ia-section"><span class="dot dot-ia"></span> Intelligence Artificielle</a>
+    <a class="cat-chip" href="#cat-cyber-section"><span class="dot dot-cyber"></span> Cybersécurité</a>
+    <a class="cat-chip" href="#cat-ia_cyber_risques-section"><span class="dot dot-risk"></span> Risques IA × Cyber</a>
+  </nav>
+
+  <main>
+    <section class="archive-list" id="archive-list">
+      <p class="loading">Chargement des archives…</p>
+    </section>
+
+    <section class="categories" id="archive-view" style="display:none;">
+      <div class="category-column" data-cat="ia" id="cat-ia-section">
+        <h2 class="cat-title"><span class="cat-icon">IA</span> Intelligence Artificielle</h2>
+        <div class="cards" id="cat-ia"></div>
+      </div>
+      <div class="category-column" data-cat="cyber" id="cat-cyber-section">
+        <h2 class="cat-title"><span class="cat-icon">⌁</span> Cybersécurité</h2>
+        <div class="cards" id="cat-cyber"></div>
+      </div>
+      <div class="category-column" data-cat="ia_cyber_risques" id="cat-ia_cyber_risques-section">
+        <h2 class="cat-title"><span class="cat-icon">⚠</span> Risques IA × Cyber</h2>
+        <div class="cards" id="cat-ia_cyber_risques"></div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Archivage quotidien en JSON — rien n'est jamais supprimé.</p>
+    </footer>
+  </main>
+
+</div>
+
+<script src="js/archive.js"></script>
+</body>
+</html>
