@@ -44,6 +44,10 @@ Une édition quotidienne.
 
 Catégories valides : `ia`, `cyber`, `ia_cyber_risques`.
 
+### Ce que couvre `ia_cyber_risques`
+
+Pas seulement les cyberattaques assistées par IA : toute actu sur les **risques posés par l'IA elle-même et la réponse qu'on y apporte** — procès et actions en justice contre des entreprises d'IA, régulation/lois sur la sécurité de l'IA, incidents de sécurité impliquant des agents ou modèles IA, auto-amélioration récursive, usages dangereux détournés (armes, désinformation), ainsi que les attaques assistées par IA et les incidents touchant des partenaires/fournisseurs d'IA. Un procès d'État contre des entreprises d'IA pour risques de sécurité, par exemple, va ici — pas dans `ia`.
+
 ### Le champ `body` (page article dédiée)
 
 Chaque titre s'ouvre sur sa propre page (`article.html?d=<date>&c=<catégorie>&i=<index>`), qui affiche `body` s'il est présent, sinon retombe sur `summary`. `body` est une liste de blocs, dans l'ordre d'affichage :
