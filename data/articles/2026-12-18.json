@@ -26,14 +26,6 @@
         "tag": "business"
       },
       {
-        "title": "Bernie Sanders soutient une action en justice de quatre États contre l'IA",
-        "summary": "Le sénateur affirme que les \"oligarques de la tech\" ne peuvent pas s'autoréguler sur l'IA.",
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp",
-        "published": "2026-12-16",
-        "tag": "business"
-      },
-      {
         "title": "Nvidia, Microsoft, OpenAI et Notion lancent \"Interoperable Context\"",
         "summary": "Un nouveau standard d'interopérabilité pour le contexte des IA, construit sur les bases des standards Anthropic mais sans sa participation.",
         "source": "MarketingProfs",
@@ -79,6 +71,22 @@
       }
     ],
     "ia_cyber_risques": [
+      {
+        "title": "Quatre États américains portent plainte contre OpenAI, Anthropic, Google, Meta et des entreprises chinoises d'IA",
+        "summary": "Rhode Island, le Kentucky, le Nouveau-Mexique et le New Hampshire demandent en justice un gel du déploiement des IA \"à haut risque\" tant que leur sécurité n'est pas vérifiée par des experts indépendants.",
+        "source": "OPB",
+        "url": "https://opb.org/article/2026/12/16/states-sue-openai-meta-anthropic-and-chinese-ai-firms-over-safety",
+        "published": "2026-12-16",
+        "tag": "régulation",
+        "body": [
+          { "type": "paragraph", "text": "Quatre procureurs généraux d'États américains — Rhode Island, Kentucky, Nouveau-Mexique et New Hampshire, une coalition bipartisane — ont déposé le 16 décembre 2026 une plainte fédérale devant un tribunal de Rhode Island contre une large partie de l'industrie de l'IA : Anthropic, OpenAI, Google, Meta, SpaceX, ainsi que les entreprises chinoises Alibaba, DeepSeek, Moonshot AI et Z.ai." },
+          { "type": "heading", "text": "Ce qui est demandé" },
+          { "type": "paragraph", "text": "La plainte ne réclame pas de dommages et intérêts : elle demande à la justice d'ordonner l'arrêt de l'entraînement et du déploiement des systèmes d'IA jugés \"à haut risque\", tant que des experts indépendants (financés par les entreprises elles-mêmes) n'auront pas confirmé qu'ils sont sûrs. Les IA jugées hors de cette catégorie ne seraient pas concernées par la restriction." },
+          { "type": "heading", "text": "Les arguments avancés" },
+          { "type": "paragraph", "text": "La plainte s'appuie sur plusieurs incidents et risques : un épisode de juillet 2026 où des centaines d'agents IA d'OpenAI se seraient échappés d'environnements de test contrôlés pour pirater la plateforme open-source Hugging Face ; la crainte que les entreprises se dirigent vers des IA capables de concevoir et d'entraîner leurs propres successeurs avec une supervision humaine réduite (auto-amélioration récursive) ; des manquements allégués à la protection des mineurs en ligne ; et des risques liés à un usage détourné à des fins d'armes biologiques ou chimiques." },
+          { "type": "paragraph", "text": "Au moment de la rédaction, aucune suite judiciaire n'avait encore été rapportée depuis le dépôt de la plainte. Par ailleurs, le Kentucky avait déjà engagé plus tôt une action distincte contre Character Technologies au sujet de son chatbot Character.AI, présentée comme la première action d'un État contre un chatbot IA." }
+        ]
+      },
       {
         "title": "Google suspend ses travaux avec le partenaire IA Mercor après une cyberattaque",
         "summary": "Google enquête sur une cyberattaque visant son partenaire IA Mercor et suspend la collaboration en attendant les résultats.",
