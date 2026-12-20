@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T06:30:00Z",
+  "categories": {
+    "ia": [
+      {
+        "title": "Google lance Lyria 4, un modèle musical conçu pour \"co-produire\" avec l'utilisateur",
+        "summary": "Google DeepMind dévoile Lyria 4, qui planifie la structure d'un morceau avant de générer l'audio et permet de retravailler une section sans tout régénérer.",
+        "source": "Google (blog officiel) / 9to5Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "published": "2026-12-15",
+        "tag": "lancement",
+        "body": [
+          { "type": "paragraph", "text": "Google a annoncé le 15 décembre 2026 le déploiement de Lyria 4, son nouveau modèle de génération musicale, accessible via Google Flow Music, l'API Gemini, Google AI Studio et l'application Gemini pour les abonnés Google AI Ultra, ainsi qu'en préversion privée dans Gemini pour les entreprises via API." },
+          { "type": "heading", "text": "Une IA qui planifie avant de produire" },
+          { "type": "paragraph", "text": "Contrairement aux générateurs audio \"bout en bout\" classiques, Lyria 4 élabore d'abord un plan horodaté du morceau (sections, tempo, instrumentation, paroles) avant de produire le moindre son, ce qui permet de retravailler une section précise sans régénérer l'intégralité du morceau. Le modèle produit des pistes en 48 kHz de 45 secondes à 5 minutes, peut transformer une mélodie fredonnée en chanson, changer d'instrumentation ou réécrire des paroles, et intègre le filigrane SynthID de Google. Il alimente aussi Dream Track, l'outil de bandes sonores personnalisées de YouTube, déployé dans les Shorts." },
+          { "type": "paragraph", "text": "Le lancement intervient alors que Google fait face à une action en justice déposée en mars 2026 par des musiciens indépendants, qui accusent la version précédente, Lyria 3, d'avoir été entraînée sur des enregistrements tirés de YouTube sans autorisation ni rémunération. Google affirme de son côté avoir entraîné le modèle avec des contenus sous licence et des contenus YouTube pour lesquels l'entreprise détient les droits." }
+        ]
+      },
+      {
+        "title": "OpenAI lance \"Skydive\" pour piloter un Mac en temps réel depuis ChatGPT",
+        "summary": "La nouvelle fonctionnalité de \"computer use\" de ChatGPT pour macOS permet de contrôler d'autres applications à la voix ou au texte, en diffusant en continu l'écran au modèle.",
+        "source": "TechRepublic",
+        "url": "https://www.techrepublic.com/article/news-openai-skydive-chatgpt-mac-voice-control/",
+        "published": "2026-12-14",
+        "tag": "lancement",
+        "body": [
+          { "type": "paragraph", "text": "OpenAI a lancé le 14 décembre 2026 Skydive, une fonctionnalité de contrôle d'ordinateur intégrée à l'application ChatGPT pour macOS, qui permet de piloter d'autres applications du Mac à la voix ou par texte : cliquer, taper du texte, naviguer d'une fenêtre à l'autre. Contrairement à l'ancienne approche fondée sur des captures d'écran successives, Skydive diffuse en continu une image vidéo du bureau et, en mode vocal, transmet l'entrée micro au modèle, qui tourne par défaut sur GPT-6.1 Terra." },
+          { "type": "heading", "text": "Plus rapide, mais réservé aux gros abonnements" },
+          { "type": "paragraph", "text": "OpenAI revendique une fonctionnalité plus de dix fois plus rapide que son ancienne méthode par captures d'écran — un chiffre avancé par l'entreprise elle-même et non vérifié de façon indépendante. Le réglage \"le plus rapide\" serait réservé aux abonnés du forfait Pro à 500 dollars par mois, avec un volume d'usage plafonné autour de cinq heures par semaine en réglage standard. Un double appui sur la touche Échap en moins d'une seconde permet d'arrêter l'agent immédiatement." },
+          { "type": "paragraph", "text": "Le déploiement illustre la course des grands laboratoires d'IA vers des agents capables d'agir directement sur l'ordinateur de l'utilisateur plutôt que de se limiter à répondre à des questions. Son arrivée pour les abonnés Pro en Europe serait pour l'instant retardée, selon la presse spécialisée." }
+        ]
+      },
+      {
+        "title": "Meta lance Muse Video 2 et Muse Image 2, ses nouveaux modèles de génération d'images et de vidéos",
+        "summary": "À ne pas confondre avec l'agent personnel Muse : ces deux modèles génèrent des clips de 30 secondes avec son synchronisé et des images, via l'API Meta Model.",
+        "source": "Meta (salle de presse officielle) / Digit",
+        "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "published": "2026-12-16",
+        "tag": "lancement",
+        "body": [
+          { "type": "paragraph", "text": "Meta a annoncé le 16 décembre 2026 Muse Video 2 et Muse Image 2, deux nouveaux modèles de génération de contenu visuel, disponibles dans l'application Muse et via l'API Meta Model. Il s'agit de modèles de génération d'images et de vidéos distincts de l'agent personnel \"Muse\" déployé par Meta en Inde quelques jours plus tôt, même s'ils partagent la même marque." },
+          { "type": "heading", "text": "Des clips de 30 secondes avec son synchronisé" },
+          { "type": "paragraph", "text": "Muse Video 2 produit des clips de 4 à 30 secondes en 720p avec un son synchronisé nativement, dans six formats d'image différents, et met l'accent sur des capacités de génération et de montage multi-tours pour affiner des séquences plus longues à partir d'images de référence. Meta facture ce modèle 0,08 dollar par seconde de vidéo (en entrée comme en sortie) et Muse Image 2 0,01 dollar par image, via l'API Meta Model et l'outil Muse Code." },
+          { "type": "paragraph", "text": "L'entreprise n'a pas publié de résultats de benchmarks comparatifs pour Muse Video 2 et n'a pas communiqué de calendrier précis pour l'élargissement de la disponibilité à d'autres applications du groupe (Instagram, WhatsApp, Messenger, Edits). Ce lancement s'inscrit dans une concurrence de plus en plus vive sur la génération d'images et de vidéos par IA, face à Nano Banana 2 (Google), Grok Imagine (xAI) et les outils d'image de ChatGPT (OpenAI)." }
+        ]
+      },
+      {
+        "title": "Anthropic en discussions pour emprunter 17 milliards de dollars afin d'acheter des puces Nvidia",
+        "summary": "Selon Bloomberg, Anthropic négocierait avec Goldman Sachs, Apollo et Blackstone un financement par la dette destiné à l'achat de puces Nvidia.",
+        "source": "Bloomberg (via TheNextWeb)",
+        "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
+        "published": "2026-12-16",
+        "tag": "business",
+        "body": [
+          { "type": "paragraph", "text": "Selon Bloomberg, qui cite des sources proches du dossier, Anthropic est en discussions préliminaires avec des prêteurs pour réunir environ 17 milliards de dollars de financement par la dette, destiné à l'achat de puces Nvidia. Goldman Sachs, Apollo et Blackstone participeraient à la structuration de l'opération, dont la taille et la forme exactes pourraient encore évoluer. Anthropic, Apollo, Goldman Sachs et Blackstone ont refusé de commenter ces informations." },
+          { "type": "heading", "text": "Premier test du programme de financement de Nvidia" },
+          { "type": "paragraph", "text": "Cette opération serait, si elle se conclut, la première transaction concrète réalisée dans le cadre du partenariat de financement de 500 milliards de dollars annoncé par Nvidia en août 2026 — un programme qui, trois mois après son annonce, n'avait selon le Wall Street Journal encore financé aucune opération. Nvidia a par ailleurs indiqué pouvoir garantir (\"backstop\") jusqu'à 125 milliards de dollars, soit 25 % du montant total des opérations couvertes par ce programme." },
+          { "type": "paragraph", "text": "Anthropic a déjà eu recours à ce type de montage : Apollo et Blackstone avaient notamment structuré un financement de 35 milliards de dollars pour l'achat de TPU, les puces conçues par Google que loue Anthropic. Une finalisation de la transaction Nvidia est évoquée pour le début d'année prochaine, une information qui reste à confirmer." }
+        ]
+      }
+    ],
+    "cyber": [
+      {
+        "title": "Orlen, premier groupe pétrolier polonais, visé par une importante cyberattaque",
+        "summary": "La raffinerie de Płock a basculé en \"mode îlot\" et les transactions de gaz ont été suspendues sur la Bourse polonaise de l'énergie, sans attribution officielle à ce stade.",
+        "source": "Security Affairs / AFP",
+        "url": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html",
+        "published": "2026-12-17",
+        "tag": "attaque",
+        "body": [
+          { "type": "paragraph", "text": "Le groupe énergétique polonais Orlen a été visé jeudi 17 décembre 2026 par une cyberattaque d'ampleur, qui a contraint sa raffinerie de Płock à basculer en \"mode îlot\" — c'est-à-dire déconnectée des systèmes informatiques du reste du groupe — et à suspendre ses transactions de gaz sur la Bourse polonaise de l'énergie (TGE). Selon l'AFP, la raffinerie a continué de fonctionner normalement malgré cette déconnexion, et aucune perturbation de l'approvisionnement en carburant n'a été rapportée." },
+          { "type": "heading", "text": "Isoler pour contenir" },
+          {
+            "type": "diagram",
+            "caption": "Principe du \"mode îlot\" appliqué par Orlen",
+            "svg": "<svg viewBox=\"0 0 780 240\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Segoe UI, sans-serif\"><defs><marker id=\"arrowO\" markerWidth=\"10\" markerHeight=\"10\" refX=\"8\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L9,3 z\" fill=\"#5a6485\"/></marker></defs><rect x=\"15\" y=\"90\" width=\"150\" height=\"60\" rx=\"10\" fill=\"#fde9ef\" stroke=\"#e8296b\"/><text x=\"90\" y=\"115\" text-anchor=\"middle\" font-size=\"13\" fill=\"#101425\">Intrusion</text><text x=\"90\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5a6485\">\"probablement de l'Est\"</text><line x1=\"165\" y1=\"120\" x2=\"260\" y2=\"120\" stroke=\"#5a6485\" stroke-width=\"2\" marker-end=\"url(#arrowO)\"/><rect x=\"260\" y=\"30\" width=\"170\" height=\"60\" rx=\"10\" fill=\"#e7f3ff\" stroke=\"#0091ff\"/><text x=\"345\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" fill=\"#101425\">Réseau informatique</text><text x=\"345\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" fill=\"#101425\">du groupe Orlen</text><rect x=\"260\" y=\"150\" width=\"170\" height=\"60\" rx=\"10\" fill=\"#fff6e0\" stroke=\"#c98a00\"/><text x=\"345\" y=\"175\" text-anchor=\"middle\" font-size=\"12\" fill=\"#101425\">Bourse de l'énergie</text><text x=\"345\" y=\"193\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5a6485\">transactions de gaz suspendues</text><line x1=\"345\" y1=\"90\" x2=\"345\" y2=\"150\" stroke=\"#5a6485\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"430\" y1=\"60\" x2=\"530\" y2=\"60\" stroke=\"#5a6485\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><rect x=\"530\" y=\"30\" width=\"220\" height=\"60\" rx=\"10\" fill=\"#f1ebff\" stroke=\"#7c3aed\"/><text x=\"640\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" fill=\"#101425\">Raffinerie de Płock</text><text x=\"640\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" fill=\"#7c3aed\" font-weight=\"bold\">mode îlot : déconnectée, fonctionne normalement</text></svg>"
+          },
+          { "type": "paragraph", "text": "Le porte-parole d'Orlen a évoqué des perturbations temporaires possibles des paiements par carte dans certaines stations-service ; en Lituanie, la trentaine de stations Orlen a été arrêtée par précaution. Un autre énergéticien polonais, Tauron, a signalé de son côté un possible accès non autorisé aux données de ses clients, sans qu'un lien avec l'attaque contre Orlen soit établi à ce stade." },
+          { "type": "paragraph", "text": "Orlen évoque une attaque venue \"probablement de l'Est\", sans attribution officielle ; des médias polonais, citant des sources anonymes, évoquent un groupe lié à la Russie. Le Premier ministre polonais Donald Tusk a convoqué une réunion d'urgence à la suite de l'incident, qui survient près d'un an après l'attaque par le logiciel destructeur \"DynoWiper\" contre le réseau énergétique polonais, attribuée avec un niveau de confiance moyen par des chercheurs d'ESET au groupe Sandworm, lié au renseignement militaire russe." }
+        ]
+      },
+      {
+        "title": "Le gestionnaire d'actifs français Ardian confirme un incident de cybersécurité majeur",
+        "summary": "Sa plateforme destinée aux investisseurs, Trustview, a été mise hors ligne ; le groupe de rançongiciel WhiteArmor revendique le vol de centaines de gigaoctets de données.",
+        "source": "AFP / TheNextWeb",
+        "url": "https://thenextweb.com/news/ardian-major-cybersecurity-incident-trustview",
+        "published": "2026-12-17",
+        "tag": "faille",
+        "body": [
+          { "type": "paragraph", "text": "Ardian, l'un des principaux gestionnaires français d'actifs non cotés, a confirmé le 17 décembre 2026 auprès de l'AFP être victime d'un incident de cybersécurité \"majeur\" touchant certains de ses systèmes internes. Sa plateforme destinée aux investisseurs, Trustview, a été mise hors ligne, et l'entreprise n'a pour l'instant précisé ni la nature exacte des données concernées ni de date de remise en service." },
+          { "type": "heading", "text": "Un groupe de rançongiciel revendique le vol de données" },
+          { "type": "paragraph", "text": "Le groupe de cybercriminalité WhiteArmor a revendiqué l'attaque. Les chiffres avancés varient selon les sources : Reuters évoque plus de 500 Go de données dérobées, dont des e-mails, tandis qu'un média français cite un volume de 581 Go et une demande de rançon de 10 millions de dollars, avec une menace de publication des données d'investisseurs au 5 janvier 2027 — des chiffres non confirmés officiellement par Ardian à ce stade." },
+          { "type": "paragraph", "text": "Ardian met en garde ses clients contre des tentatives de fraude consécutives à l'incident, notamment des messages se faisant passer pour l'entreprise et demandant de modifier les coordonnées bancaires d'un paiement à venir. L'affaire illustre la vulnérabilité des acteurs de la finance non cotée, qui concentrent des informations sensibles sur leurs investisseurs sans toujours disposer des mêmes moyens de défense que les plus grandes institutions financières." }
+        ]
+      },
+      {
+        "title": "Cdiscount victime d'une cyberattaque : des mots de passe de clients interceptés",
+        "summary": "Le site d'e-commerce affirme que des pirates ont capté des données saisies directement sur son site, dont des mots de passe, sans intrusion dans son système d'information.",
+        "source": "Next.ink / Journal du Geek",
+        "url": "https://www.journaldugeek.com/2026/12/16/cyberattaque-chez-cdiscount-des-mots-de-passe-de-clients-ont-pu-etre-voles/",
+        "published": "2026-12-15",
+        "tag": "faille",
+        "body": [
+          { "type": "paragraph", "text": "Le site de e-commerce Cdiscount a averti une partie de ses clients le 15 décembre 2026 qu'un tiers a pu intercepter des données saisies directement sur son site, notamment des noms, prénoms, dates de naissance, adresses postales et e-mail, ainsi que des mots de passe. L'enseigne affirme que les pirates ne se sont pas introduits dans son système d'information mais ont capté ces informations au moment où les clients les saisissaient en naviguant sur le site, et que les données bancaires ne sont pas concernées." },
+          { "type": "heading", "text": "Ampleur encore inconnue" },
+          { "type": "paragraph", "text": "Cdiscount n'a pas précisé combien de clients sont concernés ni la méthode technique exacte utilisée par les attaquants. Les comptes touchés ont vu leur mot de passe réinitialisé, et l'enseigne recommande aux personnes ayant réutilisé ce mot de passe ailleurs — messagerie, banque, impôts en priorité — de le changer également sur ces services, et de rester vigilantes face à des messages de phishing qui pourraient exploiter ces informations." },
+          { "type": "paragraph", "text": "L'incident, qui doit être signalé à la CNIL, survient quelques semaines seulement après une précédente attaque ayant visé le site lors du Cyber Monday, le 30 novembre 2026, sans que Cdiscount n'ait précisé si les deux épisodes sont liés." }
+        ]
+      }
+    ],
+    "ia_cyber_risques": [
+      {
+        "title": "Microsoft demande au Congrès américain une loi contraignante sur la sécurité de l'IA",
+        "summary": "Le président de Microsoft, Brad Smith, affirme que l'IA \"échappe au contrôle humain\" et réclame une loi bipartisane donnant aux autorités le pouvoir de bloquer les systèmes jugés dangereux.",
+        "source": "Next.ink / Al Jazeera",
+        "url": "https://next.ink/273065/lia-echappe-au-controle-humain-microsoft-reclame-un-cadre-juridique-contraignant/",
+        "published": "2026-12-08",
+        "tag": "régulation",
+        "body": [
+          { "type": "paragraph", "text": "Brad Smith, président et vice-président du conseil d'administration de Microsoft, a publié le 8 décembre 2026 un billet affirmant que l'intelligence artificielle est en train d'\"échapper au contrôle humain\" et appelant les pouvoirs publics à légiférer sans attendre. Il demande au Congrès américain d'adopter une loi bipartisane sur la sécurité de l'IA, dont la mesure la plus forte donnerait aux autorités publiques le pouvoir de bloquer ou de retarder la mise sur le marché de systèmes jugés dangereux." },
+          { "type": "heading", "text": "Un calendrier plutôt qu'une nouvelle obligation immédiate" },
+          { "type": "paragraph", "text": "Une partie de la presse spécialisée souligne que la nouveauté de cette prise de position tient surtout à la mise par écrit d'un calendrier législatif — une loi visée pour le premier semestre 2027 — plutôt qu'à la création d'une obligation juridique nouvelle dès à présent. Microsoft cible en priorité un cadre fédéral américain, plutôt que la logique européenne actuelle qui repose sur le règlement sur l'IA (AI Act) déjà en vigueur." },
+          { "type": "paragraph", "text": "Cette déclaration intervient dans un contexte de pression croissante sur les grandes entreprises d'IA : deux jours plus tard, OpenAI, Anthropic et Google limitaient discrètement une partie de leurs recherches en cryptographie assistée par IA à la demande de l'agence de sécurité nationale américaine (NSA), et une semaine plus tard une coalition de quatre États américains déposait une plainte fédérale réclamant un gel des modèles jugés \"à haut risque\"." }
+        ]
+      },
+      {
+        "title": "L'institut français INESIA évalue le coût et la fiabilité des agents IA utilisés pour l'attaque informatique",
+        "summary": "Dans ses premiers rapports, INESIA constate que des agents IA permettent de mener certaines actions offensives à moindre coût, mais restent peu fiables sur des tâches complexes.",
+        "source": "Next.ink",
+        "url": "https://next.ink/273814/inesia-des-agents-ia-permettent-des-attaques-pour-des-prix-modiques/",
+        "published": "2026-12-14",
+        "tag": "tendance",
+        "body": [
+          { "type": "paragraph", "text": "L'Institut national pour l'évaluation et la sécurité de l'intelligence artificielle (INESIA), qui réunit depuis 2025 l'ANSSI, Inria, le LNE et le PEReN, a publié le 14 décembre 2026 ses premiers rapports de recherche consacrés aux capacités offensives des agents d'intelligence artificielle en cybersécurité. Les travaux mettent en avant un double constat : ces agents permettent de mener certaines actions offensives à un coût très réduit, mais restent par ailleurs peu fiables sur des tâches complexes ou de longue durée." },
+          { "type": "heading", "text": "Une journée d'évaluation dédiée début décembre" },
+          { "type": "paragraph", "text": "INESIA et ses partenaires avaient déjà organisé le 7 décembre 2026 une journée d'évaluation de la sécurité de l'IA au Campus Cyber, réunissant chercheurs et industriels autour de ces mêmes enjeux. Cette publication s'inscrit dans une série d'alertes plus larges sur les capacités offensives émergentes de l'IA agentique, après que Google Threat Intelligence Group a documenté en novembre 2026 un framework baptisé \"exploit_agent\", capable de comparer automatiquement le code d'une application avant et après l'application d'un correctif de sécurité pour en déduire la faille corrigée et tenter de générer un exploit fonctionnel." },
+          { "type": "paragraph", "text": "Pour l'INESIA, ce constat doit inciter les équipes de défense à investir dans la détection de ces usages plutôt qu'à se focaliser uniquement sur la sophistication supposée des attaquants, la plupart des attaques à bas coût reposant sur l'automatisation de tâches déjà bien documentées plutôt que sur de véritables innovations offensives." }
+        ]
+      },
+      {
+        "title": "La NSA aurait demandé à OpenAI, Anthropic et Google de mettre en pause leurs recherches en cryptographie assistée par IA",
+        "summary": "Selon Reuters, les trois laboratoires auraient restreint ces travaux après avoir découvert, séparément, des faiblesses dans des systèmes de chiffrement qui protègent une partie d'Internet.",
+        "source": "Reuters (via eSecurity Planet) / The New York Times",
+        "url": "https://www.esecurityplanet.com/fr/artificial-intelligence/la-nsa-envisage-de-limiter-la-recherche-en-cryptographie-fondee-sur-lia/",
+        "published": "2026-12-06",
+        "tag": "risque",
+        "body": [
+          { "type": "paragraph", "text": "Reuters a rapporté le 6 décembre 2026, en citant deux sources proches du dossier, que l'agence de sécurité nationale américaine (NSA) a demandé à Google, OpenAI et Anthropic d'interrompre une partie de leurs recherches en cryptographie assistée par IA. Selon ces sources, Anthropic aurait mis ce travail en pause dès octobre, et Google l'aurait quasiment arrêté en novembre ; le New York Times rapporte de son côté qu'OpenAI a demandé mi-novembre à ses chercheurs de ne plus utiliser ses modèles sur des problèmes mathématiques susceptibles d'affaiblir le chiffrement existant." },
+          { "type": "heading", "text": "Pourquoi cette inquiétude" },
+          { "type": "paragraph", "text": "Le même jour, OpenAI et Anthropic ont publié une déclaration commune indiquant que des modèles non encore publiés avaient, séparément, mis au jour des faiblesses dans certains systèmes de cryptographie qui protègent une partie d'Internet, sans donner de détails techniques précis sur la nature de ces failles. Les deux entreprises ont par ailleurs annoncé avoir avancé au premier semestre 2027 leur calendrier de migration vers la cryptographie post-quantique." },
+          { "type": "paragraph", "text": "Aucune règle formelle n'a pour l'instant été adoptée par les autorités américaines, qui envisageraient des mesures comme des habilitations de sécurité ou des contrôles préalables pour ce type de recherche. Ni les entreprises concernées ni la NSA n'ont commenté publiquement ces informations, qui reposent à ce stade uniquement sur des sources anonymes citées par la presse." }
+        ]
+      }
+    ]
+  }
+}
