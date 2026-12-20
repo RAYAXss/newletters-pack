@@ -37,16 +37,25 @@ Une édition quotidienne.
       }
     ],
     "cyber": [ "... même structure ..." ],
-    "ia_cyber_risques": [ "... même structure ..." ]
+    "ia_cyber_risques": [ "... même structure ..." ],
+    "rgpd": [ "... même structure ..." ]
   }
 }
 ```
 
-Catégories valides : `ia`, `cyber`, `ia_cyber_risques`.
+Catégories valides : `ia`, `cyber`, `ia_cyber_risques`, `rgpd`.
 
 ### Ce que couvre `ia_cyber_risques`
 
 Pas seulement les cyberattaques assistées par IA : toute actu sur les **risques posés par l'IA elle-même et la réponse qu'on y apporte** — procès et actions en justice contre des entreprises d'IA, régulation/lois sur la sécurité de l'IA, incidents de sécurité impliquant des agents ou modèles IA, auto-amélioration récursive, usages dangereux détournés (armes, désinformation), ainsi que les attaques assistées par IA et les incidents touchant des partenaires/fournisseurs d'IA. Un procès d'État contre des entreprises d'IA pour risques de sécurité, par exemple, va ici — pas dans `ia`.
+
+### Ce que couvre `rgpd`
+
+Tout ce qui touche à la protection des données personnelles : sanctions et décisions de la CNIL ou d'autres autorités de protection des données (CNIL, EDPB, autorités homologues hors UE), amendes RGPD, nouvelles règles ou jurisprudences sur la vie privée et les données personnelles, plaintes ou actions collectives liées aux données, fuites de données qualifiées de violation RGPD. Si une fuite de données est d'abord une faille technique, elle va dans `cyber` ; si l'angle de l'actu est la conformité/sanction RGPD, elle va ici. Un sujet peut légitimement être mentionné dans les deux avec un angle différent.
+
+### Éviter les doublons avec les archives
+
+Avant de rédiger une édition, il faut jeter un oeil aux éditions précédentes (quelques jours en arrière suffisent, via `data/index.json` puis `data/articles/<date>.json`) : si un sujet a déjà été couvert et qu'il n'y a pas de développement nouveau, on ne le republie pas. En revanche, si une actu déjà couverte a une vraie suite (nouvelle décision de justice, nouveau chiffre, rebondissement), on peut la republier avec un titre qui indique clairement l'évolution (ex: "Suite de l'affaire X : ...").
 
 ### Le champ `body` (page article dédiée)
 

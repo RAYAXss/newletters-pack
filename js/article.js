@@ -2,6 +2,7 @@ const CAT_LABELS = {
   ia: "Intelligence Artificielle",
   cyber: "Cybersécurité",
   ia_cyber_risques: "Risques IA × Cyber",
+  rgpd: "RGPD",
 };
 
 function escapeHtml(str) {

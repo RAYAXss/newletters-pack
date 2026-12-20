@@ -152,6 +152,22 @@
           { "type": "paragraph", "text": "Aucune règle formelle n'a pour l'instant été adoptée par les autorités américaines, qui envisageraient des mesures comme des habilitations de sécurité ou des contrôles préalables pour ce type de recherche. Ni les entreprises concernées ni la NSA n'ont commenté publiquement ces informations, qui reposent à ce stade uniquement sur des sources anonymes citées par la presse." }
         ]
       }
+    ],
+    "rgpd": [
+      {
+        "title": "La CNIL met en demeure la DGFiP après des vols de données fiscales et cadastrales",
+        "summary": "La CNIL a rendu publique le 10 décembre 2026 une mise en demeure visant le ministère des Comptes publics, après des vols de données à l'été 2026, avec six mois pour se mettre en conformité.",
+        "source": "Next.ink",
+        "url": "https://next.ink/273425/vol-de-donnees-la-cnil-met-en-demeure-la-dgfip-pour-ses-nombreux-manquements/",
+        "published": "2026-12-10",
+        "tag": "sanction",
+        "body": [
+          { "type": "paragraph", "text": "La CNIL a rendu publique le 10 décembre 2026 une mise en demeure adressée au ministère des Comptes publics, visant en pratique la sécurité des fichiers fiscaux et cadastraux gérés par la Direction générale des Finances publiques (DGFiP). Cette décision fait suite à des vols de données fiscales et cadastrales survenus à l'été 2026." },
+          { "type": "heading", "text": "Six mois pour se mettre en conformité" },
+          { "type": "paragraph", "text": "La CNIL donne à la DGFiP un délai de six mois pour corriger les manquements constatés en matière de sécurité des données. Si l'administration ne se met pas en conformité dans ce délai, la CNIL pourra ouvrir une procédure de sanction, qui pourrait déboucher sur une amende — une mise en demeure n'étant pas en elle-même une sanction financière." },
+          { "type": "paragraph", "text": "L'affaire illustre un point sensible du RGPD : il s'applique aussi aux administrations publiques, qui gèrent des données particulièrement sensibles (revenus, patrimoine, propriétés) à très grande échelle. Elle survient dans un contexte où la CNIL indique avoir déjà prononcé 38 sanctions simplifiées entre juin et octobre 2026, pour un montant cumulé de 302 800 euros, en plus de ses décisions plus lourdes comme les mises en demeure publiques." }
+        ]
+      }
     ]
   }
 }

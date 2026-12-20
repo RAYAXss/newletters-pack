@@ -1,4 +1,4 @@
-const CATS = ["ia", "cyber", "ia_cyber_risques"];
+const CATS = ["ia", "cyber", "ia_cyber_risques", "rgpd"];
 
 function escapeHtml(str) {
   return String(str)
@@ -19,6 +19,20 @@ function renderCard(item, cat, date, idx) {
         <span class="tag">${escapeHtml(item.tag || "")}</span>
       </div>
     </a>`;
+}
+
+function wireCarouselArrows(root) {
+  (root || document).querySelectorAll(".category-column").forEach((col) => {
+    const track = col.querySelector(".cards");
+    if (!track) return;
+    col.querySelectorAll(".cat-arrow").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const dir = parseInt(btn.dataset.dir, 10) || 1;
+        const cardWidth = track.querySelector(".card")?.offsetWidth || 280;
+        track.scrollBy({ left: dir * (cardWidth + 16), behavior: "smooth" });
+      });
+    });
+  });
 }
 
 function renderEdition(edition) {
@@ -85,3 +99,4 @@ async function loadArchiveList() {
 }
 
 loadArchiveList();
+wireCarouselArrows(document);

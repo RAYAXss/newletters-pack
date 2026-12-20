@@ -5,6 +5,7 @@
   --coral:#ff6b4a;
   --blue:#6cc4ff;
   --yellow:#ffc23d;
+  --green:#34d399;
   --text-dim:#6b6178;
   --shadow-lg:4px 4px 0 var(--ink);
   --shadow-sm:3px 3px 0 var(--ink);
@@ -55,6 +56,7 @@ h1{
 .accent-ia{color:var(--blue); -webkit-text-stroke:0.6px var(--ink);}
 .accent-cyber{color:var(--coral); -webkit-text-stroke:0.6px var(--ink);}
 .accent-risk{color:var(--yellow); -webkit-text-stroke:0.6px var(--ink);}
+.accent-rgpd{color:var(--green); -webkit-text-stroke:0.6px var(--ink);}
 
 .tagline{margin:4px 0 0; color:var(--text-dim); font-size:0.9rem;}
 
@@ -86,7 +88,7 @@ h1{
   padding:6px 40px 24px;
 }
 .cat-chip{
-  display:flex; align-items:center; gap:8px;
+  display:flex; align-items:center; gap:8px; flex-shrink:0;
   font-family:'Fraunces', serif; font-weight:600; font-size:0.9rem;
   color:var(--ink); text-decoration:none;
   background:#fff; border:2px solid var(--ink); border-radius:10px;
@@ -98,6 +100,7 @@ h1{
 .dot-ia{background:var(--blue);}
 .dot-cyber{background:var(--coral);}
 .dot-risk{background:var(--yellow);}
+.dot-rgpd{background:var(--green);}
 
 main{max-width:1360px; margin:0 auto; padding:0 40px 50px;}
 
@@ -113,14 +116,18 @@ main{max-width:1360px; margin:0 auto; padding:0 40px 50px;}
 
 /* ---------- Category columns ---------- */
 
-.categories{display:grid; grid-template-columns:repeat(3, 1fr); gap:26px; scroll-margin-top:30px;}
-.category-column{scroll-margin-top:30px;}
+.categories{display:grid; grid-template-columns:repeat(2, 1fr); gap:30px 26px; scroll-margin-top:30px;}
+.category-column{scroll-margin-top:30px; min-width:0;}
 @media (max-width: 980px){ .categories{grid-template-columns:1fr;} }
 
+.cat-title-row{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  margin-bottom:14px;
+}
 .cat-title{
   display:flex; align-items:center; gap:10px;
   font-family:'Fraunces', serif; font-size:1.05rem; font-weight:700;
-  margin-bottom:16px;
+  margin:0;
 }
 .cat-icon{
   width:30px; height:30px; border-radius:50%; flex-shrink:0;
@@ -131,8 +138,30 @@ main{max-width:1360px; margin:0 auto; padding:0 40px 50px;}
 .category-column[data-cat="ia"] .cat-icon{background:var(--blue);}
 .category-column[data-cat="cyber"] .cat-icon{background:var(--coral); color:#fff;}
 .category-column[data-cat="ia_cyber_risques"] .cat-icon{background:var(--yellow);}
+.category-column[data-cat="rgpd"] .cat-icon{background:var(--green);}
 
-.cards{display:flex; flex-direction:column; gap:16px;}
+.cat-nav{display:flex; gap:6px; flex-shrink:0;}
+.cat-arrow{
+  width:28px; height:28px; border-radius:50%; flex-shrink:0;
+  border:2px solid var(--ink); background:#fff; color:var(--ink);
+  font-family:'Fraunces', serif; font-weight:700; font-size:0.95rem; line-height:1;
+  cursor:pointer; box-shadow:var(--shadow-xs);
+  display:flex; align-items:center; justify-content:center;
+  transition:transform .1s ease;
+}
+.cat-arrow:hover{transform:translate(-1px,-1px);}
+.cat-arrow:active{transform:translate(1px,1px); box-shadow:none;}
+
+.cards{
+  display:flex; flex-direction:row; gap:16px;
+  overflow-x:auto; scroll-snap-type:x mandatory;
+  padding:2px 2px 14px;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
+}
+.cards::-webkit-scrollbar{height:7px;}
+.cards::-webkit-scrollbar-thumb{background:var(--ink); border-radius:999px; opacity:0.4;}
+.cards::-webkit-scrollbar-track{background:transparent;}
 
 .card{
   display:block; text-decoration:none; color:inherit;
@@ -142,6 +171,7 @@ main{max-width:1360px; margin:0 auto; padding:0 40px 50px;}
   padding:16px 18px;
   box-shadow:var(--shadow-sm);
   transition:transform .12s ease, box-shadow .12s ease;
+  flex:0 0 280px; scroll-snap-align:start;
 }
 .card:hover{transform:translate(-2px,-2px); box-shadow:5px 5px 0 var(--ink);}
 
@@ -153,6 +183,7 @@ main{max-width:1360px; margin:0 auto; padding:0 40px 50px;}
 .card .card-meta{
   display:flex; justify-content:space-between; align-items:center;
   font-size:0.75rem; color:var(--text-dim); font-family:'DM Sans', sans-serif;
+  flex-wrap:wrap; gap:6px;
 }
 .card .tag{
   font-family:'Fraunces', serif; font-weight:700;
@@ -162,6 +193,12 @@ main{max-width:1360px; margin:0 auto; padding:0 40px 50px;}
 }
 .category-column[data-cat="cyber"] .tag{background:var(--coral); color:#fff;}
 .category-column[data-cat="ia_cyber_risques"] .tag{background:var(--yellow); color:var(--ink);}
+.category-column[data-cat="rgpd"] .tag{background:var(--green); color:var(--ink);}
+
+@media (max-width: 640px){
+  .cat-nav{display:none;}
+  .card{flex-basis:80vw;}
+}
 
 /* ---------- Subscribe banner ---------- */
 
@@ -210,6 +247,7 @@ footer{
 .article-tag.cat-ia{background:var(--blue);}
 .article-tag.cat-cyber{background:var(--coral); color:#fff;}
 .article-tag.cat-ia_cyber_risques{background:var(--yellow);}
+.article-tag.cat-rgpd{background:var(--green);}
 
 .article-title{font-family:'Fraunces', serif; font-weight:700; font-size:2.1rem; line-height:1.25; margin:0 0 14px;}
 
@@ -256,7 +294,39 @@ footer{
 
 @media (max-width: 640px){
   body{padding:8px;}
-  .poster{border-radius:18px;}
-  .site-header, .cat-bar, main{padding-left:20px; padding-right:20px;}
-  h1{font-size:1.5rem;}
+  .poster{border-radius:18px; box-shadow:4px 4px 0 var(--ink);}
+  .site-header{padding:18px 16px 14px; gap:12px;}
+  .site-header .brand{width:100%;}
+  .site-nav{width:100%; justify-content:space-between;}
+  .nav-toggle a{padding:8px 12px; font-size:0.85rem;}
+  .btn{padding:9px 16px; font-size:0.85rem;}
+  h1{font-size:1.4rem;}
+  .tagline{font-size:0.8rem;}
+
+  .cat-bar{
+    padding:4px 16px 18px; flex-wrap:nowrap; overflow-x:auto;
+    -webkit-overflow-scrolling:touch; scrollbar-width:none;
+  }
+  .cat-bar::-webkit-scrollbar{display:none;}
+  .cat-chip{font-size:0.82rem; padding:6px 12px; white-space:nowrap;}
+
+  main{padding:0 16px 40px;}
+
+  .status-bar{
+    flex-wrap:nowrap; overflow-x:auto; gap:10px; margin-bottom:22px;
+    -webkit-overflow-scrolling:touch; scrollbar-width:none;
+  }
+  .status-bar::-webkit-scrollbar{display:none;}
+  .status-chip{white-space:nowrap; font-size:0.78rem; padding:8px 14px;}
+
+  .categories{gap:22px;}
+  .cat-title{font-size:0.95rem;}
+  .card{padding:14px 15px;}
+  .card .card-title{font-size:0.98rem;}
+
+  .subscribe{padding:20px 18px; margin-top:36px;}
+  .subscribe h2{font-size:1.1rem;}
+
+  .article-page{padding:22px 18px 50px;}
+  .article-title{font-size:1.5rem;}
 }
