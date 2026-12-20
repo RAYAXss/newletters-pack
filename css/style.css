@@ -204,12 +204,17 @@ main{max-width:1360px; margin:0 auto; padding:0 40px 50px;}
 
 .subscribe{
   margin-top:50px; padding:26px 30px; border-radius:18px;
-  background:var(--yellow);
-  border:2px solid var(--ink); box-shadow:var(--shadow-lg);
+  background:#fff;
+  border:2px dashed var(--ink);
   display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;
 }
+.wip-badge{
+  display:inline-block; font-family:'Fraunces', serif; font-weight:700; font-size:0.78rem;
+  background:var(--yellow); color:var(--ink); border:1.5px solid var(--ink);
+  padding:3px 10px; border-radius:999px; margin-bottom:10px;
+}
 .subscribe h2{margin:0 0 6px; font-family:'Fraunces', serif; font-size:1.3rem;}
-.subscribe p{color:#4a3f1a; margin:0; max-width:620px; font-size:0.92rem;}
+.subscribe p{color:var(--text-dim); margin:0; max-width:620px; font-size:0.92rem;}
 
 footer{
   text-align:left; color:var(--text-dim); font-size:0.8rem;
