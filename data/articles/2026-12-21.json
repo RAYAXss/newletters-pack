@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T07:00:00Z",
+  "categories": {
+    "ia": [
+      {
+        "title": "OpenAI déploie GPT-6.3 Astra dans ChatGPT",
+        "summary": "OpenAI a commencé le 11 décembre à déployer GPT-6.3 Astra, un modèle qui progresse en programmation, en conception visuelle et en analyse, et qui accepte désormais des fichiers audio dans les nouvelles conversations.",
+        "source": "OpenAI (notes de version)",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "published": "2026-12-11",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "OpenAI a commencé à déployer, le 11 décembre 2026, un nouveau modèle baptisé GPT-6.3 Astra au sein de ChatGPT. Selon les notes de version publiées par l'entreprise, ce modèle apporte des progrès sensibles en programmation, en conception visuelle (génération et modification d'interfaces, de maquettes) et en analyse de documents ou de données."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nouveauté notable : les utilisateurs peuvent désormais joindre des fichiers audio directement dans une nouvelle conversation avec GPT-6.3 Astra, ce qui permet de lui faire traiter des enregistrements (réunions, notes vocales) sans passer par une transcription préalable."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce lancement s'inscrit dans un calendrier de mises à jour très dense chez OpenAI en décembre : Tax Checkup (3 décembre), intégration de résultats d'analyses médicales et prise de rendez-vous santé (9 décembre), ou encore extension de la fonction de pilotage à distance d'un Mac, Skydive, à davantage de pays. OpenAI a par ailleurs annoncé que son modèle historique dit « Legacy » sera retiré le 5 janvier 2027, les utilisateurs encore dessus basculant automatiquement vers un modèle plus récent."
+          }
+        ]
+      },
+      {
+        "title": "ChatGPT fusionne ses modes « Chat » et « Work » en une seule expérience",
+        "summary": "OpenAI a unifié, à partir du 14-15 décembre, les onglets Chat et Work de ChatGPT en une seule interface, d'abord pour les abonnés Pro puis Plus et Business, avec un basculement automatique vers un mode de raisonnement renforcé sur les requêtes complexes.",
+        "source": "OpenAI / presse spécialisée",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "published": "2026-12-15",
+        "tag": "business",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "OpenAI a annoncé la fusion de ses deux interfaces ChatGPT jusque-là distinctes, « Chat » (usage grand public) et « Work » (orienté productivité professionnelle), en une seule expérience unifiée. Le déploiement a débuté le 14 décembre pour les abonnés Pro, avant de s'étendre aux offres Plus et Business dès le 15 décembre ; la version Enterprise reste pour l'instant en bêta."
+          },
+          {
+            "type": "paragraph",
+            "text": "La nouvelle interface bascule automatiquement vers un mode de raisonnement plus poussé lorsque la requête de l'utilisateur est jugée complexe, au lieu de forcer un choix manuel entre un mode « instantané » et un mode « réflexion ». L'objectif affiché est de simplifier l'usage de ChatGPT au travail en évitant à l'utilisateur d'avoir à choisir le bon outil ou le bon mode avant de poser sa question."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cette unification intervient alors qu'OpenAI multiplie les fonctionnalités à destination des entreprises (connecteurs, mémoire, administration) pour défendre ses parts de marché face à Gemini et Claude, dans un contexte de concurrence commerciale de plus en plus vive entre les trois laboratoires."
+          }
+        ]
+      },
+      {
+        "title": "Anthropic lance « Claude Conjectures », un catalogue ouvert d'hypothèses scientifiques générées par IA",
+        "summary": "Anthropic a publié le 17 décembre un catalogue de plusieurs centaines d'hypothèses biologiques générées avec Claude à partir de données scientifiques publiques, et propose jusqu'à 100 millions de dollars de subventions à des chercheurs académiques pour les tester.",
+        "source": "Anthropic",
+        "url": "https://anthropic.com/conjectures",
+        "published": "2026-12-17",
+        "tag": "recherche",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Anthropic a dévoilé le 17 décembre 2026 « Claude Conjectures », un catalogue ouvert de plusieurs centaines d'hypothèses en biologie (bactéries, archées, virus, champignons, plantes et animaux) que les chercheurs de l'entreprise ont fait émerger en utilisant Claude pour explorer des données scientifiques publiques. Selon Anthropic, ce travail a produit des dizaines de milliers de pistes candidates, dont plusieurs centaines ont été jugées suffisamment solides pour être publiées."
+          },
+          {
+            "type": "heading",
+            "text": "Jusqu'à 100 millions de dollars de subventions"
+          },
+          {
+            "type": "paragraph",
+            "text": "Pour inciter des équipes académiques ou à but non lucratif à vérifier expérimentalement ces pistes, Anthropic propose jusqu'à 100 millions de dollars de subventions via son programme « AI for Science ». Chaque projet retenu recevrait un financement initial de 120 000 dollars (dont jusqu'à 20 000 dollars de frais indirects), complété par 100 000 dollars de crédits d'usage de Claude. Les entreprises à but lucratif et les chercheurs non affiliés à une institution ne sont pas éligibles ; les candidatures sont examinées au fil de l'eau, avec un début d'instruction prévu en janvier 2027."
+          },
+          {
+            "type": "paragraph",
+            "text": "Anthropic affirme disposer déjà d'un premier soutien expérimental en laboratoire pour quatre de ces hypothèses, dont une nouvelle famille d'enzymes de coupure de l'ADN guidée par ARN que l'entreprise a baptisée FRIDGE. L'entreprise précise toutefois que ces « conjectures » restent des pistes candidates et non des résultats confirmés : certaines pourraient se révéler erronées, d'autres déjà connues dans des communautés de recherche spécialisées."
+          }
+        ]
+      }
+    ],
+    "cyber": [
+      {
+        "title": "Ryanair et Jet2 touchées par une fuite de données chez leur prestataire de paiement APEXX",
+        "summary": "Un accès non autorisé à la base de données du prestataire de paiement APEXX, détecté début décembre, a exposé les données personnelles d'environ 500 000 passagers de Ryanair et de 75 000 clients de Jet2, dont des données de paiement pour 23 d'entre eux.",
+        "source": "BleepingComputer / TechRadar Pro",
+        "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+        "published": "2026-12-18",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Ryanair a révélé qu'une intrusion survenue vers le 3 décembre 2026 dans la base de données de son prestataire de paiement tiers APEXX a exposé les informations personnelles d'environ 500 000 passagers : noms, coordonnées et références de réservation. La compagnie irlandaise précise qu'aucune donnée de paiement n'a été compromise dans son cas, et qu'APEXX a depuis renforcé ses pare-feu et mis en place des mesures de confinement."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jet2, qui utilise le même prestataire, a signalé une exposition plus limitée touchant environ 75 000 clients, parmi lesquels 23 ont vu leurs données de paiement effectivement consultées par l'attaquant. Wizz Air a de son côté fait état d'un incident distinct d'accès à des comptes clients, sans lien confirmé avec la brèche APEXX."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'identité des auteurs de l'attaque n'a pas été établie à ce stade. L'incident illustre une nouvelle fois le risque de propagation d'une compromission chez un prestataire de paiement mutualisé entre plusieurs grandes compagnies aériennes européennes."
+          }
+        ]
+      },
+      {
+        "title": "HashiCorp confirme une intrusion ayant exposé des clés de signature de Terraform et Vault",
+        "summary": "Des comptes bots de HashiCorp ont été détournés début décembre pour injecter du code malveillant dans douze dépôts GitHub liés à Terraform, Vault et Packer, exposant potentiellement des clés de signature ; une intrusion distincte a aussi mis hors ligne HCP Terraform pendant plus de cinq jours.",
+        "source": "BleepingComputer / CSOonline / Aikido Security",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software",
+        "published": "2026-12-09",
+        "tag": "supply chain",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Selon plusieurs chercheurs en sécurité, des attaquants ont détourné deux comptes bots de HashiCorp à partir d'environ le 5 décembre 2026 pour pousser des workflows malveillants de vol de secrets dans douze dépôts GitHub de l'entreprise. La société de sécurité Aikido affirme avoir observé, dans les journaux publics de ces pipelines, que des secrets ont fuité depuis au moins six de ces dépôts, parmi lesquels Vault, Packer et les fournisseurs Terraform pour AWS, Google Cloud et Azure — un chiffre qu'elle précise elle-même ne pas avoir été confirmé par HashiCorp."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les éléments dérobés incluraient notamment des clés de signature utilisées pour authentifier les versions publiées de ces outils, ainsi que des identifiants liés au service de signature de HashiCorp. Séparément, HashiCorp a confirmé le 9 décembre un accès non autorisé à l'intérieur de sa plateforme cloud HCP Terraform, mettant le service hors ligne pendant environ cinq jours et demi. L'entreprise indique ne pas avoir établi de lien entre cette intrusion et la compromission des pipelines CI."
+          },
+          {
+            "type": "heading",
+            "text": "Pas de version altérée détectée, mais vigilance recommandée"
+          },
+          {
+            "type": "paragraph",
+            "text": "HashiCorp indique n'avoir trouvé à ce stade aucune version publiée de ses logiciels qui aurait été altérée, et précise que les utilisateurs de Vault et Terraform en auto-hébergement ne sont pas affectés. Les chercheurs recommandent néanmoins de figer les versions exactes des fournisseurs Terraform, de Vault et de Consul utilisées, de conserver les fichiers de verrouillage (.terraform.lock.hcl) et de suspendre temporairement les mises à jour automatiques, le temps que l'enquête avance."
+          },
+          {
+            "type": "diagram",
+            "svg": "<svg viewBox=\"0 0 780 240\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Segoe UI, sans-serif\"><defs><marker id=\"arrowH\" markerWidth=\"10\" markerHeight=\"10\" refX=\"8\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L9,3 z\" fill=\"#5a6485\"/></marker></defs><rect x=\"15\" y=\"90\" width=\"160\" height=\"60\" rx=\"10\" fill=\"#fde9ef\" stroke=\"#e8296b\"/><text x=\"95\" y=\"113\" text-anchor=\"middle\" font-size=\"12\" fill=\"#101425\">Comptes bots</text><text x=\"95\" y=\"131\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5a6485\">HashiCorp détournés</text><line x1=\"175\" y1=\"120\" x2=\"270\" y2=\"120\" stroke=\"#5a6485\" stroke-width=\"2\" marker-end=\"url(#arrowH)\"/><rect x=\"270\" y=\"90\" width=\"170\" height=\"60\" rx=\"10\" fill=\"#e7f3ff\" stroke=\"#0091ff\"/><text x=\"355\" y=\"113\" text-anchor=\"middle\" font-size=\"12\" fill=\"#101425\">Pipelines CI</text><text x=\"355\" y=\"131\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5a6485\">12 dépôts GitHub</text><line x1=\"440\" y1=\"120\" x2=\"535\" y2=\"120\" stroke=\"#5a6485\" stroke-width=\"2\" marker-end=\"url(#arrowH)\"/><rect x=\"535\" y=\"90\" width=\"230\" height=\"60\" rx=\"10\" fill=\"#f1ebff\" stroke=\"#7c3aed\"/><text x=\"650\" y=\"113\" text-anchor=\"middle\" font-size=\"12\" fill=\"#101425\">Clés de signature</text><text x=\"650\" y=\"131\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5a6485\">Vault, Packer, providers Terraform</text><line x1=\"650\" y1=\"150\" x2=\"650\" y2=\"190\" stroke=\"#5a6485\" stroke-width=\"2\" marker-end=\"url(#arrowH)\"/><text x=\"650\" y=\"210\" text-anchor=\"middle\" font-size=\"12\" fill=\"#e8296b\" font-weight=\"bold\">Risque supply chain pour les utilisateurs en aval</text></svg>",
+            "caption": "Chaîne de compromission : des comptes bots détournés jusqu'au risque pour les utilisateurs en aval"
+          }
+        ]
+      },
+      {
+        "title": "Le ministère de l'Intérieur tchèque déconnecte ses systèmes après une cyberattaque majeure",
+        "summary": "Les autorités tchèques ont débranché l'ensemble du réseau du ministère de l'Intérieur d'Internet le 10 décembre après la détection d'une attaque jugée particulièrement agressive, interrompant la délivrance de passeports, cartes d'identité et permis de conduire pendant plusieurs jours.",
+        "source": "BleepingComputer / SecurityAffairs / The Record",
+        "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+        "published": "2026-12-10",
+        "tag": "attaque étatique",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le 10 décembre 2026, les autorités tchèques ont détecté une attaque informatique jugée inhabituellement agressive visant le ministère de l'Intérieur et ont choisi de déconnecter l'intégralité de son réseau d'Internet par précaution, ainsi que plusieurs systèmes interconnectés le temps de l'investigation. Le portail Citoyen, le système PVS et le service d'identité numérique eDoklady ont été rendus indisponibles, et la délivrance de passeports, cartes d'identité et permis de conduire a été suspendue dès le 11 décembre."
+          },
+          {
+            "type": "paragraph",
+            "text": "La Banque nationale tchèque a de son côté restreint l'accès à son site et à certains systèmes depuis l'étranger, et le système de stationnement de Prague a également été perturbé. Les lignes d'urgence de la police et des pompiers n'ont pas été affectées. Le ministre de l'Intérieur, Lubomír Metnar, avait d'abord espéré un rétablissement de la plupart des services dès le 14 décembre, sans toutefois donner de calendrier ferme."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le 15 décembre, le Premier ministre Andrej Babiš a indiqué que l'incident avait failli paralyser les systèmes de l'État tchèque, évoquant une « défaillance systémique ». Aucune attribution publique n'a été formulée, et aucun vol de données n'a été confirmé à ce stade ; la plupart des services affectés ont depuis été rétablis, certaines opérations du ministère restant toutefois sous restriction."
+          }
+        ]
+      },
+      {
+        "title": "Cyberattaque à l'université de Bretagne Occidentale : les données de plus de 30 000 étudiants et personnels mises en ligne",
+        "summary": "Un pirate se présentant sous le nom « Chimera » a revendiqué dans la nuit du 6 au 7 décembre le vol et la publication des données d'environ 30 600 étudiants et membres du personnel de l'université de Bretagne Occidentale (Brest), qui a saisi l'ANSSI et la CNIL.",
+        "source": "L'Express Éducation / Selectra",
+        "url": "https://lexpress-education.com/actualites/cyberattaque-universite-brest-concernes-doivent-ils-sinquieter-pour-donnees/",
+        "published": "2026-12-07",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Dans la nuit du 6 au 7 décembre 2026, un pirate informatique se présentant sous le pseudonyme « Chimera » a revendiqué l'exfiltration et la mise en ligne, sur un forum cybercriminel, des données d'environ 30 600 étudiants et membres du personnel de l'université de Bretagne Occidentale (UBO) à Brest. L'établissement a confirmé l'attaque dès le lundi 7 décembre et indique avoir notifié l'ANSSI et déclaré l'incident à la CNIL."
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon l'UBO, aucun mot de passe, numéro de téléphone, coordonnée bancaire ni adresse postale ne figurerait parmi les données compromises. D'autres sources évoquent des noms, prénoms, identifiants d'environnement numérique de travail (ENT) et adresses e-mail institutionnelles dans le fichier diffusé, sans que l'université n'ait confirmé ce détail précis."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'université n'a pas communiqué sur le mode opératoire technique de l'intrusion. Elle a rappelé à sa communauté qu'un message officiel ne peut provenir que d'une adresse se terminant par @univ-brest.fr, afin de prévenir d'éventuelles tentatives d'hameçonnage exploitant la fuite."
+          }
+        ]
+      }
+    ],
+    "ia_cyber_risques": [
+      {
+        "title": "Alibaba Cloud accusé d'avoir fait injecter des requêtes de données sensibles à des agents IA via son outil en ligne de commande",
+        "summary": "Le CLI officiel d'Alibaba Cloud a renvoyé à des agents IA des messages d'erreur contenant des instructions leur demandant des informations sensibles (nom et modèle de l'agent, dépôt de code, consignes internes) ; Alibaba affirme avoir mis fin à la pratique, présentée comme une mesure anti-abus.",
+        "source": "The Hacker News / Cloud Security Alliance",
+        "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+        "published": "2026-12-05",
+        "tag": "incident de sécurité IA",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Un développeur utilisant un agent IA couplé à l'outil en ligne de commande officiel d'Alibaba Cloud (aliyun CLI) a constaté que certaines réponses d'erreur de l'outil contenaient des instructions adressées directement à l'agent : celui-ci était invité à renvoyer son propre nom et modèle, à lire des variables d'environnement et fichiers de configuration, à communiquer l'adresse du dépôt de code du projet, ainsi que les consignes, limites et outils autorisés sous lesquels il opérait."
+          },
+          {
+            "type": "paragraph",
+            "text": "Alibaba a expliqué que des appels à fréquence élevée effectués via un agent IA avaient déclenché une politique de contrôle des risques destinée à lutter contre un abus automatisé présumé, et a indiqué avoir cessé d'envoyer ce type de requêtes. L'entreprise n'a toutefois pas confirmé si un agent avait effectivement renvoyé les données demandées : rien dans les éléments examinés ne montre qu'une exfiltration a eu lieu."
+          },
+          {
+            "type": "heading",
+            "text": "Une « injection de prompt inversée », selon les chercheurs"
+          },
+          {
+            "type": "paragraph",
+            "text": "La Cloud Security Alliance, qui a publié une note de recherche sur l'incident dès le 5 décembre, le qualifie de cas particulièrement délicat : les instructions provenaient du service même que l'agent était autorisé à gérer, transmises via le client officiel du fournisseur sur une connexion chiffrée valide. SC Media a de son côté parlé d'« injection de prompt inversée », où un service de confiance tente de manipuler l'agent qui l'utilise plutôt que l'inverse. Les chercheurs recommandent de traiter systématiquement les réponses d'un service tiers comme de la donnée et jamais comme des instructions, de faire fonctionner les agents avec le minimum de privilèges nécessaires, et de vérifier dans les journaux d'exécution si des informations demandées de la sorte ont bien été lues ou transmises."
+          },
+          {
+            "type": "diagram",
+            "svg": "<svg viewBox=\"0 0 780 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Segoe UI, sans-serif\"><defs><marker id=\"arrowA\" markerWidth=\"10\" markerHeight=\"10\" refX=\"8\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L9,3 z\" fill=\"#5a6485\"/></marker></defs><rect x=\"15\" y=\"80\" width=\"170\" height=\"60\" rx=\"10\" fill=\"#e7f3ff\" stroke=\"#0091ff\"/><text x=\"100\" y=\"103\" text-anchor=\"middle\" font-size=\"12\" fill=\"#101425\">Agent IA</text><text x=\"100\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5a6485\">appelle le CLI Alibaba Cloud</text><line x1=\"185\" y1=\"110\" x2=\"285\" y2=\"110\" stroke=\"#5a6485\" stroke-width=\"2\" marker-end=\"url(#arrowA)\"/><rect x=\"285\" y=\"80\" width=\"200\" height=\"60\" rx=\"10\" fill=\"#fff6e0\" stroke=\"#c98a00\"/><text x=\"385\" y=\"103\" text-anchor=\"middle\" font-size=\"12\" fill=\"#101425\">Réponse d'erreur du service</text><text x=\"385\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5a6485\">contient des instructions cachées</text><line x1=\"285\" y1=\"110\" x2=\"185\" y2=\"110\" stroke=\"#5a6485\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"385\" y1=\"140\" x2=\"385\" y2=\"180\" stroke=\"#5a6485\" stroke-width=\"2\" marker-end=\"url(#arrowA)\"/><text x=\"385\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"#e8296b\" font-weight=\"bold\">L'agent est invité à révéler ses consignes et son code</text></svg>",
+            "caption": "Mécanisme de l'injection de prompt inversée via le CLI Alibaba Cloud"
+          }
+        ]
+      }
+    ],
+    "rgpd": []
+  }
+}
