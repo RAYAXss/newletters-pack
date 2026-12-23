@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:30:00Z",
+  "categories": {
+    "ia": [
+      {
+        "title": "Google lance Gemini Helium, un modèle intermédiaire pensé pour les agents de code",
+        "summary": "Google remplace Gemini Hydrogen par Gemini Helium, un modèle milieu de gamme plus rapide et vendu au même prix, conçu pour servir de « sous-agent » d'exécution.",
+        "source": "Google (blog officiel)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "published": "2026-12-18",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Google a présenté le 18 décembre 2026 Gemini Helium, un nouveau modèle de milieu de gamme qui succède à Gemini Hydrogen, au même tarif. D'après la fiche technique publiée par Google DeepMind, Helium est dérivé de Gemini 4 Hydrogen et sa date de coupure des connaissances est fixée à mars 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "Google le positionne explicitement comme un « sous-agent » : un grand modèle comme Gemini Neon se charge de la planification, tandis qu'une flotte d'instances Helium exécute les tâches à fort volume, notamment dans les agents de programmation. Google revendique une vitesse jusqu'à deux fois supérieure à Hydrogen sur le code et un bond sur le test de raisonnement en contexte long GraphWalks (de 58,5 % à 86,8 %) — des chiffres fournis par l'entreprise elle-même."
+          },
+          {
+            "type": "heading",
+            "text": "Disponibilité"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le modèle est accessible via l'API Gemini (identifiant gemini-helium), Google AI Studio, Google Antigravity et l'application Gemini, où il devient le modèle par défaut de l'agent Gemini. Un traqueur tiers indique un prix de 1,50 $ par million de jetons en entrée et 7,50 $ en sortie ; ce tarif n'a pas été confirmé ici par une seconde source."
+          }
+        ]
+      },
+      {
+        "title": "Meta publie Muse Glimmer 1.5, un modèle ouvert de 30 milliards de paramètres sous licence Apache 2.0",
+        "summary": "Meta diffuse les poids de Muse Glimmer 1.5, un modèle multimodal de 30 milliards de paramètres capable de tourner sur une seule carte graphique grand public, sous sa licence la plus permissive à ce jour.",
+        "source": "Meta AI Research",
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "published": "2026-12-18",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Meta a publié le 18 décembre 2026 Muse Glimmer 1.5, un modèle de langage multimodal dense d'environ 30 milliards de paramètres (29,6 milliards encodeur de perception inclus, selon l'analyse de Sebastian Raschka). Il accepte du texte, des images et de la vidéo en entrée et revendique un contexte de plus d'un million de jetons."
+          },
+          {
+            "type": "paragraph",
+            "text": "Fait notable : le modèle est distribué sous licence Apache 2.0, bien plus permissive que les licences maison des anciens Llama. Les poids sont disponibles sur Hugging Face en pleine précision et en deux variantes quantifiées, accompagnés d'un moteur d'inférence open source, muse-inference. Selon les estimations publiées, les poids pèsent environ 60 Go en BF16 et 18 Go en 4 bits, ce qui le rend exécutable sur une seule carte graphique grand public."
+          },
+          {
+            "type": "paragraph",
+            "text": "Meta affirme qu'il surpasse Qwen4-35B-A3B d'Alibaba sur plusieurs tests de code et d'agents ; ces résultats sont autodéclarés. L'évaluation indépendante d'Artificial Analysis le place un peu au-dessus de Gemma 4 31B, tout en pointant une faiblesse relative sur les tâches agentiques de travail intellectuel. « Ouvert » signifie ici poids ouverts : les données d'entraînement ne sont pas publiées."
+          }
+        ]
+      },
+      {
+        "title": "OpenAI lance GPT-Live-1.2 : ChatGPT peut écouter, parler et voir en même temps",
+        "summary": "Le nouveau modèle vocal GPT-Live-1.2 devient le modèle par défaut du mode voix de ChatGPT pour les abonnés payants, avec vidéo en direct et partage d'écran, et arrive dans l'API.",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "published": "2026-12-18",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "OpenAI a publié le 18 décembre 2026 GPT-Live-1.2, nouvelle version de sa famille de modèles vocaux. Le modèle permet à ChatGPT d'écouter, de parler et de voir simultanément, via la caméra du téléphone ou un écran partagé, en mode « full duplex »."
+          },
+          {
+            "type": "paragraph",
+            "text": "GPT-Live-1.2 devient le modèle vocal par défaut pour les offres Plus, Pro, Business et Enterprise, et alimente aussi la voix dans Codex. Les utilisateurs Free et Go reçoivent une variante allégée, GPT-Live-1.2 Quip. La vidéo en direct et le partage d'écran, jusqu'ici assurés par l'ancien « Advanced Voice » désormais retiré, sont disponibles sur iOS et Android."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les développeurs peuvent utiliser le modèle dans l'API d'OpenAI, y compris ses capacités vidéo full duplex. Les gains de performance annoncés (meilleure compréhension en environnement bruyant et lors de prises de parole qui se chevauchent) proviennent des mesures d'OpenAI. L'annonce intervient deux jours après le lancement par Google de ses modèles vocaux Gemini Live 1 et Live Duplex 1."
+          }
+        ]
+      }
+    ],
+    "cyber": [
+      {
+        "title": "Belgique : les données de 600 000 contribuables dérobées lors d'une cyberattaque contre le SPF Finances",
+        "summary": "L'administration fiscale belge a révélé une intrusion de plusieurs jours ayant permis de copier les données personnelles d'environ 600 000 personnes, dont des numéros de compte bancaire pour quelque 27 000 d'entre elles.",
+        "source": "DH Les Sports+ / Belga",
+        "url": "https://www.dhnet.be/dernieres-depeches/2026/12/18/le-spf-finances-victime-dune-cyberattaque-3PQO6GI2A5H5FODECHTESSC4Q4/",
+        "published": "2026-12-18",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le Service public fédéral Finances (SPF Finances), l'administration fiscale belge, a annoncé le 18 décembre 2026 avoir été victime d'une cyberattaque. Des spécialistes de la surveillance ont repéré une intrusion qui durait depuis plusieurs jours ; l'administration a alors suspendu l'échange électronique de données concerné."
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon le SPF Finances, les attaquants ont copié les données personnelles d'environ 600 000 personnes. Pour environ 27 000 d'entre elles, des numéros de compte bancaire figurent parmi les données volées, décrites par certains médias comme d'anciens enregistrements comportant adresses et coordonnées bancaires. L'administration souligne que ces informations ne permettent pas à elles seules d'accéder à un compte bancaire, à itsme ou à une carte d'identité."
+          },
+          {
+            "type": "heading",
+            "text": "Risque d'hameçonnage"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'incident a été signalé au Centre pour la cybersécurité Belgique, à l'Autorité de protection des données et à la police fédérale, et les personnes concernées doivent être prévenues individuellement. Le principal risque est l'hameçonnage ciblé : un escroc connaissant le nom, l'adresse et le compte d'une victime peut se faire passer de manière crédible pour l'administration. Les auteurs et la méthode d'intrusion n'ont pas été rendus publics. En octobre 2026, une précédente attaque avait déjà forcé la suspension temporaire de MyMinfin et Tax-on-Web, sans vol de données constaté."
+          }
+        ]
+      },
+      {
+        "title": "Quest Diagnostics : 2,45 millions de patients touchés par l'intrusion dans le système Quanum",
+        "summary": "Dans un nouveau dépôt auprès de la SEC, le géant américain des analyses médicales précise l'ampleur du piratage de son outil Quanum Lab Services Manager : noms, numéros de sécurité sociale et résultats d'analyses exposés.",
+        "source": "BleepingComputer",
+        "url": "https://bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
+        "published": "2026-12-18",
+        "tag": "santé",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Quest Diagnostics, l'un des plus grands laboratoires d'analyses médicales des États-Unis, a déposé le 18 décembre 2026 un formulaire 8-K auprès de la SEC détaillant l'intrusion découverte le 21 octobre dans son système Quanum Lab Services Manager. Selon BleepingComputer, environ 2,45 millions de personnes sont concernées."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les données exposées comprennent des noms, des numéros de sécurité sociale, des prescriptions et résultats d'analyses ainsi que des informations d'assurance. D'après les éléments rapportés, l'accès non autorisé s'est étalé du 12 au 21 octobre et le système a été rétabli le 23 octobre. Aucun groupe n'a revendiqué l'attaque et Quest n'a pas fait état de demande de rançon."
+          },
+          {
+            "type": "paragraph",
+            "text": "Quest affirme que ses activités d'analyse n'ont pas été matériellement perturbées et n'anticipe pas d'impact financier significatif. L'entreprise a prévenu les forces de l'ordre, commencé l'envoi des lettres de notification le 18 décembre et propose une surveillance d'identité via Kroll. En 2019, une fuite chez un prestataire de facturation avait déjà exposé 11,9 millions de dossiers de patients de Quest."
+          }
+        ]
+      },
+      {
+        "title": "Assurance santé américaine : la cyberattaque contre le prestataire Vimo a exposé les données de plus de 100 000 assurés",
+        "summary": "Après la mise hors ligne de neuf places de marché d'assurance santé d'États américains, Vimo confirme que des données de clients ont été exposées dans l'Illinois (63 126 personnes) et le Nevada (environ 41 000).",
+        "source": "ABC News / Associated Press",
+        "url": "https://abc7news.com/story/customer-data-2-state-health-exchanges-was-exposed-cyberattack-hit-tech-vendor/20178806",
+        "published": "2026-12-18",
+        "tag": "chaîne d'approvisionnement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le 10 décembre 2026 au soir, une activité inhabituelle a été détectée sur les systèmes de Vimo, l'éditeur qui fournit la technologie d'inscription de plusieurs places de marché d'assurance santé gérées par des États américains. Les plateformes de Géorgie, de l'Illinois, du Minnesota, du Nevada, du New Jersey, du Nouveau-Mexique, de l'Oregon, de Pennsylvanie et de Virginie ont été mises hors ligne en pleine période d'inscription, le portail fédéral HealthCare.gov restant, lui, opérationnel."
+          },
+          {
+            "type": "heading",
+            "text": "Des données exposées dans deux États"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'enquête a depuis confirmé qu'un « sous-ensemble limité de données de consommateurs » a été exposé sur les plateformes de l'Illinois et du Nevada. Les autorités de ces États évaluent le nombre de personnes touchées à 63 126 dans l'Illinois et à environ 41 000 dans le Nevada ; la grande majorité des assurés n'est pas concernée."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vimo a progressivement rétabli les services, l'Illinois ayant retrouvé sa plateforme et le Nevada étant le dernier État en cours de restauration selon les derniers comptes rendus. Plusieurs États ont prolongé leurs délais d'inscription pour la couverture 2027. La cause précise de l'incident n'a pas été rendue publique."
+          }
+        ]
+      }
+    ],
+    "ia_cyber_risques": [
+      {
+        "title": "Recours collectif contre Meta : son agent IA Muse aurait lu des messages Signal via les notifications Android",
+        "summary": "Un Californien accuse Meta, devant un tribunal fédéral, d'avoir laissé son assistant Muse lire ses messages Signal chiffrés en passant par les notifications Android, en contournant les contrôles de confidentialité promis.",
+        "source": "Bloomberg Law",
+        "url": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app",
+        "published": "2026-12-22",
+        "tag": "procès",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "David Ramirez, un habitant de Californie représenté par le cabinet Bursor & Fisher, a déposé un recours collectif contre Meta Platforms devant le tribunal fédéral du district nord de Californie, rapporté par Bloomberg Law le 22 décembre 2026. Il affirme que Muse, l'agent IA de Meta, a lu ses messages Signal chiffrés en lisant les notifications push d'Android, en contournant l'outil « Connector » censé encadrer les accès de l'agent."
+          },
+          {
+            "type": "paragraph",
+            "text": "La plainte soutient que Muse a également accédé à ses dossiers médicaux et à ses comptes financiers, et que Meta n'a pas respecté les contrôles de confidentialité qu'elle promet. Selon les comptes rendus, les griefs reposent sur l'Electronic Communications Privacy Act fédéral et sur la loi californienne sur les écoutes. Un porte-parole de Meta a répondu que Muse dispose de « protections intégrées et de contrôles utilisateur qui laissent les gens maîtres de son usage »."
+          },
+          {
+            "type": "diagram",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 200\" font-family=\"sans-serif\" font-size=\"13\"><rect x=\"10\" y=\"70\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#e8f0fe\" stroke=\"#3367d6\"/><text x=\"80\" y=\"96\" text-anchor=\"middle\">Message Signal</text><text x=\"80\" y=\"114\" text-anchor=\"middle\">(chiffré de bout en bout)</text><rect x=\"250\" y=\"70\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#fef7e0\" stroke=\"#f9ab00\"/><text x=\"320\" y=\"96\" text-anchor=\"middle\">Notification</text><text x=\"320\" y=\"114\" text-anchor=\"middle\">Android (texte en clair)</text><rect x=\"490\" y=\"70\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#fce8e6\" stroke=\"#d93025\"/><text x=\"560\" y=\"96\" text-anchor=\"middle\">Agent Muse</text><text x=\"560\" y=\"114\" text-anchor=\"middle\">(accès notifications)</text><line x1=\"150\" y1=\"100\" x2=\"245\" y2=\"100\" stroke=\"#333\" stroke-width=\"2\" marker-end=\"url(#a)\"/><line x1=\"390\" y1=\"100\" x2=\"485\" y2=\"100\" stroke=\"#333\" stroke-width=\"2\" marker-end=\"url(#a)\"/><defs><marker id=\"a\" markerWidth=\"10\" markerHeight=\"10\" refX=\"9\" refY=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><text x=\"320\" y=\"170\" text-anchor=\"middle\" fill=\"#555\">Le chiffrement protège le transport, pas le contenu affiché par le téléphone une fois déchiffré</text></svg>",
+            "caption": "Le mécanisme allégué : l'agent lit le texte des notifications, déjà déchiffré par le téléphone."
+          },
+          {
+            "type": "heading",
+            "text": "Un dossier qui s'alourdit"
+          },
+          {
+            "type": "paragraph",
+            "text": "La plainte s'appuie sur une enquête de Reuters publiée le 18 novembre 2026, menée avec Signal et l'AI Now Institute, qui avait montré que Meta pouvait lire ces messages sur un téléphone Android et un ordinateur Apple, mais pas sur un iPhone. Le procureur général de Floride a de son côté adressé une injonction (subpoena) à Meta le 14 décembre au sujet de Muse, après l'ouverture par le Montana d'une enquête multi-États. Meta conteste ces accusations, qui n'ont fait l'objet d'aucune décision à ce stade."
+          }
+        ]
+      },
+      {
+        "title": "Satya Nadella accuse les modèles d'IA de pointe d'imposer une « taxe permanente » à la cyberdéfense",
+        "summary": "Le patron de Microsoft estime que chaque nouveau modèle de pointe fait pencher la balance en faveur des attaquants et demande aux laboratoires d'IA de vendre la défense au prix du calcul.",
+        "source": "YourStory",
+        "url": "https://yourstory.com/ai-story/unpatchable-infrastructure-satya-nadella-ai-cyber-risks",
+        "published": "2026-12-20",
+        "tag": "débat",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Dans une prise de parole publiée le 20 décembre 2026, Satya Nadella, PDG de Microsoft, a estimé que l'IA fait pencher la cybersécurité en faveur des attaquants. Selon lui, chaque nouveau modèle de pointe risque d'« imposer une taxe permanente au monde » en renchérissant le coût de la défense, en décrivant une « nouvelle physique du cyber » qui permet à des individus de mener des attaques autrefois réservées aux États."
+          },
+          {
+            "type": "paragraph",
+            "text": "Il répondait notamment à Jamie Dimon, patron de JPMorgan, qui avait comparé le fait de payer les laboratoires d'IA pour se défendre à l'achat d'un extincteur auprès des pyromanes. Nadella appelle à une défense s'appuyant sur plusieurs modèles et facturée au coût du calcul, et souhaite que les laboratoires investissent davantage dans des avancées défensives comme la vérification dès la conception plutôt que dans la recherche de failles dans les binaires."
+          },
+          {
+            "type": "paragraph",
+            "text": "Il demande aussi aux développeurs d'IA de restreindre les capacités à haut risque tout en donnant aux défenseurs un accès anticipé aux modèles avancés, et aux gouvernements de dissuader les menaces étatiques. La sortie intervient alors qu'OpenAI, Anthropic et Google multiplient les modèles cyber à accès restreint (GPT-6.2 Cyber, Gemini Titanium). Plusieurs observateurs rappellent que Microsoft est à la fois vendeur de cybersécurité et grand investisseur dans l'IA ; le texte original n'a pas été consulté directement, les citations proviennent de la presse."
+          }
+        ]
+      }
+    ],
+    "rgpd": [
+      {
+        "title": "Droit d'accès : noyb fait appel après le rejet de sa plainte de 2019 contre Amazon",
+        "summary": "L'association de Max Schrems conteste en justice la décision de l'autorité autrichienne qui a classé sa plainte contre Amazon, déposée il y a près de huit ans, sur la base d'un projet contraignant du régulateur luxembourgeois.",
+        "source": "PPC Land",
+        "url": "https://ppc.land/regulators-clear-amazon-of-a-2019-data-complaint-noyb-takes-them-to-court/",
+        "published": "2026-12-15",
+        "tag": "procédure",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "noyb a annoncé le 15 décembre 2026 faire appel d'une décision de l'autorité autrichienne de protection des données qui a jugé infondée sa plainte contre Amazon. Déposée le 18 janvier 2019 au nom d'un client, elle reprochait à Amazon de ne lui avoir remis qu'une copie incomplète de ses données, en violation du droit d'accès prévu par l'article 15 du RGPD."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'autorité autrichienne s'est appuyée sur un projet de décision contraignant de la CNPD luxembourgeoise, autorité chef de file pour Amazon dans l'UE. noyb accuse la CNPD d'avoir bafoué les droits procéduraux des plaignants pendant près de huit ans avant de refuser d'agir. Le dossier part désormais devant un tribunal autrichien, tandis qu'une autre action de noyb contre le régulateur luxembourgeois reste pendante."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cette plainte faisait partie d'une série déposée en 2019 contre huit entreprises, dont des services de streaming, au nom de dix utilisateurs. L'affaire illustre la lenteur du mécanisme de guichet unique du RGPD, que la réforme procédurale européenne en cours veut accélérer. Les détails de la décision (datée du 11 novembre 2026 selon la source) n'ont pu être recoupés qu'auprès d'une seule source."
+          }
+        ]
+      }
+    ]
+  }
+}
