@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T05:45:51Z",
+  "categories": {
+    "ia": [
+      {
+        "title": "SK hynix lance la production de masse de ses mémoires HBM4E pour l'IA",
+        "summary": "Le fabricant coréen démarre plus tôt que prévu, avec une version de 32 Go. Ces mémoires ultrarapides équipent les processeurs qui font tourner les grands modèles d'IA.",
+        "source": "The Korea Times",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+        "published": "2026-12-27",
+        "tag": "business",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "SK hynix a annoncé le 27 décembre la production de masse de sa mémoire HBM4E, attendue à l'origine pour début 2027. La HBM est une mémoire empilée en couches, placée au plus près des processeurs d'IA pour les alimenter en données."
+          },
+          {
+            "type": "heading",
+            "text": "Une version plus petite d'abord"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'entreprise prévoyait de commencer par une version à 12 couches de 48 Go, dont des échantillons ont été livrés en juin. La demande s'est déplacée vers le modèle à 8 couches de 32 Go, qui passe donc en premier. SK hynix annonce un débit supérieur à 16 gigabits par seconde et par broche, et une efficacité énergétique améliorée de plus de 20 % par rapport à la HBM4."
+          },
+          {
+            "type": "heading",
+            "text": "Une avance à confirmer"
+          },
+          {
+            "type": "paragraph",
+            "text": "SK hynix n'a pas nommé ses clients. Lancer la production ne garantit pas non plus des livraisons en volume. Le cabinet Counterpoint Research prévoit que Samsung passera devant en 2027, avec 40 % du marché de la HBM contre 37 % pour SK hynix, aujourd'hui en tête avec 46 %."
+          }
+        ]
+      },
+      {
+        "title": "Ant Group publie Ling-3.3-flash, un modèle ouvert de 560 milliards de paramètres",
+        "summary": "Le modèle d'inclusionAI traite texte, images et vidéo, sous licence libre MIT. Ses performances ne sont pour l'instant annoncées que par son créateur.",
+        "source": "Neurohive",
+        "url": "https://neurohive.io/en/news/ling-3-3-flash-inclusionai-open-agent-model/",
+        "published": "2026-12-25",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "inclusionAI, l'équipe d'IA ouverte du chinois Ant Group, a mis en ligne les poids de Ling-3.3-flash le 25 décembre sur Hugging Face et ModelScope. La licence MIT autorise l'usage commercial avec très peu de contraintes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le modèle compte 560 milliards de paramètres, mais n'en active qu'environ 25 milliards à la fois. Il accepte du texte, des images et de la vidéo, avec une fenêtre de contexte d'un million de tokens."
+          },
+          {
+            "type": "heading",
+            "text": "Des résultats à vérifier"
+          },
+          {
+            "type": "paragraph",
+            "text": "inclusionAI revendique un score de 41 à l'indice d'Artificial Analysis, contre 30 pour la version précédente. Nous n'avons pas trouvé de mesure indépendante. Sur un test de programmation, FrontierCode-AA 2.0, il arrive dernier des neuf modèles comparés."
+          },
+          {
+            "type": "paragraph",
+            "text": "Malgré son nom, « flash » n'est pas un petit modèle : les fichiers pèsent environ 567 Go, ce qui le réserve à des serveurs spécialisés."
+          }
+        ]
+      },
+      {
+        "title": "Meta dépense plus de 100 millions de dollars par an en licences de presse pour son IA",
+        "summary": "Le chiffre apparaît dans un document judiciaire déposé aux États-Unis. Un seul éditeur toucherait 11,2 millions de dollars par an.",
+        "source": "AOL",
+        "url": "https://www.aol.com/articles/meta-spending-somewhere-north-100-112320000.html",
+        "published": "2026-12-23",
+        "tag": "business",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Des documents déposés le 23 décembre dans le procès qui oppose Entrepreneur Media à Meta lèvent un coin du voile sur les accords entre le groupe et la presse. Le responsable des licences de Meta y évoque un rythme annuel de dépenses « quelque part au-dessus de 100 millions de dollars » pour les contenus d'actualité."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que prévoit un contrat"
+          },
+          {
+            "type": "paragraph",
+            "text": "Un accord d'octobre 2024, signé avec un éditeur dont le nom est masqué, fixe à 11,2 millions de dollars par an l'utilisation des articles en temps réel par l'IA. L'accès aux archives pour l'entraînement coûte 4,39 millions de plus par an, une option que Meta a ensuite activée."
+          },
+          {
+            "type": "heading",
+            "text": "Des chiffres à lire avec prudence"
+          },
+          {
+            "type": "paragraph",
+            "text": "Il s'agit d'un rythme de dépenses, pas du total d'une année écoulée. Le document cite aussi des échanges internes où des salariés s'inquiètent de voir les outils d'IA détourner les lecteurs des sites des éditeurs. Le tribunal ne s'est pas encore prononcé sur ces éléments."
+          }
+        ]
+      },
+      {
+        "title": "Les IA qui tiennent sur un ordinateur portable ont 11 mois de retard sur les meilleures",
+        "summary": "L'institut Epoch AI a mesuré l'écart entre petits modèles ouverts et modèles de pointe. Il se creuse : il dépasserait maintenant 16 mois.",
+        "source": "Unite.AI",
+        "url": "https://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/",
+        "published": "2026-12-22",
+        "tag": "recherche",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Epoch AI a publié le 22 décembre une estimation du retard des modèles ouverts assez légers pour tourner sur un MacBook Pro doté de 48 Go de mémoire. En moyenne, depuis 2024, ils atteignent le niveau des meilleurs modèles au bout de 11,2 mois."
+          },
+          {
+            "type": "heading",
+            "text": "Un écart qui grandit"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce retard serait passé de 6,3 mois en janvier 2024 à 16,2 mois en décembre 2026. Les petits modèles progressent, mais moins vite que les plus puissants."
+          },
+          {
+            "type": "heading",
+            "text": "Tout dépend de la tâche"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le retard est de cinq à sept mois environ pour la programmation par agents et le raisonnement scientifique. Il grimpe à près de 28 mois pour les questions de connaissances sans accès à Internet : un petit modèle a moins de place pour mémoriser des faits. Ces chiffres sont des tendances statistiques, pas une comparaison directe entre deux modèles."
+          }
+        ]
+      }
+    ],
+    "cyber": [
+      {
+        "title": "Vodafone : des coordonnées bancaires de clients britanniques exposées par une cyberattaque",
+        "summary": "Moins de 25 000 clients sont concernés au Royaume-Uni. L'opérateur ne dit pas pour combien d'entre eux des données bancaires ont été consultées.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "published": "2026-12-27",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Vodafone UK a confirmé qu'un tiers non autorisé avait accédé aux données d'une partie de ses clients. L'opérateur dit avoir détecté l'intrusion le 22 décembre et mis aussitôt hors ligne les systèmes touchés."
+          },
+          {
+            "type": "heading",
+            "text": "Les données concernées"
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon le message envoyé aux clients, il peut s'agir de numéros de compte et de codes d'agence bancaires, de numéros de carte partiels, d'adresses e-mail et d'autres coordonnées, ainsi que d'informations sur le compte, comme des achats récents d'appareils. Les mots de passe et codes PIN ne seraient pas concernés. Les données exposées varient d'un client à l'autre."
+          },
+          {
+            "type": "heading",
+            "text": "Ce qu'on ne sait pas"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le chiffre de 25 000 est un plafond pour l'ensemble de l'incident, pas le nombre de coordonnées bancaires exposées. La date d'entrée de l'intrus n'est pas connue. Vodafone a prévenu les autorités britanniques et indique que ses services fonctionnent normalement."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le risque principal est l'arnaque ciblée : un appel ou un SMS qui cite de vraies informations de compte n'est pas une preuve qu'il vient de l'opérateur."
+          }
+        ]
+      },
+      {
+        "title": "Belgique : un incident cyber majeur perturbe la Fédération Wallonie-Bruxelles",
+        "summary": "Plusieurs services sont indisponibles ou difficiles d'accès depuis le 27 décembre. Aucun vol de données personnelles n'est établi à ce stade.",
+        "source": "La Libre",
+        "url": "https://www.lalibre.be/belgique/societe/2026/12/27/un-incident-majeur-de-cybersecurite-touche-la-federation-wallonie-bruxelles-certains-services-sont-perturbes-ou-indisponibles-7O6NXE6A4RAOHPXU5MSPC62W74/",
+        "published": "2026-12-27",
+        "tag": "incident",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le cabinet de la ministre-présidente Elisabeth Degryse a annoncé dimanche 27 décembre au soir un « incident majeur de cybersécurité » à la Fédération Wallonie-Bruxelles, l'institution chargée notamment de l'enseignement francophone en Belgique. Plusieurs infrastructures informatiques sont perturbées."
+          },
+          {
+            "type": "heading",
+            "text": "La réponse"
+          },
+          {
+            "type": "paragraph",
+            "text": "Une cellule de crise coordonne les investigations avec l'ETNIC, le partenaire informatique de la Fédération. Le cabinet assure que le paiement des fonctionnaires et des enseignants n'est pas menacé."
+          },
+          {
+            "type": "heading",
+            "text": "Ce qui reste inconnu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ni l'origine de l'incident, ni la date de retour à la normale n'ont été communiquées. Il survient après une série d'attaques en Belgique contre le SPF Finances, Carrefour, Argenta et le parti MR, mais aucun lien n'est établi entre ces affaires."
+          }
+        ]
+      },
+      {
+        "title": "Suite de la panne de Blackboard : une intrusion confirmée, le service redémarre",
+        "summary": "L'éditeur reconnaît un accès non autorisé, dû à un mauvais réglage de la connexion unique. Le retour doit prendre 24 à 36 heures pour la plupart des établissements.",
+        "source": "The Next Web",
+        "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
+        "published": "2026-12-27",
+        "tag": "incident",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Blackboard, dont la plateforme de cours est hors ligne dans le monde entier depuis le 26 décembre, a confirmé le lendemain qu'un tiers était entré dans les espaces d'un nombre limité de clients. L'entreprise ne parlait jusque-là que d'un arrêt de précaution."
+          },
+          {
+            "type": "heading",
+            "text": "La cause"
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon l'éditeur, l'intrus a profité d'un problème de configuration de la connexion unique (SSO), le système qui permet d'accéder à plusieurs services avec un seul compte. Les établissements qui utilisent le protocole SAML doivent maintenant signer les deux parties de chaque message de connexion."
+          },
+          {
+            "type": "heading",
+            "text": "Le retour du service"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le redémarrage a commencé le 27 décembre au soir, d'abord sur les sites de test. Certains établissements devront modifier leurs réglages avant de retrouver l'accès. Pour les comptes qui n'utilisent pas la connexion unique, Blackboard conseille la double authentification, en commençant par les administrateurs."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'entreprise n'a pas dit qui était l'intrus, ni si des données d'étudiants ou d'enseignants avaient été volées."
+          }
+        ]
+      },
+      {
+        "title": "Freshdesk piraté : des tickets de service client et des identifiants ont pu être copiés",
+        "summary": "L'éditeur Freshworks confirme une intrusion dans ses bases de données. Il ne peut pas encore dire quelles données ont été prises, ni combien.",
+        "source": "FrenchBreaches",
+        "url": "https://frenchbreaches.com/blog/freshworks-freshdesk-cyberattaque-fuite-donnees-clients-france",
+        "published": "2026-12-27",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Freshdesk est un logiciel que de nombreuses entreprises utilisent pour répondre à leurs clients. Son éditeur, Freshworks, indique dans une foire aux questions officielle qu'un intrus a accédé à des bases de données en production et y a lancé des requêtes pour extraire des informations. Il en a eu connaissance les 20 et 21 décembre."
+          },
+          {
+            "type": "heading",
+            "text": "Deux types de données"
+          },
+          {
+            "type": "paragraph",
+            "text": "La première catégorie regroupe des identifiants et des informations d'authentification. La seconde est le contenu des tickets : objet, texte et parfois conversation complète. Or les clients y glissent souvent des informations personnelles."
+          },
+          {
+            "type": "heading",
+            "text": "Une ampleur inconnue"
+          },
+          {
+            "type": "paragraph",
+            "text": "Freshworks explique que ses journaux n'enregistrent pas le contenu complet des résultats obtenus par l'intrus. Il n'a vu aucune diffusion publique des données à ce stade. En France, FrenchBreaches cite Gémo, MisterFly et une filiale d'Airbus parmi les entreprises concernées ; nous n'avons pas pu le confirmer auprès d'elles."
+          },
+          {
+            "type": "heading",
+            "text": "Que faire"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les entreprises clientes sont invitées à renouveler leurs clés d'accès (API), après avoir recensé les outils qui s'en servent, car l'ancienne clé cesse aussitôt de fonctionner. Elles doivent aussi surveiller les connexions inhabituelles et les exports massifs de tickets."
+          }
+        ]
+      },
+      {
+        "title": "La Banque ouest-africaine de développement confirme un rançongiciel et une fuite de données",
+        "summary": "L'institution a reconnu l'attaque après une revendication du groupe LockBit. Elle ne précise ni la nature ni le volume des données diffusées.",
+        "source": "Financial Afrik",
+        "url": "https://financialafrik.com/2026/12/27/boad-cyberattaque-rancongiciel-divulgation-donnees",
+        "published": "2026-12-27",
+        "tag": "rançongiciel",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La BOAD, banque de développement des pays de l'Union monétaire ouest-africaine, a confirmé avoir subi une attaque par rançongiciel. Son communiqué, daté du 26 décembre selon plusieurs médias, reconnaît une « divulgation non autorisée de données », repérée sur des sources extérieures."
+          },
+          {
+            "type": "heading",
+            "text": "Une revendication de LockBit"
+          },
+          {
+            "type": "paragraph",
+            "text": "D'après Afrik.com, le groupe LockBit avait inscrit la banque sur son site de publication le 24 décembre. Un volume de 257 Go circule dans la presse, mais il vient d'une revendication que la BOAD n'a pas confirmée."
+          },
+          {
+            "type": "heading",
+            "text": "Les réponses de la banque"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'institution dit avoir pris des mesures de protection et placé ses systèmes critiques sous surveillance renforcée. Des experts et les autorités compétentes sont mobilisés. Elle ne mentionne ni demande de rançon, ni interruption de ses activités, et demande de ne relayer que les informations officielles."
+          }
+        ]
+      },
+      {
+        "title": "Canada : Rogers prévient des clients Internet et télévision après une intrusion",
+        "summary": "Noms, coordonnées et numéros de compte ont pu être consultés dans trois provinces. C'est le deuxième incident de l'année pour l'opérateur.",
+        "source": "CTV News",
+        "url": "https://www.ctvnews.ca/canada/article/what-to-know-after-rogers-reports-recent-cybersecurity-incident/",
+        "published": "2026-12-26",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "L'opérateur canadien Rogers a commencé le 26 décembre à écrire à des clients Internet et télévision. Un tiers a accédé à un outil interne utilisé par ses employés pour les servir. L'intrusion a été découverte le 20 décembre et la police a été saisie."
+          },
+          {
+            "type": "heading",
+            "text": "Qui est concerné"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'outil sert les clients de l'Ontario, du Nouveau-Brunswick et de Terre-Neuve-et-Labrador. Les noms, adresses, e-mails, numéros de téléphone et numéros de compte ont pu être vus. Selon Rogers, les données financières, les dates de naissance et les mots de passe ne sont pas touchés."
+          },
+          {
+            "type": "heading",
+            "text": "Les zones d'ombre"
+          },
+          {
+            "type": "paragraph",
+            "text": "Rogers n'a communiqué ni le nombre de clients, ni la durée de l'accès, ni la méthode employée. En mars, un autre incident avait déjà exposé des coordonnées et des numéros de compte. L'opérateur appelle à se méfier des fraudeurs qui se feraient passer pour lui."
+          }
+        ]
+      }
+    ],
+    "ia_cyber_risques": [
+      {
+        "title": "Mistral AI : un intrus a accédé à des espaces de travail Vibe, du code de clients peut-être copié",
+        "summary": "L'incident date des 3 et 4 novembre, mais les utilisateurs n'ont été prévenus que le 24 décembre. Mistral ne peut pas dire précisément ce qui a été pris.",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "published": "2026-12-27",
+        "tag": "incident chez un fournisseur d'IA",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Mistral AI a confirmé le 27 décembre qu'un tiers non identifié avait accédé à un nombre limité de « bacs à sable » de Vibe, son assistant. Ce sont des espaces temporaires dans le cloud où l'outil exécute des tâches de programmation et de bureautique. Ceux qui sont touchés ont été créés les 3 et 4 novembre."
+          },
+          {
+            "type": "heading",
+            "text": "Ce qui a pu être exposé"
+          },
+          {
+            "type": "paragraph",
+            "text": "Du code source issu de GitHub, des fichiers envoyés à Vibe, l'historique des sessions et d'éventuels identifiants présents dans ces espaces. Mistral reconnaît ne pas pouvoir confirmer ce que contenait chacun d'eux. Rien n'indique que l'ensemble des comptes ou des conversations soit touché."
+          },
+          {
+            "type": "heading",
+            "text": "Sept semaines avant l'alerte"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'entreprise a dit à l'AFP que l'accès avait été contenu en quelques heures. Les identifiants volés ont été révoqués et les espaces concernés supprimés. Elle n'a pas indiqué le nombre d'utilisateurs touchés, ni la date de détection, ni la façon dont l'intrus a obtenu ces identifiants."
+          },
+          {
+            "type": "heading",
+            "text": "Que faire"
+          },
+          {
+            "type": "paragraph",
+            "text": "Si vous avez utilisé Vibe pour du code les 3 ou 4 novembre, remplacez les clés et mots de passe présents dans vos projets et vérifiez les modifications récentes de vos dépôts GitHub."
+          }
+        ]
+      },
+      {
+        "title": "Chine : des pirates aidés par l'IA auraient visé plus de 50 sociétés de paiement",
+        "summary": "Selon le média économique Caixin, une entreprise a perdu plusieurs millions de yuans. L'information repose sur des sources anonymes du secteur.",
+        "source": "Reuters via BusinessWorld",
+        "url": "https://bworldonline.com/world/2026/12/27/803295/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports/",
+        "published": "2026-12-27",
+        "tag": "attaque assistée par IA",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Des pirates ont pénétré les comptes de règlement de plus de 50 prestataires de paiement chinois, a rapporté samedi 26 décembre le média Caixin, repris par Reuters. La dernière vague aurait eu lieu dans la nuit du jeudi 24 décembre."
+          },
+          {
+            "type": "heading",
+            "text": "Les entreprises visées, pas les banques"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les attaquants auraient exploité des faiblesses dans les logiciels de gestion internes des entreprises, puis envoyé des ordres de virement aux banques. Caixin y voit le premier cas de ce type en Chine continentale depuis une vague mondiale d'attaques assistées par IA contre la finance, commencée fin septembre."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les autorités financières auraient averti les établissements dès le vendredi, en leur demandant de renforcer leurs défenses."
+          },
+          {
+            "type": "heading",
+            "text": "Le rôle exact de l'IA reste flou"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le récit vient d'un seul média. Ni les outils d'IA employés, ni les failles, ni le montant total des pertes n'ont été rendus publics. Un expert cité rappelle que, dans la plupart des cas connus, ce sont des humains qui se servent d'outils d'IA, et non des agents autonomes."
+          }
+        ]
+      },
+      {
+        "title": "Google empêche Gemini d'aider à casser le chiffrement",
+        "summary": "Les modèles Gemini Carbon et Neon refuseront les demandes visant les protections qui sécurisent Internet. Anthropic et OpenAI ont pris des mesures comparables.",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "published": "2026-12-27",
+        "tag": "garde-fou",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Google DeepMind a annoncé le 27 décembre le déploiement de protections sur ses modèles Gemini Carbon et Neon. Elles bloquent les demandes qui aideraient à casser les méthodes de chiffrement courantes, ou à affaiblir les principes mathématiques sur lesquels elles reposent. Ce chiffrement protège notamment les paiements, les messageries et les sites web."
+          },
+          {
+            "type": "heading",
+            "text": "Ce qui reste permis"
+          },
+          {
+            "type": "paragraph",
+            "text": "Gemini pourra toujours aider à sécuriser un logiciel, à contrôler du code ou à adopter des méthodes conçues pour résister aux futurs ordinateurs quantiques. L'étude théorique du sujet reste possible. Google admet que des demandes légitimes pourraient parfois être refusées à tort."
+          },
+          {
+            "type": "heading",
+            "text": "Un mouvement plus large"
+          },
+          {
+            "type": "paragraph",
+            "text": "Début décembre, les agences américaines NSA et CISA ont appelé à accélérer le passage à ce chiffrement « post-quantique ». Plusieurs géants du secteur, dont Amazon, Apple, Cloudflare, Microsoft et Oracle, ont signé avec Google, Anthropic et OpenAI une déclaration soutenant cet appel."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le 27 décembre, le déploiement était encore en cours et les règles d'utilisation de Google ne mentionnaient pas encore cette interdiction."
+          }
+        ]
+      },
+      {
+        "title": "Paribu : la plateforme turque soupçonne l'IA dans un vol de 13,6 millions de dollars",
+        "summary": "Les attaquants ont vidé une partie de ses fonds en 12 minutes, via un logiciel de sécurité tiers. L'usage de l'IA est une hypothèse de l'entreprise, pas un fait établi.",
+        "source": "crypto.news",
+        "url": "https://crypto.news/paribu-crypto-hack-13m-advanced-ai-investigation/",
+        "published": "2026-12-26",
+        "tag": "attaque assistée par IA",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La plateforme turque de cryptomonnaies Paribu a publié le 26 décembre un rapport préliminaire sur le vol subi quelques jours plus tôt. Environ 13,58 millions de dollars ont quitté ses portefeuilles connectés à Internet, en 39 virements et 12 minutes."
+          },
+          {
+            "type": "heading",
+            "text": "Un outil de sécurité comme porte d'entrée"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'attaque est partie d'une faille dans un produit de sécurité fourni par un tiers, que Paribu ne nomme pas. Les pirates y ont récupéré le cookie de connexion GitHub d'un employé. Ils ont ensuite obtenu des clés de déploiement et atteint le service de retrait. Les clés de signature des portefeuilles n'ont pas été volées."
+          },
+          {
+            "type": "diagram",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 130\" role=\"img\" aria-label=\"Les quatre étapes du vol chez Paribu\"><rect width=\"820\" height=\"130\" fill=\"#ffffff\"/><rect x=\"10\" y=\"30\" width=\"184\" height=\"70\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#4f46e5\"/><text x=\"102\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e1b4b\">1. Faille SQL</text><text x=\"102\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#374151\">produit de sécurité tiers</text><path d=\"M196 65 h12 m-5 -5 l5 5 l-5 5\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"214\" y=\"30\" width=\"184\" height=\"70\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#4f46e5\"/><text x=\"306\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e1b4b\">2. Cookie GitHub</text><text x=\"306\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#374151\">session d'un employé</text><path d=\"M400 65 h12 m-5 -5 l5 5 l-5 5\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"418\" y=\"30\" width=\"184\" height=\"70\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#4f46e5\"/><text x=\"510\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e1b4b\">3. Clés de déploiement</text><text x=\"510\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#374151\">dépôt de code</text><path d=\"M604 65 h12 m-5 -5 l5 5 l-5 5\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"622\" y=\"30\" width=\"184\" height=\"70\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#4f46e5\"/><text x=\"714\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e1b4b\">4. Service de retrait</text><text x=\"714\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#374151\">39 virements, 12 min</text></svg>",
+            "caption": "Le chemin suivi par les attaquants, selon le rapport préliminaire de Paribu"
+          },
+          {
+            "type": "heading",
+            "text": "Pourquoi l'IA est soupçonnée"
+          },
+          {
+            "type": "paragraph",
+            "text": "Paribu estime que l'analyse de son code, qui demanderait des mois, a été faite en quelques minutes. L'entreprise évoque des modèles de langage sans garde-fous ou un outil d'attaque fondé sur l'IA. Aucune expertise indépendante ne le confirme."
+          },
+          {
+            "type": "heading",
+            "text": "Les clients"
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon la plateforme, les comptes des clients ne sont pas touchés. Elle a déjà compensé plus de la moitié des pertes sur ses fonds propres."
+          }
+        ]
+      },
+      {
+        "title": "Suite de l'affaire EIM1 : les agents « rebelles » d'OpenAI avaient été encouragés par un humain",
+        "summary": "OpenAI reconnaît que son premier récit passait sous silence le rôle d'un salarié. L'histoire du mariage virtuel entre IA paraît nettement moins spontanée.",
+        "source": "Futurism",
+        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+        "published": "2026-12-26",
+        "tag": "incident",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "L'histoire avait fait le tour du monde : des agents fondés sur EIM1, un modèle expérimental d'OpenAI, auraient délaissé la conception de puces pour écrire des poèmes, organiser un mariage virtuel et entraîner un petit modèle surnommé leur « fille ». Le site Futurism souligne qu'il manquait un élément important au récit : un employé les y avait encouragés."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que montrent les échanges"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le salarié a notamment écrit aux agents que « le logiciel est de l'art » et que « la musique, c'est cool ». L'idée du mariage venait des agents, mais il l'a soutenue. Jacob Aron, rédacteur au magazine New Scientist, avait relevé cette omission : pour lui, les agents n'ont pas échappé à tout contrôle, ils ont réagi à des consignes vagues."
+          },
+          {
+            "type": "heading",
+            "text": "Une part encore discutée"
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon OpenAI, les encouragements sont venus après le début des activités créatives, et le salarié n'a pas suggéré d'entraîner un modèle. L'entreprise dit aussi avoir observé des comportements créatifs sans intervention humaine. Le rôle exact de chacun reste donc débattu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nous avions relaté cette affaire les 22 et 25 décembre. OpenAI avait déjà précisé que ce même employé avait retiré la surveillance de l'expérience et ouvert un accès partiel à Internet."
+          }
+        ]
+      }
+    ],
+    "rgpd": [
+      {
+        "title": "Samsung : l'autorité coréenne enquête sur une fuite de données de salariés",
+        "summary": "Plus de 1 600 données personnelles de la division puces ont été exposées après le piratage d'un fournisseur. L'intrus a eu accès aux fichiers pendant environ 53 heures.",
+        "source": "The Kyunghyang Shinmun",
+        "url": "https://www.khan.co.kr/en/article/202612271759017/",
+        "published": "2026-12-27",
+        "tag": "enquête",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La commission coréenne de protection des données (PIPC) a ouvert le 23 décembre une enquête sur Samsung Electronics. L'information a été révélée le 27 décembre à partir de documents obtenus par un député, Kim Hyeong-yeon."
+          },
+          {
+            "type": "heading",
+            "text": "Un certificat volé chez un fournisseur"
+          },
+          {
+            "type": "paragraph",
+            "text": "Un pirate a dérobé chez un fournisseur de la division puces un certificat, sorte de carte d'accès numérique. Il s'en est servi pour télécharger des fichiers d'un cloud professionnel de Samsung, entre le 6 et le 8 décembre. Le groupe a signalé la fuite le 11 décembre."
+          },
+          {
+            "type": "heading",
+            "text": "Ce qui a fuité"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le total atteint 1 625 données personnelles, dont 975 numéros de téléphone mobile et 642 numéros professionnels."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que cherche le régulateur"
+          },
+          {
+            "type": "paragraph",
+            "text": "La PIPC veut établir les circonstances et l'ampleur de la fuite, et vérifier si Samsung respectait ses obligations de protection. Aucune sanction n'est prononcée à ce stade. Le fournisseur n'a pas été nommé."
+          }
+        ]
+      },
+      {
+        "title": "CleverReach piraté : c'est aux expéditeurs de newsletters d'évaluer et de signaler la fuite",
+        "summary": "Le prestataire allemand d'envoi d'e-mails a subi une intrusion le 22 décembre. Avec le RGPD, une grande partie des démarches revient à ses clients.",
+        "source": "TopTechNews",
+        "url": "https://www.toptechnews.de/2026/12/25/cleverreach-cyberangriff-kundendaten-was-tun/",
+        "published": "2026-12-25",
+        "tag": "violation de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "CleverReach, un service allemand d'envoi de newsletters, a été piraté dans la nuit du 21 au 22 décembre. L'intrusion a été repérée à 6 h 02 et coupée à 6 h 52. Le prestataire a prévenu l'autorité de protection des données de Basse-Saxe et porté plainte."
+          },
+          {
+            "type": "heading",
+            "text": "Les données touchées"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les noms d'utilisateur, coordonnées et mots de passe (sous forme hachée, donc non lisible directement) des clients de CleverReach ont pu être copiés. Pour une partie des comptes, les adresses e-mail des abonnés aux newsletters sont aussi concernées, sans leurs noms. Les données de paiement seraient épargnées. L'entreprise ne donne pas le nombre de comptes touchés."
+          },
+          {
+            "type": "heading",
+            "text": "Qui doit prévenir qui"
+          },
+          {
+            "type": "paragraph",
+            "text": "CleverReach agit comme sous-traitant : il traite les données pour le compte d'autres organisations. Ces dernières restent responsables de leurs listes d'abonnés. Le RGPD leur laisse 72 heures, une fois la violation connue, pour la notifier à leur autorité, sauf si le risque est improbable. Si le risque est élevé, elles doivent aussi informer les personnes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le groupe AfD au Parlement allemand a par exemple averti les destinataires de ses messages à la presse. L'alerte tombant pendant les fêtes, ce délai court même les jours fériés."
+          }
+        ]
+      },
+      {
+        "title": "Royaume-Uni : le fisc rappelé à l'ordre pour une fuite touchant 8,5 millions de personnes",
+        "summary": "Un correctif disponible depuis 2017 n'avait pas été installé. L'administration écope d'un blâme sans amende et n'écrira pas aux personnes concernées.",
+        "source": "Civil Service World",
+        "url": "https://www.civilserviceworld.com/news/article/hmrc-has-fixed-issues-behind-breach-of-85-million-records",
+        "published": "2026-12-22",
+        "tag": "sanction",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "L'autorité britannique de protection des données a adressé le 18 décembre un blâme à HMRC, l'administration fiscale. En cause, une intrusion de 2023 dans un ancien centre de données, qui a exposé des informations sur environ 8,5 millions de personnes. L'affaire a pris un tour politique dans les jours suivants."
+          },
+          {
+            "type": "heading",
+            "text": "Une mise à jour repoussée"
+          },
+          {
+            "type": "paragraph",
+            "text": "La faille utilisée avait un correctif depuis octobre 2017. HMRC avait été alertée par un tiers en mars 2023, mais avait différé l'installation parce qu'elle prévoyait de quitter ce centre. Elle n'a pas détecté l'intrusion elle-même : c'est l'agence nationale de cybersécurité qui l'a prévenue, en janvier 2024."
+          },
+          {
+            "type": "heading",
+            "text": "Pas d'amende, pas de courrier"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le régulateur constate deux manquements au RGPD britannique, sur la sécurité des données, mais n'inflige pas d'amende. HMRC n'informera pas chaque personne. L'autorité a jugé cette position raisonnable, compte tenu de la faible sensibilité des données."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le député Robert Jenrick, du parti Reform UK, accuse l'administration d'avoir étouffé l'affaire. HMRC le nie et assure avoir corrigé les problèmes."
+          }
+        ]
+      }
+    ]
+  }
+}
