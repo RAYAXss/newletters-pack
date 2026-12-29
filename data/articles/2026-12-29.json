@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T05:45:05Z",
+  "categories": {
+    "ia": [
+      {
+        "title": "Dexmal ouvre DM1-Flash, un modèle d'IA pour piloter des robots",
+        "summary": "L'entreprise chinoise publie les poids et le code sous licence libre Apache 2.0. Dans ses propres essais, le robot réussit environ 63 % des tâches sans entraînement spécifique.",
+        "source": "Pandaily",
+        "url": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
+        "published": "2026-12-28",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Dexmal, aussi appelée Yuanli Lingji en Chine, a publié le 28 décembre DM1-Flash, un modèle d'environ 5 milliards de paramètres conçu pour commander des robots. Les poids et le code d'exécution sont disponibles sur GitHub et Hugging Face."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le modèle propose deux modes : l'un raisonne explicitement avant d'agir, l'autre répond plus vite. La fiche technique fournit des réglages pour neuf bras robotisés, dont Franka, ALOHA et le SO-101, peu coûteux. Les deux modes ont été testés sur une seule carte graphique RTX 4090."
+          },
+          {
+            "type": "heading",
+            "text": "Des résultats annoncés par son créateur"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dexmal indique 336 réussites sur 534 essais réels, répartis sur 178 tâches, soit 62,92 %. Sur un autre test, RoboChallenge Zero, le taux tombe à 35 % pour huit tâches. Aucune évaluation indépendante n'a été publiée à ce stade."
+          }
+        ]
+      },
+      {
+        "title": "XPeng baptise sa filiale de puces Xenith et vise les camions autonomes",
+        "summary": "Le constructeur chinois signe avec Senior et Joynext pour équiper des poids lourds de sa puce Turing. Les premiers usages prévus sont le transport longue distance et les sites fermés.",
+        "source": "CnEVPost",
+        "url": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/",
+        "published": "2026-12-28",
+        "tag": "business",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "L'activité de puces du constructeur automobile chinois XPeng, désormais appelée Xenith, a annoncé le 28 décembre un accord-cadre avec Senior, spécialiste de la conduite autonome, et Joynext, une société du groupe Joyson Electronics."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les trois partenaires veulent développer des calculateurs de bord pour véhicules lourds, fondés sur la puce Turing de XPeng. L'objectif est une conduite autonome de niveau 4, c'est-à-dire sans intervention humaine dans des conditions définies."
+          },
+          {
+            "type": "heading",
+            "text": "Vendre ses puces à d'autres"
+          },
+          {
+            "type": "paragraph",
+            "text": "La puce Turing est annoncée à 750 TOPS, soit 750 000 milliards d'opérations par seconde, et pourrait exécuter à bord des modèles allant jusqu'à 30 milliards de paramètres. Volkswagen en est le premier client externe. Il s'agit d'un accord-cadre : ni volumes ni montant ne figurent dans les informations consultées."
+          }
+        ]
+      },
+      {
+        "title": "Intel : des géants chinois prêts à acheter plus de 2 millions de puces d'IA",
+        "summary": "ByteDance, Alibaba et Tencent feraient partie des clients intéressés par la puce Crescent Island, selon Reuters. Aucune commande ferme n'a encore été passée.",
+        "source": "South China Morning Post",
+        "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+        "published": "2026-12-22",
+        "tag": "business",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Des clients chinois, dont ByteDance, Alibaba et Tencent, se sont engagés de façon préliminaire à acheter plus de 2 millions de puces Crescent Island d'Intel. L'information a été publiée le 22 décembre par Reuters, qui cite des personnes au fait des discussions."
+          },
+          {
+            "type": "paragraph",
+            "text": "À un prix évoqué de 8 000 à 11 000 dollars l'unité, l'ensemble représenterait 16 à 22 milliards de dollars. Ces clients cherchent une solution de rechange après la suspension des livraisons de Nvidia vers la Chine en décembre."
+          },
+          {
+            "type": "heading",
+            "text": "Une production à la hauteur ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Intel aurait indiqué pouvoir fournir plus de 500 000 puces par an et viserait le million. La production de masse est attendue au deuxième trimestre 2027 : honorer 2 millions d'unités prendrait donc plusieurs années. Le durcissement américain des règles d'exportation ajoute une incertitude. Intel n'a pas souhaité commenter le cas de clients qui n'ont pas accepté d'être nommés."
+          }
+        ]
+      }
+    ],
+    "cyber": [
+      {
+        "title": "Citrix : des données et des clés d'accès de clients copiées dans son service cloud",
+        "summary": "L'intrus est entré le 24 décembre dans Citrix Endpoint Management, qui gère des flottes d'appareils mobiles. Les clients doivent renouveler tous les identifiants enregistrés dans le service.",
+        "source": "Cyber Security News",
+        "url": "https://cybersecuritynews.com/citrix-cloud-breach/",
+        "published": "2026-12-28",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Citrix a annoncé le 28 décembre qu'un attaquant avait pénétré quatre jours plus tôt dans l'environnement de production de Citrix Endpoint Management, son service cloud d'administration des téléphones et tablettes d'entreprise. Des données de clients ont été copiées."
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon les clients, il peut s'agir de noms d'utilisateur, d'adresses e-mail, de numéros de mobile, d'informations sur les appareils et de réglages d'annuaire. Citrix considère comme exposés toutes les clés et tous les identifiants stockés pour les clients touchés, même chiffrés."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que les clients doivent faire"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'éditeur dit avoir révoqué l'accès de l'intrus, reconstruit le service et remplacé les clés qu'il gère lui-même. Les clients doivent changer les leurs : clés d'API, jetons Apple et comptes d'annuaire Active Directory ou Entra ID. Les informations sont détaillées dans le bulletin CTX697472."
+          },
+          {
+            "type": "paragraph",
+            "text": "Plusieurs médias spécialisés relient l'intrusion à la faille CVE-2026-90436, liée au vieux composant Apache Axis. Les serveurs XenMobile installés chez les clients ne sont pas concernés par ce vol, mais doivent être corrigés contre la même faille. Citrix n'a désigné aucun responsable."
+          }
+        ]
+      },
+      {
+        "title": "HaloPSA : la faille Halo2Shell exploitée quelques heures après sa publication",
+        "summary": "Elle permet de prendre le contrôle complet d'un serveur sans mot de passe. Les prestataires informatiques qui hébergent eux-mêmes ce logiciel doivent le mettre à jour d'urgence.",
+        "source": "Huntress",
+        "url": "https://www.huntress.com/blog/halo2shell-halopsa",
+        "published": "2026-12-28",
+        "tag": "faille critique",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "HaloPSA est un logiciel de gestion utilisé par les prestataires informatiques. Le 27 décembre, le chercheur Sean Bales a publié une méthode d'attaque complète, surnommée Halo2Shell, qui donne sans authentification les droits les plus élevés sur le serveur Windows."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'attaque contourne d'abord le contrôle d'accès, puis utilise une injection SQL pour créer une clé d'API d'administrateur, et enfin exécute des commandes. La société Huntress a observé une première exploitation dès le 28 décembre, dans une seule organisation à ce stade."
+          },
+          {
+            "type": "heading",
+            "text": "Qui est concerné ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'éditeur Halo a confirmé des attaques contre des serveurs hébergés par ses clients et non corrigés. Il avait coupé temporairement ses services en ligne ; les versions qu'il héberge sont corrigées et ne montrent pas de compromission, selon lui."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les versions corrigées sont la 2.250.115 (stable) et la 2.264.9 (bêta). Il est aussi conseillé de rechercher dans les journaux des applications d'API inconnues ou des réinitialisations de mot de passe inattendues. Certaines sources attribuent à la faille le numéro CVE-2026-160777, d'autres indiquent qu'elle n'en a pas."
+          }
+        ]
+      },
+      {
+        "title": "Magnolia.fr et Simulassur : des dossiers d'assurance de prêt immobilier compromis",
+        "summary": "Les documents signés en ligne peuvent contenir des identités, des détails de prêt et des IBAN. Le nombre de clients touchés n'est pas connu.",
+        "source": "Cyberattaque.org",
+        "url": "https://www.cyberattaque.org/magnolia-fr-confirme-une-cyberattaque-des-dossiers-dassurance-de-prets-immobiliers-compromis/",
+        "published": "2026-12-28",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le courtier en assurance emprunteur Magnolia.fr a prévenu ses clients le 28 décembre d'une cyberattaque détectée le 24. Elle a visé des fichiers PDF liés à la signature électronique des contrats, et non l'espace client."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ces documents peuvent comporter des informations d'identité, les caractéristiques du prêt et des coordonnées bancaires (IBAN). Simulassur, plateforme du même groupe destinée aux professionnels, a signalé un incident similaire, sans préciser ce que contient chaque dossier."
+          },
+          {
+            "type": "heading",
+            "text": "Attention aux faux conseillers"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les deux services disent avoir corrigé la faille et informé la CNIL. Magnolia invite ses clients à se méfier des demandes inattendues de changement de RIB, de paiement de cotisations ou de signature d'un nouveau contrat : des dossiers aussi précis peuvent rendre une arnaque très crédible."
+          }
+        ]
+      },
+      {
+        "title": "Sephora : des données de clients français exposées chez un prestataire",
+        "summary": "Noms, coordonnées, dates de naissance et numéros de fidélité sont concernés. L'enseigne ne dit pas combien de personnes sont touchées.",
+        "source": "Selectra",
+        "url": "https://selectra.info/telecom/actualites/marche/sephora-fuite-donnees-clients-decembre-2026",
+        "published": "2026-12-27",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Sephora a écrit le 27 décembre à une partie de ses clients français pour les informer d'un incident chez un prestataire technique externe, chargé d'harmoniser certaines données clients."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les informations concernées sont le nom, le prénom, la date de naissance, le téléphone mobile, les adresses e-mail et postale et le numéro de fidélité. L'enseigne affirme que ni les mots de passe, ni les données bancaires, ni les points de fidélité ne sont touchés, et que ses propres systèmes n'ont pas été piratés."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que l'on ignore encore"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le nom du prestataire, la date de l'intrusion et le nombre de clients n'ont pas été communiqués. L'affaire s'ajoute à d'autres fuites visant des programmes de fidélité en décembre, dont celle d'E.Leclerc. Les clients doivent surtout se méfier des messages qui citent leur numéro de fidélité pour paraître authentiques."
+          }
+        ]
+      },
+      {
+        "title": "Apache ActiveMQ : une faille critique permet d'exécuter du code sans se connecter",
+        "summary": "Seuls les serveurs qui utilisent un connecteur WebSocket sont vulnérables. Des correctifs existent et aucune attaque n'a été signalée publiquement.",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+        "published": "2026-12-28",
+        "tag": "faille critique",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Apache ActiveMQ est un logiciel très répandu qui fait circuler des messages entre applications d'entreprise. La faille CVE-2026-149118 permet à un attaquant non authentifié d'y exécuter du code à distance."
+          },
+          {
+            "type": "paragraph",
+            "text": "Il faut toutefois que le serveur ait un connecteur WebSocket (WS ou WSS) actif et accessible. Les versions 5.14.0 à 5.19.12 et 6.0.0 à 6.4.0 sont touchées."
+          },
+          {
+            "type": "heading",
+            "text": "Mettre à jour"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les versions 5.19.13 et 6.4.1 corrigent le problème, ainsi qu'une seconde faille, CVE-2026-149146, qui touche aux autorisations. Au 28 décembre, aucune attaque publique n'était connue et la faille ne figurait pas dans la liste des vulnérabilités exploitées de l'agence américaine CISA. Des fichiers de configuration repris d'anciennes versions peuvent avoir laissé le connecteur activé : mieux vaut vérifier."
+          }
+        ]
+      }
+    ],
+    "ia_cyber_risques": [
+      {
+        "title": "Suite de l'affaire PaperCut : les correctifs sont disponibles contre les attaques conçues avec l'IA",
+        "summary": "Les versions 26.0.8 et 25.0.15 ferment les failles utilisées contre les serveurs d'impression. La version 24 et les précédentes ne seront pas corrigées.",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+        "published": "2026-12-29",
+        "tag": "attaque assistée par IA",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "PaperCut avait promis des correctifs pour le 28 décembre à 23 h UTC. The Hacker News rapporte leur publication. L'éditeur avait alerté le 24 décembre sur des attaques en plusieurs étapes générées par IA contre les serveurs NG et MF exposés à Internet."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les attaquants ont enchaîné jusqu'à quatre failles pour exécuter du code à distance. Les deux plus graves sont notées 9,2 sur 10 : CVE-2026-160619, qui ne touche que PaperCut MF, et CVE-2026-160620, une élévation de privilèges présente dans NG et MF."
+          },
+          {
+            "type": "heading",
+            "text": "Quelle version installer ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Il faut passer à la 26.0.8 ou à la 25.0.15. Les utilisateurs de la version 24 ou antérieure doivent migrer vers la 26. Sous Linux et macOS, la 26.0.8 est préférable, car la 25.0.15 n'inclut pas certains correctifs annoncés le 10 décembre."
+          },
+          {
+            "type": "paragraph",
+            "text": "Installer la mise à jour ne suffit pas à écarter une intrusion passée. Les serveurs restés accessibles depuis Internet doivent être examinés, notamment à la recherche de modules inconnus."
+          }
+        ]
+      },
+      {
+        "title": "Chine : une première loi générale sur l'IA arrive devant le Parlement",
+        "summary": "Le projet compte 81 articles et prévoit des règles spéciales pour les IA jugées critiques. Il n'est pas adopté et son texte complet n'est pas encore public.",
+        "source": "South China Morning Post",
+        "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+        "published": "2026-12-28",
+        "tag": "régulation",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le Comité permanent de l'Assemblée nationale populaire a commencé le 28 décembre l'examen en première lecture d'un projet de loi sur l'intelligence artificielle. Sa session se poursuit jusqu'au 31 décembre."
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon l'agence officielle Xinhua, le texte comprend six chapitres et 81 articles. Il prévoit un contrôle gradué selon les catégories d'IA, un mécanisme national de coordination et une prévention des risques sur toute la durée de vie des systèmes. Les entreprises qui manqueraient à leurs obligations de sécurité engageraient leur responsabilité juridique."
+          },
+          {
+            "type": "heading",
+            "text": "Beaucoup d'inconnues"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les résumés disponibles ne définissent pas ce qu'est une « IA critique » et ne précisent pas les sanctions. Une première lecture n'est qu'une étape : le projet peut encore être modifié avant un éventuel vote."
+          }
+        ]
+      },
+      {
+        "title": "Suite de la loi sur les puces d'IA : Donald Trump ne signera finalement pas, mais laisse passer le texte",
+        "summary": "Le président américain revient sur son annonce de la semaine dernière. Sans signature ni veto, la loi doit entrer en vigueur au tout début de janvier.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+        "published": "2026-12-27",
+        "tag": "régulation",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Donald Trump a annoncé le 27 décembre qu'il ne signerait pas l'Export Controls Modernization Act of 2026, quelques jours après avoir dit le contraire. Il juge le texte inutile et estime qu'il cause « de graves dommages » à la relation avec la Chine."
+          },
+          {
+            "type": "paragraph",
+            "text": "Il n'y opposera pas non plus son veto. Aux États-Unis, un texte transmis au président devient loi s'il n'est ni signé ni rejeté dans les dix jours, hors dimanches. La plupart des médias citent le 1er janvier 2027, d'autres le 2 janvier."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que change la loi"
+          },
+          {
+            "type": "paragraph",
+            "text": "Elle limite la vente à la Chine de puces d'IA avancées, comme les Blackwell de Nvidia, et renforce le contrôle du Congrès sur les licences. Elle demande aussi d'encadrer l'accès à distance à ces puces par le cloud. La Chambre des représentants l'avait adoptée par 331 voix contre 0, après un vote unanime du Sénat : un veto aurait donc eu peu de chances de tenir."
+          }
+        ]
+      },
+      {
+        "title": "Singapour poursuit Megaspeed pour le transfert présumé de 576 serveurs Nvidia",
+        "summary": "Le matériel est évalué à environ 162 millions de dollars. L'entreprise nie toute infraction et doit revenir devant le tribunal fin février.",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore",
+        "published": "2026-12-28",
+        "tag": "justice",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Megaspeed International a été inculpée le 28 décembre à Singapour. Elle est accusée de s'être entendue avec la société Aperia International pour transférer illégalement à Superphi des serveurs équipés de puces Nvidia."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le premier chef d'accusation porte sur 512 serveurs Dell H800, évalués à 142,8 millions de dollars, et le second sur 64 serveurs Asus H800, évalués à 19,04 millions. Chaque chef est passible d'une amende pouvant atteindre 1 million de dollars de Singapour, ou le double des sommes en cause si ce montant est supérieur."
+          },
+          {
+            "type": "heading",
+            "text": "Une enquête plus large"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cinq personnes et sept entreprises sont désormais poursuivies dans ce dossier, selon la police. Singapour n'a pas dit si les serveurs avaient atteint la Chine. L'affaire est distincte de l'enquête américaine : Washington a placé Megaspeed sur liste noire en novembre."
+          }
+        ]
+      },
+      {
+        "title": "Environ 10 000 faux modules piègent les agents IA de programmation",
+        "summary": "La campagne LeaderboardCoup a manipulé le classement de l'annuaire skills.sh pour diffuser un voleur de mots de passe sous Windows. Retirer un module de l'annuaire ne le supprime pas des ordinateurs.",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+        "published": "2026-12-22",
+        "tag": "agents IA",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Les « skills » sont des modules d'instructions qui ajoutent des compétences à un agent IA de programmation. JFrog a révélé le 21 décembre que des milliers de copies piégées avaient été publiées sur skills.sh, un annuaire géré par Vercel. L'entreprise en compte désormais environ 10 000, contre 9 100 dans un premier bilan."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les faux modules reprenaient le nom de modules connus et un nombre d'installations gonflé les propulsait en tête des classements. Une fois installés, ils demandaient à l'agent de lancer un script qui téléchargeait un logiciel espion."
+          },
+          {
+            "type": "diagram",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 130\" role=\"img\" aria-label=\"Déroulé de l'attaque LeaderboardCoup\"><rect width=\"760\" height=\"130\" rx=\"8\" fill=\"#f4f6fa\"/><rect x=\"15\" y=\"30\" width=\"165\" height=\"70\" rx=\"8\" fill=\"#ffffff\" stroke=\"#33507a\" stroke-width=\"1.5\"/><text x=\"97\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1b2a41\">Faux module copiant</text><text x=\"97\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1b2a41\">un module connu</text><path d=\"M182 65h12m-5 -5l6 5l-6 5\" fill=\"none\" stroke=\"#33507a\" stroke-width=\"2\"/><rect x=\"202\" y=\"30\" width=\"165\" height=\"70\" rx=\"8\" fill=\"#ffffff\" stroke=\"#33507a\" stroke-width=\"1.5\"/><text x=\"284\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1b2a41\">Classement gonflé</text><text x=\"284\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1b2a41\">sur skills.sh</text><path d=\"M369 65h12m-5 -5l6 5l-6 5\" fill=\"none\" stroke=\"#33507a\" stroke-width=\"2\"/><rect x=\"389\" y=\"30\" width=\"165\" height=\"70\" rx=\"8\" fill=\"#ffffff\" stroke=\"#33507a\" stroke-width=\"1.5\"/><text x=\"471\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1b2a41\">L'agent IA lance</text><text x=\"471\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1b2a41\">un script piégé</text><path d=\"M556 65h12m-5 -5l6 5l-6 5\" fill=\"none\" stroke=\"#33507a\" stroke-width=\"2\"/><rect x=\"576\" y=\"30\" width=\"165\" height=\"70\" rx=\"8\" fill=\"#ffffff\" stroke=\"#33507a\" stroke-width=\"1.5\"/><text x=\"658\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1b2a41\">Mots de passe et</text><text x=\"658\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1b2a41\">cookies volés</text></svg>",
+            "caption": "Le déroulé de l'attaque, d'après les analyses publiées."
+          },
+          {
+            "type": "heading",
+            "text": "Que faire ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le programme vole les mots de passe et cookies des navigateurs ainsi que les données de portefeuilles de cryptomonnaies. Vercel a commencé à retirer les modules le 21 décembre et reconnaît que ses contrôles de sécurité ne les signalaient souvent pas."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les développeurs qui ont installé des modules depuis cet annuaire doivent vérifier leur provenance. En cas de doute sur un poste Windows, il faut changer les mots de passe depuis un autre appareil."
+          }
+        ]
+      }
+    ],
+    "rgpd": [
+      {
+        "title": "Espagne : plus de 8 800 fuites de données signalées en 2026, trois fois plus qu'en 2025",
+        "summary": "L'autorité espagnole n'avait reçu que 2 765 signalements l'an dernier. Elle publie huit recommandations, qui tiennent compte des attaques aidées par l'IA.",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/21/proteccion-de-datos-publica-un-texto-con-8-medidas-ante-el-crecimiento-de-los-ciberataques/",
+        "published": "2026-12-21",
+        "tag": "violations de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "L'autorité espagnole de protection des données, l'AEPD, a fait état le 21 décembre de plus de 8 800 notifications de violations de données personnelles en 2026, contre 2 765 pour toute l'année 2025. Une notification est la déclaration qu'un organisme doit faire à l'autorité après une fuite."
+          },
+          {
+            "type": "paragraph",
+            "text": "La hausse s'est accélérée à l'automne : octobre et novembre ont enregistré près de sept fois plus de signalements qu'un an plus tôt."
+          },
+          {
+            "type": "heading",
+            "text": "Huit mesures recommandées"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'AEPD conseille notamment de renforcer l'authentification et le contrôle des accès, et de réduire la quantité de données exposées à une attaque. Son document renvoie aussi vers les ressources des organismes publics espagnols de cybersécurité."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ces chiffres sont à lire avec prudence : une seule attaque contre un sous-traitant peut entraîner de nombreuses notifications, car chaque client touché doit faire la sienne. L'autorité l'avait déjà constaté au premier semestre."
+          }
+        ]
+      },
+      {
+        "title": "Corée du Sud : trois fois plus de fuites de données, les ministères appelés à se contrôler",
+        "summary": "1 508 signalements ont été reçus en onze mois, contre 447 sur toute l'année 2025. Des vérifications d'urgence sont demandées jusqu'en février 2027.",
+        "source": "Seoul Economic Daily",
+        "url": "https://en.sedaily.com/business/2026/12/21/data-breach-reports-jump-34-fold-50-agencies-ordered-to",
+        "published": "2026-12-21",
+        "tag": "violations de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La PIPC, l'autorité coréenne de protection des données, a réuni le 21 décembre les responsables de 50 administrations centrales. Elle a compté 1 508 signalements de fuites entre janvier et novembre, soit 3,4 fois le total de 2025. Ce chiffre est provisoire."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le mois de novembre en représenterait à lui seul 487, plus que toute l'année 2025. Les piratages ont fortement augmenté après le mois d'août et expliquent 84 % des signalements du secteur privé."
+          },
+          {
+            "type": "heading",
+            "text": "Des contrôles jusqu'en février"
+          },
+          {
+            "type": "paragraph",
+            "text": "La PIPC demande aux ministères de vérifier qui peut accéder à leurs bases, comment leurs sous-traitants manipulent les données et si des informations personnelles sont publiées par erreur. Elle propose des inspections conjointes sur place et des outils d'autocontrôle."
+          },
+          {
+            "type": "paragraph",
+            "text": "La Corée du Sud n'applique pas le RGPD mais sa propre loi. La tendance rejoint toutefois celle observée en Espagne."
+          }
+        ]
+      },
+      {
+        "title": "Pologne : un médecin sanctionné pour ne pas avoir répondu à l'autorité de protection des données",
+        "summary": "Il écope de 20 332 zlotys d'amende après avoir ignoré courriers, appels et e-mails. C'est son silence qui est puni, pas l'affaire de départ.",
+        "source": "UODO",
+        "url": "https://uodo.gov.pl/pl/138/4737",
+        "published": "2026-12-21",
+        "tag": "sanction",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "L'autorité polonaise, l'UODO, a annoncé le 21 décembre une amende de 20 332 zlotys contre un médecin de Mazovie. Elle lui demandait des explications sur des ordonnances établies avec les données d'une autre personne."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le praticien n'a pas répondu aux demandes, ni aux appels téléphoniques et aux e-mails. L'autorité n'a retenu aucune circonstance atténuante."
+          },
+          {
+            "type": "heading",
+            "text": "Une obligation à part entière"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le RGPD impose de coopérer avec l'autorité de contrôle. Ne pas répondre constitue donc une infraction en soi, distincte de la question de fond. La sanction ne dit pas si les ordonnances étaient irrégulières."
+          },
+          {
+            "type": "paragraph",
+            "text": "La leçon vaut pour les petites structures : un cabinet ou un commerce peut être sanctionné simplement pour avoir laissé un courrier sans réponse."
+          }
+        ]
+      }
+    ]
+  }
+}
