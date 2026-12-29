@@ -114,7 +114,7 @@
         ]
       },
       {
-        "title": "HaloPSA : la faille Halo2Shell exploitée quelques heures après sa publication",
+        "title": "HaloPSA : la faille Halo2Shell exploitée dès le lendemain de sa publication",
         "summary": "Elle permet de prendre le contrôle complet d'un serveur sans mot de passe. Les prestataires informatiques qui hébergent eux-mêmes ce logiciel doivent le mettre à jour d'urgence.",
         "source": "Huntress",
         "url": "https://www.huntress.com/blog/halo2shell-halopsa",
