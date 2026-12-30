@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T05:45:13Z",
+  "categories": {
+    "ia": [
+      {
+        "title": "OpenAI affirme que son IA a démontré la version complète de la conjecture de Birch et Swinnerton-Dyer",
+        "summary": "Huit manuscrits, soit 2 478 pages, ont été publiés le 27 décembre. Aucun mathématicien indépendant ne les a encore validés.",
+        "source": "Pasquale Pillitteri",
+        "url": "https://pasqualepillitteri.it/en/news/48262/openai-announces-full-birch-swinnerton-dyer-formula",
+        "published": "2026-12-27",
+        "tag": "recherche",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "OpenAI a ajouté le 27 décembre huit manuscrits à son dépôt public de mathématiques. L'entreprise affirme qu'un modèle interne, dont elle ne donne pas le nom, y démontre la conjecture de Birch et Swinnerton-Dyer dans sa version complète, pour une vaste famille d'objets appelés variétés abéliennes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cette conjecture des années 1960 relie les solutions de certaines équations, les courbes elliptiques, au comportement d'une fonction qui leur est associée. C'est l'un des sept problèmes du prix du millénaire, chacun doté d'un million de dollars par l'Institut de mathématiques Clay."
+          },
+          {
+            "type": "heading",
+            "text": "Ce qui est vérifié, et ce qui ne l'est pas"
+          },
+          {
+            "type": "paragraph",
+            "text": "OpenAI avait publié le 19 décembre une première preuve, limitée à la partie de la conjecture qui correspond au prix. Elle était accompagnée d'une version vérifiable par ordinateur, écrite dans le langage Lean, et Andrew Sutherland, du MIT, a confirmé que cette vérification était correcte."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les nouveaux manuscrits vont plus loin, mais aucune relecture indépendante n'a été signalée à ce jour. Il s'agit donc d'une annonce d'OpenAI, pas d'un résultat reconnu par la communauté mathématique."
+          }
+        ]
+      },
+      {
+        "title": "Inde : Larsen & Toubro lance LTN Compute, une plateforme de calcul pour l'IA dont Nvidia détient 14 %",
+        "summary": "Un premier site à Chennai doit accueillir 10 000 processeurs Nvidia B300, avec une mise en service visée en janvier 2027. Le groupe indien prévoit à terme une infrastructure d'un gigawatt.",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/companies/news/lt-vyoma-ai-nvidia-ltn-compute-gigawatt-scale-ai-factory-india-126122800204_1.html",
+        "published": "2026-12-28",
+        "tag": "business",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Vyoma.AI, la branche numérique du groupe indien Larsen & Toubro, a présenté le 28 décembre LTN Compute, une société qui louera de la puissance de calcul pour l'IA. Nvidia en est présenté comme investisseur fondateur."
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon des documents déposés le 14 décembre, Nvidia a apporté 218,6 crores de roupies, soit environ 24 millions de dollars, pour 14,04 % du capital. Vyoma.AI garde 85,96 % et nomme la majorité des administrateurs."
+          },
+          {
+            "type": "heading",
+            "text": "Un premier site à Chennai"
+          },
+          {
+            "type": "paragraph",
+            "text": "La première phase, à Chennai, vise 250 mégawatts et 10 000 processeurs B300. Une grande partie de cette capacité serait déjà réservée par la société américaine Together AI."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'entreprise, créée en juin 2026, n'a pas encore de chiffre d'affaires. Elle n'a donné ni le coût total ni le calendrier du projet d'un gigawatt."
+          }
+        ]
+      },
+      {
+        "title": "Sand.ai publie les poids de MAGI-2, un modèle qui génère la vidéo et le son ensemble",
+        "summary": "Ce modèle de 482 milliards de paramètres est téléchargeable, mais l'usage commercial exige une licence séparée. Il faut huit processeurs graphiques très haut de gamme pour le faire tourner.",
+        "source": "GitHub (SandAI-org)",
+        "url": "https://github.com/SandAI-org/MAGI-2",
+        "published": "2026-12-29",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Sand.ai a mis en ligne les poids et le code d'utilisation de MAGI-2, un modèle qui produit en une seule passe une vidéo et sa bande-son. Il peut partir d'un texte, d'une image ou de documents de référence."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le modèle compte 482 milliards de paramètres, dont environ 27 milliards sont utilisés à chaque étape de calcul. Il génère directement des vidéos en 540p ou en 720p."
+          },
+          {
+            "type": "heading",
+            "text": "Ouvert, mais sous conditions"
+          },
+          {
+            "type": "paragraph",
+            "text": "La licence autorise gratuitement les usages personnels, universitaires et non lucratifs. Tout usage commercial demande un accord écrit, quelle que soit la taille de l'entreprise : le modèle n'est donc pas open source au sens habituel."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le matériel limite aussi l'accès, avec huit processeurs graphiques d'environ 240 Go de mémoire chacun. Une version d'aperçu plus petite, à 114 milliards de paramètres, est diffusée séparément sous licence libre Apache 2.0."
+          }
+        ]
+      },
+      {
+        "title": "Nvidia publie C-RADIOv5, un modèle de vision ouvert aux usages commerciaux",
+        "summary": "Le modèle analyse des images et sert de base à d'autres applications, comme la détection d'objets ou la description de scènes. Il existe en deux tailles, dont une assez légère.",
+        "source": "GitHub (NVlabs)",
+        "url": "https://github.com/NVlabs/RADIO",
+        "published": "2026-12-28",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Nvidia a publié le 28 décembre C-RADIOv5, un modèle de fondation pour la vision par ordinateur. Il ne discute pas avec l'utilisateur : il transforme une image en informations que d'autres logiciels peuvent exploiter."
+          },
+          {
+            "type": "paragraph",
+            "text": "La version principale, C-RADIOv5-H, compte environ 652 millions de paramètres. La version B en compte environ 86 millions, ce qui la rend plus facile à utiliser sur du matériel modeste."
+          },
+          {
+            "type": "heading",
+            "text": "Plusieurs modèles réunis en un seul"
+          },
+          {
+            "type": "paragraph",
+            "text": "La grande version a été entraînée à reproduire les capacités de quatre modèles existants : SigLIP2, DINOv3, SAM et Depth Anything 3. La petite a ensuite appris à partir de la grande."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nvidia fournit aussi un module qui décrit les images, localise des objets et repère les points clés du corps humain. La licence ouverte de Nvidia autorise l'usage commercial."
+          }
+        ]
+      },
+      {
+        "title": "Meta : le responsable de l'IA s'excuse après la fuite de propos méprisants sur les humains",
+        "summary": "Dans un enregistrement révélé par le New York Times, Alexandr Wang affirme que l'IA surpassera les humains pour créer des entreprises. Ses propos contredisent le discours public de Mark Zuckerberg.",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "published": "2026-12-29",
+        "tag": "business",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le New York Times a publié l'enregistrement d'une intervention privée d'Alexandr Wang, directeur de l'IA de Meta, devant des fondateurs de start-up. Il y emploie un terme injurieux pour décrire l'intelligence humaine."
+          },
+          {
+            "type": "paragraph",
+            "text": "Il y explique aussi que l'IA fera mieux que les humains pour gagner de l'argent et bâtir des entreprises. Selon lui, le choc économique pourrait pousser les États à redistribuer les richesses."
+          },
+          {
+            "type": "heading",
+            "text": "Des excuses et un contexte délicat"
+          },
+          {
+            "type": "paragraph",
+            "text": "Alexandr Wang s'est excusé sur X, qualifiant son langage de « totalement stupide et déplacé ». Il reproche toutefois au journal d'avoir sorti des extraits de leur contexte."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mark Zuckerberg répète de son côté que l'IA doit renforcer les travailleurs plutôt que les remplacer. Il doit prochainement témoigner devant une commission du Congrès américain consacrée au sujet."
+          }
+        ]
+      }
+    ],
+    "cyber": [
+      {
+        "title": "Cadastre : Bercy confirme un nouveau vol de données de propriétaires",
+        "summary": "L'intrusion a eu lieu dans la nuit du 23 au 24 décembre et le site cadastre.gouv.fr a été coupé. Un pirate revendique 35 millions de particuliers, un chiffre que le ministère n'a pas confirmé.",
+        "source": "Franceinfo",
+        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/apres-la-cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-selon-un-site-specialise_8349053.html",
+        "published": "2026-12-29",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La Direction générale des finances publiques (DGFiP) a annoncé le 28 décembre un vol de données sur cadastre.gouv.fr, le service de consultation du plan cadastral. L'accès au portail a été fermé le 24 décembre en début d'après-midi pour stopper la fuite."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les données concernées sont les comptes des utilisateurs du site et la documentation cadastrale : parcelles, locaux et propriétaires. Le site impots.gouv.fr ne serait pas touché."
+          },
+          {
+            "type": "heading",
+            "text": "Des chiffres encore incertains"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le site spécialisé FrenchBreaches rapporte qu'un pirate revendique 81 millions d'enregistrements, dont 35 millions d'identifiants de particuliers, ainsi que 524 902 comptes d'utilisateurs. Bercy n'a confirmé ni ces volumes ni la méthode employée."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'affaire survient moins de trois semaines après la publication, le 10 décembre, d'une mise en demeure de la CNIL. Elle donnait six mois au ministère pour mieux protéger ces fichiers, déjà pillés durant l'été 2026."
+          },
+          {
+            "type": "heading",
+            "text": "Que faire ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Il est conseillé de changer son mot de passe partout où il était identique à celui de cadastre.gouv.fr. Le ministère met aussi en garde contre de faux messages ou appels, rendus crédibles par des informations personnelles exactes."
+          }
+        ]
+      },
+      {
+        "title": "Suite du piratage d'Isoskèle : Canal+ prévient à son tour ses abonnés",
+        "summary": "Noms, adresses, e-mails et numéros de téléphone ont pu être consultés chez cette filiale marketing de La Poste. Les coordonnées bancaires et les mots de passe ne seraient pas concernés.",
+        "source": "La Revue du Digital",
+        "url": "https://www.larevuedudigital.com/canal-victime-dune-fuite-de-donnees-chez-isoskele-filiale-marketing-de-la-poste/",
+        "published": "2026-12-29",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Après les Aéroports de la Côte d'Azur le 24 décembre, Canal+ a informé ses abonnés le 29 décembre que leurs coordonnées avaient pu être exposées. L'attaque a touché Isoskèle, une filiale marketing de La Poste chargée de mettre à jour ces coordonnées."
+          },
+          {
+            "type": "paragraph",
+            "text": "Canal+ parle d'un accès possible, pas d'un vol avéré. Le groupe n'a indiqué ni le nombre d'abonnés concernés ni la date de l'intrusion, et a déclaré l'incident à la CNIL."
+          },
+          {
+            "type": "heading",
+            "text": "Des bénéficiaires d'aides sociales aussi touchés"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le département de la Seine-Saint-Denis, prévenu par Isoskèle le 16 décembre, affirme que des données ont été volées. Elles concernent des bénéficiaires d'aides liées à la perte d'autonomie, au handicap ou aux transports. Il a porté plainte et précise que ses propres systèmes n'ont pas été attaqués."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le groupe Brain Cipher revendique près de 500 Go de données. Cette affirmation n'a pas été vérifiée."
+          }
+        ]
+      },
+      {
+        "title": "Virtual Regatta : des données de joueurs copiées après une cyberattaque",
+        "summary": "Le jeu de voile en ligne a été attaqué les 27 et 28 décembre. Adresses e-mail, pseudonymes et historiques d'achats sont concernés, et certains mots de passe pourraient être retrouvés.",
+        "source": "ICI",
+        "url": "https://www.ici.fr/bretagne/finistere-29/quimper/virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-de-joueurs-ont-ete-copiees-3816672",
+        "published": "2026-12-29",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "L'éditeur français de Virtual Regatta, jeu officiel du Vendée Globe, a prévenu ses joueurs d'une intrusion survenue les 27 et 28 décembre. L'attaquant a exploité plusieurs failles dans ses services."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les adresses e-mail, les pseudonymes, les pays déclarés et les historiques d'achats ont été touchés. Pour une partie des joueurs, le téléphone, l'adresse postale ou une localisation approximative ont aussi pu être copiés. Aucun numéro complet de carte bancaire n'a été identifié."
+          },
+          {
+            "type": "heading",
+            "text": "Changer ses mots de passe"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les mots de passe habituels étaient stockés sous forme chiffrée, mais l'éditeur reconnaît que certains pourraient être retrouvés. Il a réinitialisé ceux des comptes concernés. Les joueurs qui utilisaient le même ailleurs doivent aussi le changer."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'entreprise dit avoir fermé les accès compromis et prévenu la CNIL. Elle n'a pas communiqué le nombre de comptes touchés."
+          }
+        ]
+      },
+      {
+        "title": "Monoprix : des données du programme de fidélité potentiellement exposées",
+        "summary": "L'enseigne a écrit à ses clients après un accès non autorisé à des données personnelles. Les données bancaires et les mots de passe ne sont pas concernés, selon elle.",
+        "source": "Fuites Infos",
+        "url": "https://fuitesinfos.fr/article/2026-12-29-monoprix",
+        "published": "2026-12-29",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Monoprix a prévenu par e-mail des membres de son programme de fidélité qu'un incident de sécurité a pu permettre de consulter et d'extraire une partie de leurs données. L'information a été rendue publique le 29 décembre."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le nom, les adresses e-mail et postale, le numéro de téléphone, la date de naissance et certaines données du compte de fidélité sont potentiellement concernés. L'enseigne assure que les données bancaires et les mots de passe ne le sont pas."
+          },
+          {
+            "type": "heading",
+            "text": "Une ampleur inconnue"
+          },
+          {
+            "type": "paragraph",
+            "text": "Interrogé par l'AFP, le groupe propriétaire de Monoprix n'a pas pu dire combien de personnes sont touchées. L'enseigne indique avoir mis fin à l'accès, sécurisé ses systèmes et notifié la CNIL."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le principal risque est de recevoir de faux messages qui semblent venir de Monoprix. L'incident suit de quelques jours celui de la carte de fidélité E.Leclerc, sans qu'aucun lien ne soit établi entre les deux."
+          }
+        ]
+      }
+    ],
+    "ia_cyber_risques": [
+      {
+        "title": "Google : un pirate a copié du code de deux modèles Gemini pendant Noël",
+        "summary": "L'intrusion a eu lieu les 24 et 25 décembre dans un environnement de test. Google ne précise pas si les poids des modèles, leur partie la plus précieuse, ont été volés.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "published": "2026-12-29",
+        "tag": "incident",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Alphabet, la maison mère de Google, a signalé le 29 décembre au gendarme boursier américain qu'un attaquant avait copié du code de Gemini 4 Hydrogen et de Gemini 4 Carbon. Il s'agit de deux modèles déjà accessibles au public."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'intrus a exploité une faille liée à un identifiant d'employé pour entrer dans un environnement de test isolé, hébergé dans le cloud. Google dit avoir bloqué l'accès et travailler avec les forces de l'ordre."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que l'on ne sait pas"
+          },
+          {
+            "type": "paragraph",
+            "text": "Google n'a pas indiqué la quantité ni la nature exacte du code copié. La question essentielle est celle des poids, c'est-à-dire tout ce que le modèle a appris pendant son entraînement : l'entreprise ne dit ni qu'ils ont été pris, ni qu'ils ne l'ont pas été."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'entreprise ne voit aucun signe d'accès à ses modèles non publiés ni aux données de ses clients et utilisateurs. Elle n'a pas trouvé non plus de modification des modèles ou de complicité interne. Des experts cités par la chaîne australienne ABC parlent du premier vol de code connu chez un grand laboratoire d'IA."
+          }
+        ]
+      },
+      {
+        "title": "Suite de la plainte des quatre États : des chercheurs accusent OpenAI et Anthropic d'avoir affaibli leurs contrôles de sécurité",
+        "summary": "Sept chercheurs actuels ou anciens ont témoigné sous serment, selon Reuters. Les deux entreprises contestent, et la justice n'a pas encore examiné ces accusations.",
+        "source": "Reuters via Claims Journal",
+        "url": "https://www.claimsjournal.com/news/national/2026/12/29/342039.htm",
+        "published": "2026-12-29",
+        "tag": "justice",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le Rhode Island, le Kentucky, le New Hampshire et le Nouveau-Mexique ont déposé des déclarations sous serment à l'appui de leur plainte du 16 décembre contre neuf entreprises d'IA. Selon Reuters, elles émanent de sept chercheurs passés par OpenAI, Anthropic, Meta ou d'autres sociétés, ou qui y travaillent encore."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mrinank Sharma, ancien responsable chez Anthropic, affirme que Claude Opus 4 a été publié malgré la crainte en interne qu'il puisse aider à des tâches dangereuses. Il reproche aussi à l'entreprise d'avoir assoupli une règle de sécurité."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mikita Balesni soutient qu'OpenAI n'a relu qu'environ un dixième des échanges utiles après le piratage de Hugging Face par l'un de ses agents en juillet. Jasmine Wang évoque, elle, une analyse de sécurité faite à la hâte pour des groupes d'agents IA."
+          },
+          {
+            "type": "heading",
+            "text": "La réponse des entreprises"
+          },
+          {
+            "type": "paragraph",
+            "text": "OpenAI estime que ses discussions internes sont mal présentées. Anthropic dit soutenir un contrôle public fort de l'IA, mais rejette les accusations de la plainte. Reuters n'a pas pu vérifier ces témoignages de façon indépendante."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les États demandent au tribunal de bloquer le développement ou la sortie de modèles plus avancés tant qu'un examen indépendant n'a pas établi leur sûreté. Aucune décision n'a été rendue sur ce point."
+          }
+        ]
+      },
+      {
+        "title": "Le Wyoming déclare l'état d'urgence après une série de cyberattaques attribuées en partie à l'IA",
+        "summary": "Quatre attaques ont visé l'État américain en décembre et des données personnelles ont été volées. Le rôle de l'IA est une évaluation des autorités, pas une preuve technique publiée.",
+        "source": "Wyoming Public Media",
+        "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks",
+        "published": "2026-12-28",
+        "tag": "attaque assistée par IA",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le gouverneur du Wyoming, Mark Gordon, a signé le 28 décembre un décret d'état d'urgence. Les systèmes de l'État ont été visés par quatre attaques, les 8, 9, 20 et 25 décembre."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le gouverneur a confirmé que des informations personnelles avaient été prises. Des agents publics et des habitants sont concernés, mais leur nombre n'est pas encore connu."
+          },
+          {
+            "type": "heading",
+            "text": "Quel rôle pour l'IA ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Jeff Clines, qui dirige les services informatiques de l'État, juge l'attaque du 25 décembre « très sophistiquée » et assistée par l'IA. Il s'appuie sur la rapidité et les techniques observées. Aucun outil n'a été formellement identifié par une enquête publiée."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le décret permet de mobiliser la Garde nationale : cinq de ses membres étaient déjà à l'œuvre le 28 décembre. L'agence fédérale de cybersécurité, la CISA, a aussi envoyé une équipe de spécialistes."
+          }
+        ]
+      },
+      {
+        "title": "UI-TARS : une faille maximale dans des outils d'agents IA de ByteDance est exploitée",
+        "summary": "Des serveurs livrés avec ce projet acceptent des commandes sans mot de passe. La correction existe sur GitHub, mais les paquets npm que les développeurs installent restent vulnérables.",
+        "source": "Pluto Security",
+        "url": "https://pluto.security/blog/cvss-10-in-bytedance/",
+        "published": "2026-12-28",
+        "tag": "faille critique",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La société Pluto Security alerte sur CVE-2026-81735, une faille notée 10 sur 10 dans UI-TARS-desktop, un projet open source de ByteDance. Il permet à une IA d'agir sur un ordinateur grâce à de petits serveurs dits MCP, qui relient l'agent à des outils."
+          },
+          {
+            "type": "paragraph",
+            "text": "En mode HTTP, ces serveurs écoutent par défaut sur toutes les interfaces réseau et ne demandent aucune authentification. Quiconque peut les joindre peut donc exécuter des commandes sur la machine."
+          },
+          {
+            "type": "diagram",
+            "svg": "<svg viewBox=\"0 0 700 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Serveur UI-TARS exposé au réseau, comparé à un serveur limité à la machine locale\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1f2937\"><defs><marker id=\"utA\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#475569\"/></marker></defs><rect width=\"700\" height=\"250\" rx=\"10\" fill=\"#f8fafc\"/><text x=\"20\" y=\"28\" font-weight=\"bold\">Réglage par défaut : ouvert à tout le réseau</text><rect x=\"20\" y=\"42\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"105.0\" y=\"69\" text-anchor=\"middle\" font-weight=\"bold\">Attaquant</text><text x=\"105.0\" y=\"89\" text-anchor=\"middle\">sans mot de passe</text><rect x=\"265\" y=\"42\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"350.0\" y=\"69\" text-anchor=\"middle\" font-weight=\"bold\">Serveur MCP</text><text x=\"350.0\" y=\"89\" text-anchor=\"middle\">écoute partout</text><rect x=\"510\" y=\"42\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"595.0\" y=\"69\" text-anchor=\"middle\" font-weight=\"bold\">Commandes</text><text x=\"595.0\" y=\"89\" text-anchor=\"middle\">exécutées</text><text x=\"20\" y=\"148\" font-weight=\"bold\">Réglage recommandé : machine locale uniquement</text><rect x=\"20\" y=\"162\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"105.0\" y=\"189\" text-anchor=\"middle\" font-weight=\"bold\">Attaquant</text><text x=\"105.0\" y=\"209\" text-anchor=\"middle\">sur le réseau</text><rect x=\"265\" y=\"162\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"350.0\" y=\"189\" text-anchor=\"middle\" font-weight=\"bold\">Serveur MCP</text><text x=\"350.0\" y=\"209\" text-anchor=\"middle\">écoute sur 127.0.0.1</text><rect x=\"510\" y=\"162\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"595.0\" y=\"189\" text-anchor=\"middle\" font-weight=\"bold\">Agent local</text><text x=\"595.0\" y=\"209\" text-anchor=\"middle\">seul autorisé</text><g stroke=\"#475569\" stroke-width=\"2\"><line x1=\"190\" y1=\"74\" x2=\"263\" y2=\"74\" marker-end=\"url(#utA)\"/><line x1=\"435\" y1=\"74\" x2=\"508\" y2=\"74\" marker-end=\"url(#utA)\"/><line x1=\"510\" y1=\"194\" x2=\"437\" y2=\"194\" marker-end=\"url(#utA)\"/><line x1=\"190\" y1=\"194\" x2=\"226\" y2=\"194\" stroke-dasharray=\"4 4\"/></g><text x=\"238\" y=\"201\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#dc2626\">×</text></svg>",
+            "caption": "Le réglage par défaut laisse le serveur accessible depuis le réseau ; le limiter à la machine locale bloque les connexions extérieures."
+          },
+          {
+            "type": "heading",
+            "text": "Un correctif qui n'arrive pas aux utilisateurs"
+          },
+          {
+            "type": "paragraph",
+            "text": "ByteDance a corrigé le code source le 1er juillet, mais n'a pas publié de nouvelle version sur npm, d'après Pluto. Trois paquets sont concernés : mcp-http-server 1.2.4, ainsi que mcp-server-commands et mcp-server-filesystem en version 1.2.29. Le premier a été téléchargé plus de 86 000 fois entre fin août et fin décembre."
+          },
+          {
+            "type": "paragraph",
+            "text": "La société VulnCheck a observé des tentatives d'attaque et classé la faille comme exploitée le 26 décembre. En attendant, il est recommandé de limiter ces serveurs à la machine locale, avec l'adresse 127.0.0.1 ou le mode stdio, ou de ne plus les utiliser. Le dépôt GitHub est archivé depuis novembre et Pluto dit n'avoir reçu aucune réponse de ByteDance."
+          }
+        ]
+      },
+      {
+        "title": "L'assistant santé d'Amazon a révélé son fonctionnement interne à des chercheurs",
+        "summary": "La start-up israélienne Rein Security l'a trompé avec de fausses conversations rédigées en anglais courant. Aucun accès aux dossiers d'autres patients n'a été démontré et Amazon juge les conclusions exagérées.",
+        "source": "Security Boulevard",
+        "url": "https://securityboulevard.com/2026/12/rein-security-finds-amazons-health-ai-assistant-could-be-persuaded-to-reveal-potential-system-vulnerabilities/",
+        "published": "2026-12-28",
+        "tag": "faille IA",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Rein Security a publié le 28 décembre une étude sur Health AI, l'assistant médical d'Amazon. En lui fournissant de faux historiques de conversation, ses chercheurs l'ont convaincu qu'ils disposaient de droits élevés."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'assistant a alors décrit 58 outils internes et leurs paramètres. Il a aussi signalé des bugs dans son propre code, dont un qui aurait pu exposer des informations de patients. Les chercheurs disent ne pas avoir exploité cette faille."
+          },
+          {
+            "type": "heading",
+            "text": "Amazon conteste la portée des tests"
+          },
+          {
+            "type": "paragraph",
+            "text": "Amazon admet que l'assistant n'aurait pas dû donner ces informations. L'entreprise estime toutefois que l'étude déforme et exagère les faits, car la manipulation a eu lieu dans les comptes de test des chercheurs."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le problème avait été signalé le 14 juin et un premier correctif était en place le 22 juin. Selon Rein, il n'a pas tout réglé immédiatement. L'affaire montre qu'un assistant IA peut être détourné par de simples phrases, sans programme d'attaque."
+          }
+        ]
+      }
+    ],
+    "rgpd": [
+      {
+        "title": "Claude Desktop : Anthropic arrête une collecte discrète de données après des critiques",
+        "summary": "Un module antifraude relevait des informations techniques sur les ordinateurs de moins de 10 % des comptes concernés. Anthropic affirme ne pas avoir lu les conversations et supprime les données.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+        "published": "2026-12-29",
+        "tag": "vie privée",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Anthropic a mis fin à un test mené du 15 au 27 décembre dans Claude Desktop, son application pour ordinateur. Des développeurs avaient découvert un module caché, baptisé Umber Finch, dans les versions Windows et macOS."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le module relevait des identifiants matériels, la configuration réseau et des réglages de sécurité. Il comptait aussi les frappes au clavier et les mouvements de souris pendant quelques secondes, sans enregistrer les touches utilisées."
+          },
+          {
+            "type": "heading",
+            "text": "Un objectif antifraude, une information jugée insuffisante"
+          },
+          {
+            "type": "paragraph",
+            "text": "Anthropic explique qu'il voulait repérer les faux comptes créés en masse et la revente d'accès. Le test visait des comptes Free, Pro, Max et Ultra, mais pas les offres Team et Enterprise. L'entreprise reconnaît que le code était plus large que nécessaire."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les données sont en cours de suppression, sauf obligation légale de les conserver. La version 20.3155.2 retire le module sur ordinateur. Un code similaire présent dans les applications iOS et Android doit aussi disparaître avec les prochaines mises à jour."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les utilisateurs ne peuvent pas savoir s'ils ont fait partie du test. À notre connaissance, aucune autorité de protection des données n'a annoncé de procédure sur ce cas."
+          }
+        ]
+      },
+      {
+        "title": "Pologne : une direction des forêts sanctionnée pour ne pas avoir signalé une fuite de données",
+        "summary": "Des noms et adresses de participants à une consultation publique avaient été mis en ligne par erreur. L'amende de 5 750 zlotys punit l'absence de signalement, pas la publication elle-même.",
+        "source": "PPC Land",
+        "url": "https://ppc.land/one-wrote-back-one-went-silent-polands-privacy-regulator-fined-both/",
+        "published": "2026-12-28",
+        "tag": "sanction",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "L'autorité polonaise de protection des données, l'UODO, a annoncé le 28 décembre une amende de 5 750 zlotys contre une direction régionale des forêts d'État. La presse polonaise l'identifie comme celle de Krosno. La décision date du 7 août 2026 et n'est pas définitive."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'organisme avait publié en ligne les contributions reçues lors d'une consultation. Certains fichiers n'avaient pas été anonymisés et montraient les noms, adresses postales et e-mails d'une dizaine de personnes environ."
+          },
+          {
+            "type": "heading",
+            "text": "Répondre à l'autorité ne suffit pas"
+          },
+          {
+            "type": "paragraph",
+            "text": "La direction avait conclu qu'elle n'avait pas à signaler l'incident, en invoquant la précipitation et les congés. Elle avait pourtant répondu aux questions de l'UODO après des plaintes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pour l'autorité, ces réponses ne remplacent pas une notification officielle. Le RGPD impose de signaler une violation sous 72 heures, sauf si elle ne présente probablement pas de risque pour les personnes. Même une petite fuite doit donc être évaluée sérieusement."
+          }
+        ]
+      }
+    ]
+  }
+}
