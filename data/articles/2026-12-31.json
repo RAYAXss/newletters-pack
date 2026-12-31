@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T05:45:22Z",
+  "categories": {
+    "ia": [
+      {
+        "title": "Alibaba lance Qwen-Image-3.5, un modèle d'images conçu pour les longues séries de retouches",
+        "summary": "Le groupe chinois affirme que l'image reste cohérente après plus de 100 modifications successives. Contrairement à la première version de Qwen-Image, le modèle n'est pas téléchargeable.",
+        "source": "MarkTechPost",
+        "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+        "published": "2026-12-30",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "L'équipe Qwen d'Alibaba a présenté Qwen-Image-3.5 le 30 décembre. Le même modèle crée des images à partir d'un texte et retouche des images existantes, au fil d'une conversation. Il accepte jusqu'à dix images de référence par demande et sait produire des images à fond transparent."
+          },
+          {
+            "type": "paragraph",
+            "text": "Alibaba met en avant la stabilité : les zones que l'utilisateur ne demande pas de modifier resteraient identiques après plus de 100 retouches. Ce chiffre vient de l'entreprise, qui n'a pas publié de mesure détaillée de la dégradation à chaque étape."
+          },
+          {
+            "type": "heading",
+            "text": "Un accès payant, sans version à télécharger"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le modèle est disponible par les services cloud d'Alibaba. Le tarif international est de 0,012 dollar par image en résolution 1K et de 0,024 dollar en 2K, auxquels s'ajoute un coût pour chaque image envoyée. Aucun poids n'a été publié : il est donc impossible de l'installer sur ses propres serveurs."
+          }
+        ]
+      },
+      {
+        "title": "Moore Threads dévoile un système de 256 puces pour entraîner les IA chinoises",
+        "summary": "Le fabricant chinois présente sa puce MTT S6000 et une machine qui en réunit 256. Le produit n'a encore généré aucun chiffre d'affaires.",
+        "source": "Eastern Herald",
+        "url": "https://easternherald.com/2026/12/29/moore-threads-mtt-s6000-100000-gpu-cluster-design/",
+        "published": "2026-12-29",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Moore Threads, l'un des concurrents chinois de Nvidia, a présenté le 29 décembre à Pékin sa puce d'entraînement MTT S6000. Elle est au cœur du C256, un système à refroidissement liquide qui relie 256 puces et partage 37 téraoctets de mémoire."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'entreprise annonce une puissance de calcul trois fois supérieure à celle de sa puce précédente. Elle affirme aussi que le C256 a entraîné le modèle Kimi K3.1 Pro 6 % plus vite qu'un système concurrent. Ces résultats n'ont pas été vérifiés de façon indépendante."
+          },
+          {
+            "type": "heading",
+            "text": "Des ambitions encore à concrétiser"
+          },
+          {
+            "type": "paragraph",
+            "text": "Moore Threads a également décrit une architecture de 100 000 puces, qui reste à l'état de projet. Le groupe de commerce en ligne JD.com teste la S6000 et prévoit une installation de cette taille en 2027. L'annonce tombe juste avant l'entrée en vigueur de nouvelles restrictions américaines sur les puces destinées à la Chine."
+          }
+        ]
+      },
+      {
+        "title": "Oracle emprunterait jusqu'à 15,7 milliards de dollars à Broadcom pour acheter les puces d'OpenAI",
+        "summary": "Oracle deviendrait propriétaire des puces Jalapeño et les louerait à OpenAI. Le montage est rapporté par The Information ; les entreprises ne l'ont pas confirmé.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "published": "2026-12-30",
+        "tag": "business",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Selon The Information, dont l'enquête est reprise par CNBC, Oracle a obtenu un financement pouvant atteindre 15,7 milliards de dollars auprès de Broadcom. L'argent servirait à acheter des puces Jalapeño, la première puce d'IA conçue pour OpenAI, avec Broadcom."
+          },
+          {
+            "type": "paragraph",
+            "text": "Oracle pourrait ensuite rester propriétaire de ces puces et les louer à OpenAI. Le fournisseur des puces prêterait donc lui-même l'argent nécessaire à leur achat."
+          },
+          {
+            "type": "heading",
+            "text": "Ce qui est établi"
+          },
+          {
+            "type": "paragraph",
+            "text": "Des documents financiers mentionnent bien un prêt, mais sans nommer l'autre entreprise, OpenAI ou Jalapeño. L'identification repose sur des sources anonymes, et Reuters dit ne pas avoir pu la vérifier. Au 30 novembre, Oracle n'avait encore rien emprunté dans ce cadre."
+          }
+        ]
+      }
+    ],
+    "cyber": [
+      {
+        "title": "Assemblée nationale : le site piraté, une enquête ouverte",
+        "summary": "La page d'accueil a été remplacée par le message d'un pirate dans la nuit du 29 au 30 décembre. Il revendique 35 millions de lignes de données, un chiffre non confirmé.",
+        "source": "Ouest-France",
+        "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287",
+        "published": "2026-12-30",
+        "tag": "cyberattaque",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Les sites de l'Assemblée nationale et des élections législatives ont affiché pendant plusieurs heures une page noire signée « Defaced by 0xRuby ». Le site de l'Assemblée a ensuite été placé en maintenance."
+          },
+          {
+            "type": "paragraph",
+            "text": "La section cybercriminalité du parquet de Paris a ouvert une enquête, notamment pour association de malfaiteurs et modification frauduleuse de données. Elle est confiée à l'Office anti-cybercriminalité."
+          },
+          {
+            "type": "heading",
+            "text": "35 millions de lignes, pas 35 millions de victimes"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le pirate dit avoir copié 35 millions de lignes et près de 60 000 comptes utilisateurs, qu'il a mis en vente. D'après les sites spécialisés qui ont étudié sa revendication, une grande partie de ces lignes porterait sur des travaux parlementaires déjà publics, comme les signatures d'amendements."
+          },
+          {
+            "type": "paragraph",
+            "text": "La même signature revendique le vol de données du cadastre, dont nous parlions hier. Dans un échange avec franceinfo, le pirate dit avoir agi « pour l'argent » et « pour le fun ». Les autorités n'ont pas attribué publiquement les deux attaques à une même personne."
+          }
+        ]
+      },
+      {
+        "title": "KeepCool et Neoness : des coordonnées bancaires d'adhérents volées",
+        "summary": "Les deux réseaux de salles de sport ont prévenu leurs clients le 30 décembre. RIB, identité et numéro de pièce d'identité font partie des données concernées.",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-reseaux-de-salles-de-sport-keepcool-et-neoness-vises-par-une-cyberattaque-des-coordonnees-bancaires-derobees_8350256.html",
+        "published": "2026-12-30",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "KeepCool et Neoness, qui appartiennent au même groupe, ont annoncé une cyberattaque contre leur base de clients. Les données volées comprennent les noms, dates de naissance, adresses, numéros de téléphone et numéros de pièce d'identité, ainsi que les RIB et des informations sur les mandats de prélèvement."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les mots de passe, les cartes bancaires et les documents médicaux ne seraient pas concernés. Le nombre de personnes touchées n'a pas été communiqué. Les deux enseignes disent avoir prévenu la CNIL et vouloir porter plainte."
+          },
+          {
+            "type": "heading",
+            "text": "Que faire si vous êtes client"
+          },
+          {
+            "type": "paragraph",
+            "text": "Surveillez les prélèvements sur votre compte et méfiez-vous des messages ou appels qui citent votre abonnement. KeepCool signale aussi un faux site à son nom, keepcool.live. L'enseigne avait déjà subi une fuite d'IBAN en juin 2025."
+          }
+        ]
+      },
+      {
+        "title": "W3C piraté : la faille de son validateur HTML rejoint la liste des failles exploitées de la CISA",
+        "summary": "L'organisme qui définit les standards du Web a dû réinitialiser tous ses mots de passe. Les entreprises qui hébergent le même outil doivent installer la version 26.12.22.",
+        "source": "Asumetech",
+        "url": "https://asumetech.com/2026/12/30/nu-html-checker-cve-2026-161211-w3c-breach-cisa-kev/",
+        "published": "2026-12-30",
+        "tag": "faille critique",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "L'agence américaine CISA a ajouté le 29 décembre la faille CVE-2026-161211 à sa liste des failles exploitées. Elle touche Nu Html Checker, un logiciel libre qui vérifie le code des pages web. Lorsqu'il fonctionne comme service en ligne, un inconnu peut y exécuter des commandes sans se connecter. Sa gravité est notée 9,8 sur 10."
+          },
+          {
+            "type": "paragraph",
+            "text": "C'est par cette faille qu'un attaquant est entré au W3C les 19 et 20 décembre. Il a ensuite utilisé des clés et des mots de passe trouvés sur les serveurs pour progresser pendant environ 32 heures."
+          },
+          {
+            "type": "diagram",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 130\" role=\"img\" aria-label=\"Les quatre étapes de l'intrusion au W3C\"><rect width=\"820\" height=\"130\" fill=\"#ffffff\"/><rect x=\"10\" y=\"30\" width=\"184\" height=\"70\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#4f46e5\"/><text x=\"102\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e1b4b\">1. Validateur HTML</text><text x=\"102\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#374151\">faille CVE-2026-161211</text><path d=\"M196 65 h12 m-5 -5 l5 5 l-5 5\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"214\" y=\"30\" width=\"184\" height=\"70\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#4f46e5\"/><text x=\"306\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e1b4b\">2. Clés et mots de passe</text><text x=\"306\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#374151\">trouvés sur les serveurs</text><path d=\"M400 65 h12 m-5 -5 l5 5 l-5 5\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"418\" y=\"30\" width=\"184\" height=\"70\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#4f46e5\"/><text x=\"510\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e1b4b\">3. Systèmes internes</text><text x=\"510\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#374151\">sauvegardes, code source</text><path d=\"M604 65 h12 m-5 -5 l5 5 l-5 5\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"622\" y=\"30\" width=\"184\" height=\"70\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#4f46e5\"/><text x=\"714\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e1b4b\">4. Données copiées</text><text x=\"714\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#374151\">empreintes de mots de passe</text></svg>",
+            "caption": "Le parcours de l'attaquant, d'après les informations publiées sur l'incident"
+          },
+          {
+            "type": "heading",
+            "text": "Les conséquences"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'intrus a copié les empreintes (version hachée) des mots de passe des comptes W3C et consulté des bases internes, ainsi que certaines boîtes mail de salariés et d'administrateurs. Le W3C a réinitialisé tous les mots de passe et coupé ses validateurs. Il n'a pas donné le nombre de personnes touchées."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les administrations fédérales américaines ont jusqu'au 1er janvier pour corriger la faille. Toute organisation qui héberge cet outil devrait le mettre à jour ou le couper d'Internet."
+          }
+        ]
+      },
+      {
+        "title": "Trellix, PaperCut et vCenter : la CISA ajoute huit failles exploitées à sa liste",
+        "summary": "Trois d'entre elles touchent la console de sécurité Trellix HX, dont une notée 10 sur 10. Les administrations américaines ont jusqu'au 2 janvier pour agir.",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-30",
+        "tag": "faille exploitée",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La CISA, l'agence américaine de cybersécurité, a ajouté huit failles à son catalogue le 30 décembre : trois dans Trellix HX, quatre dans le gestionnaire d'impression PaperCut et une dans VMware vCenter. Ce catalogue ne retient que des failles dont l'exploitation est avérée."
+          },
+          {
+            "type": "heading",
+            "text": "Un outil de défense retourné contre ses utilisateurs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Trellix HX sert à surveiller les ordinateurs d'une entreprise. La faille CVE-2026-13403, notée 10 sur 10, permet d'y exécuter des commandes sans se connecter. Les deux autres, CVE-2026-107101 et CVE-2026-107105, contournent des contrôles d'accès. Trellix a reconnu début décembre des attaques et propose des correctifs."
+          },
+          {
+            "type": "paragraph",
+            "text": "La faille de vCenter, CVE-2026-149566, est moins facile à utiliser : l'attaquant doit déjà disposer de droits d'administrateur. Quant à PaperCut, ses failles récentes ont fait l'objet de correctifs que nous présentions dans notre édition du 29 décembre."
+          },
+          {
+            "type": "paragraph",
+            "text": "Installer les correctifs ne suffit pas toujours : comme les attaques ont précédé la mise à jour de Trellix, il faut aussi chercher des traces d'intrusion."
+          }
+        ]
+      },
+      {
+        "title": "Zoho : des données de clients copiées après le piégeage de deux employés",
+        "summary": "L'éditeur indien de logiciels de gestion a confirmé l'incident le 30 décembre. Coordonnées, factures et contrats sont concernés, mais pas les mots de passe selon lui.",
+        "source": "Zoho",
+        "url": "https://www.zoho.com/blog/general/security-notice.html",
+        "published": "2026-12-30",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Des attaquants ont manipulé deux employés de Zoho pour prendre le contrôle de leurs comptes professionnels. L'un de ces comptes a servi à copier des informations dans le système qui contient les dossiers des clients."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les données concernées comprennent des coordonnées professionnelles, des éléments de facturation et d'abonnement, des contrats et des échanges avec les équipes commerciales et le support. Zoho affirme que les mots de passe, les données stockées dans ses applications et les coordonnées bancaires ne sont pas touchés."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'entreprise dit avoir coupé l'accès et sécurisé les deux comptes. Elle n'indique ni la date de l'intrusion, ni le nombre de clients concernés. Ces informations peuvent rendre crédibles de fausses factures : mieux vaut vérifier par un autre canal toute demande de paiement ou de changement de RIB."
+          }
+        ]
+      },
+      {
+        "title": "Synlab France : des données de patients volées dans un ancien outil informatique",
+        "summary": "Le réseau de laboratoires d'analyses évoque des données de santé et des numéros de Sécurité sociale. Il ne dit pas combien de patients sont touchés.",
+        "source": "Synlab France",
+        "url": "https://www.synlab.fr/alertergpddec2026/",
+        "published": "2026-12-29",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Synlab France a annoncé le 29 décembre qu'un tiers avait téléchargé le contenu d'un ancien outil d'assistance informatique, qui n'est plus utilisé. L'accès non autorisé remonte au 10 décembre et le réseau dit en avoir été informé le 15."
+          },
+          {
+            "type": "paragraph",
+            "text": "La plateforme était commercialisée par Cegedim, qui avait annoncé sa propre cyberattaque le 12 décembre. Elle contenait d'anciennes demandes d'aide, dans lesquelles pouvaient figurer des informations sur des patients."
+          },
+          {
+            "type": "heading",
+            "text": "Des données sensibles, une ampleur inconnue"
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon les cas, l'identité, des informations de santé ou le numéro de Sécurité sociale peuvent être exposés. Synlab ne précise ni la nature exacte des données de santé, ni les laboratoires concernés. Le réseau dit n'avoir constaté aucun usage frauduleux et assure que la prise en charge des patients n'est pas affectée."
+          }
+        ]
+      }
+    ],
+    "ia_cyber_risques": [
+      {
+        "title": "Suite du piratage de Google : Anthropic aurait repoussé des tentatives d'intrusion similaires",
+        "summary": "Selon une source de Reuters, rien n'a été volé à l'éditeur de Claude. On ignore si les mêmes attaquants visaient les deux entreprises.",
+        "source": "Reuters via Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714",
+        "published": "2026-12-30",
+        "tag": "incident",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Anthropic a détecté et bloqué des tentatives de piratage ressemblant à celle qui a touché Google à Noël, rapporte Reuters le 30 décembre en citant une personne proche du dossier. Elles auraient eu lieu à peu près au même moment."
+          },
+          {
+            "type": "paragraph",
+            "text": "D'après cette source, le code, les données de clients et d'employés, les modèles et leurs poids n'ont pas été touchés. Anthropic ne s'est pas exprimé publiquement."
+          },
+          {
+            "type": "heading",
+            "text": "Pourquoi c'est important"
+          },
+          {
+            "type": "paragraph",
+            "text": "Chez Google, un attaquant avait copié les 24 et 25 décembre du code de deux modèles Gemini. Si l'information de Reuters se confirme, plusieurs grands laboratoires d'IA auraient été visés en même temps. Reuters n'a toutefois pas pu établir de lien entre les deux affaires, ni préciser le nombre et la méthode des tentatives."
+          }
+        ]
+      },
+      {
+        "title": "Sébastien Lecornu : l'IA permet d'« industrialiser » les cyberattaques contre la France",
+        "summary": "Le Premier ministre parle d'une vague « sans précédent » et prévient que d'autres sites publics pourront être coupés. Il veut faire passer la sécurité avant les nouveaux services numériques.",
+        "source": "Boursorama",
+        "url": "https://www.boursorama.com/actualite-economique/actualites/une-vague-de-cyberattaques-sans-precedent-sur-la-france-lecornu-veut-accelerer-sur-la-securisation-des-systemes-informatiques-de-l-etat-ccdef14c405f9c23a9952a3598e8ebc8",
+        "published": "2026-12-30",
+        "tag": "politique",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Quelques heures après le piratage du site de l'Assemblée nationale, Sébastien Lecornu a réagi le 30 décembre sur les réseaux sociaux. Selon lui, l'intelligence artificielle permet désormais une « industrialisation des attaques » qui met à rude épreuve la cyberdéfense française et celle de ses partenaires."
+          },
+          {
+            "type": "paragraph",
+            "text": "Il s'agit de son analyse d'ensemble : aucun élément technique publié ne démontre le rôle de l'IA dans les attaques récentes contre les sites de l'État."
+          },
+          {
+            "type": "heading",
+            "text": "Des coupures assumées"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le Premier ministre défend la mise hors ligne préventive de certains services dès qu'une menace est repérée, comme cela a été fait pour le paiement des amendes. Il prévient que cela pourra se reproduire, sans donner de liste ni de durée."
+          },
+          {
+            "type": "paragraph",
+            "text": "La sécurisation des systèmes existants devra « primer » sur le développement de nouveaux usages. L'ANSSI, l'agence nationale de cybersécurité, est chargée de renforcer son aide aux ministères, et chaque ministre recevra des priorités en janvier."
+          }
+        ]
+      },
+      {
+        "title": "Musk, Altman, Zuckerberg, Pichai et Amodei attendus au Congrès américain le 9 février",
+        "summary": "Une commission de la Chambre des représentants veut les entendre ensemble sur les risques de l'IA. La future majorité démocrate prépare des règles contraignantes.",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+        "published": "2026-12-29",
+        "tag": "régulation",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le démocrate Frank Pallone, futur président de la commission de l'Énergie et du Commerce de la Chambre, a annoncé le 29 décembre une audition sur l'IA le 9 février 2027. Les patrons d'OpenAI, d'Anthropic, de Google, de Meta et de SpaceX, maison mère de xAI, sont attendus."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les questions porteront sur les dangers des modèles les plus avancés, les protections mises en place par les entreprises et la nécessité d'un contrôle fédéral. Les démocrates prennent la majorité dans les deux chambres le 3 janvier."
+          },
+          {
+            "type": "heading",
+            "text": "Une deuxième audition possible au Sénat"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le sénateur Bernie Sanders a invité les mêmes dirigeants, ainsi que Satya Nadella, le patron de Microsoft, à témoigner dès janvier. Il se dit prêt à les y contraindre s'ils refusent. Aucune date n'est confirmée pour cette audition."
+          }
+        ]
+      },
+      {
+        "title": "Super Micro : des actionnaires accusent un inspecteur de Nvidia d'avoir été payé pour fermer les yeux",
+        "summary": "La plainte vise un trafic présumé de 2,5 milliards de dollars de matériel d'IA vers la Chine. L'accusation contre l'inspecteur repose sur un seul témoin anonyme.",
+        "source": "CBS News via AOL",
+        "url": "https://www.aol.com/articles/nvidia-staff-paid-off-smuggling-194239000.html",
+        "published": "2026-12-30",
+        "tag": "justice",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Des actionnaires du fabricant de serveurs Super Micro ont complété le 22 décembre leur plainte devant un tribunal fédéral de San Francisco. Elle affirme qu'un employé de Nvidia, chargé d'inspecter des centres de données en Asie-Pacifique, recevait de l'argent pour valider les contrôles."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ces contrôles doivent vérifier que des puces soumises à des restrictions ne sont pas détournées. L'accusation vient d'un ancien directeur commercial de Super Micro resté anonyme, et n'a pas été prouvée."
+          },
+          {
+            "type": "heading",
+            "text": "Les réponses des entreprises"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nvidia, qui n'est pas visé par la plainte, a refusé de la commenter. Super Micro nie toute implication et dit respecter les lois américaines sur l'exportation."
+          },
+          {
+            "type": "paragraph",
+            "text": "Une procédure pénale distincte vise notamment Wally Liaw, cofondateur de Super Micro. Les procureurs y décrivent une autre méthode : de faux serveurs auraient été installés pour tromper les contrôleurs."
+          }
+        ]
+      },
+      {
+        "title": "Suite de la loi sur les puces d'IA : Pékin préparerait une riposte progressive",
+        "summary": "Des conseillers du gouvernement chinois s'attendent d'abord à des mesures limitées. Le texte américain doit entrer en vigueur le 2 janvier.",
+        "source": "Bloomberg via Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html",
+        "published": "2026-12-30",
+        "tag": "géopolitique",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La Chine devrait répondre par étapes aux nouvelles restrictions américaines sur les puces d'IA, selon des chercheurs et conseillers du gouvernement chinois interrogés par Bloomberg. Les mesures les plus lourdes seraient gardées en réserve."
+          },
+          {
+            "type": "paragraph",
+            "text": "Parmi les options citées figurent une révision des achats de produits agricoles américains, des mesures commerciales visant les médicaments et des limites sur l'exportation de matériaux critiques comme l'yttrium."
+          },
+          {
+            "type": "heading",
+            "text": "Où en est la loi"
+          },
+          {
+            "type": "paragraph",
+            "text": "Donald Trump a choisi de ne pas signer le texte, tout en le laissant devenir loi le 2 janvier. Il vise l'accès de la Chine aux puces d'IA avancées et aux machines qui servent à les fabriquer. Le ministère chinois du Commerce a promis une réponse ferme le 25 décembre, mais n'a annoncé aucune mesure précise."
+          }
+        ]
+      }
+    ],
+    "rgpd": [
+      {
+        "title": "Italie : Meta renonce à contester une amende de 25 millions d'euros sur des données électorales",
+        "summary": "La sanction punit la collecte de données d'utilisateurs avant les législatives de 2022. Meta ayant retiré son recours, elle devient applicable.",
+        "source": "Teleborsa",
+        "url": "https://www.teleborsa.it/News/2026/12/30/privacy-meta-rinuncia-al-ricorso-effettiva-sanzione-da-25-milioni-del-garante-85.html",
+        "published": "2026-12-30",
+        "tag": "sanction",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "L'autorité italienne de protection des données, le Garante, a annoncé le 30 décembre que Meta avait abandonné son recours. Le tribunal de Rome a constaté la fin de la procédure le 14 décembre. L'amende de 25 millions d'euros, décidée en 2024, sera versée à l'État italien."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'affaire concerne « Election Day Information », un rappel affiché sur Facebook et Instagram quelques jours avant les élections de septembre 2022. Près de 6,7 millions d'utilisateurs de Facebook ont cliqué dessus, d'après les chiffres fournis par Meta pendant la procédure."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que l'autorité reproche à Meta"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le Garante estime que la collecte, la conservation et le regroupement de ces données ne reposaient pas sur une base légale suffisante. Il critique aussi des réponses vagues et trompeuses pendant l'enquête. Meta n'a plus le droit d'utiliser ni même de conserver ces données."
+          },
+          {
+            "type": "paragraph",
+            "text": "Meta soutenait que seule l'autorité irlandaise, pays de son siège européen, pouvait agir. Si l'entreprise relance une opération semblable, elle devra présenter ses mesures au Garante au moins 30 jours avant le vote."
+          }
+        ]
+      },
+      {
+        "title": "Coopération policière : la France crée CLEM, un nouveau traitement de données personnelles",
+        "summary": "Un décret publié le 29 décembre encadre les échanges d'informations avec les polices étrangères. Il n'est pas possible de s'opposer à l'enregistrement de ses données.",
+        "source": "Juriguide",
+        "url": "https://www.juriguide.com/2026/12/29/decret-2026-1260-clem-droits-donnees-personnelles/",
+        "published": "2026-12-29",
+        "tag": "réglementation",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le décret n° 2026-1260 du 26 décembre 2026 autorise le ministère de l'Intérieur à utiliser un traitement baptisé CLEM. Il sert aux échanges entre la police, la gendarmerie, les douanes et leurs homologues étrangers. Publié au Journal officiel du 29 décembre, il s'applique depuis le 30."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les informations peuvent être conservées trois ans au maximum après le dernier échange, sans dépasser la durée fixée par l'autorité qui les a transmises."
+          },
+          {
+            "type": "heading",
+            "text": "Quels droits pour les personnes concernées"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le droit d'opposition est exclu. Les droits d'accès, de rectification et d'effacement existent, mais peuvent être limités pour protéger une enquête ou la sécurité publique. Dans ce cas, il est possible de passer par la CNIL."
+          },
+          {
+            "type": "paragraph",
+            "text": "La CNIL avait rendu son avis le 21 juillet, publié en même temps que le décret. Elle insiste sur la mise à jour des informations, car des données erronées ou périmées peuvent avoir de lourdes conséquences pour les personnes."
+          }
+        ]
+      },
+      {
+        "title": "États-Unis : la Louisiane et l'Oklahoma appliquent leur loi sur les données personnelles le 1er janvier",
+        "summary": "Les habitants pourront consulter, corriger ou faire supprimer leurs données. Les deux textes ne visent que les entreprises dépassant certains seuils.",
+        "source": "Holland & Knight",
+        "url": "https://www.hklaw.com/en/insights/publications/2026/12/time-for-a-tune-up-2027-privacy-and-ai-law-changes",
+        "published": "2026-12-17",
+        "tag": "réglementation",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Faute de loi fédérale générale équivalente au RGPD, chaque État américain fixe ses règles. La Louisiane et l'Oklahoma rejoignent le 1er janvier 2027 ceux qui disposent d'une loi complète sur les données des consommateurs."
+          },
+          {
+            "type": "heading",
+            "text": "Qui est concerné"
+          },
+          {
+            "type": "paragraph",
+            "text": "En Louisiane, il suffit de remplir un critère : plus de 25 millions de dollars de revenus annuels, les données d'au moins 75 000 consommateurs, foyers ou appareils, ou au moins la moitié des revenus tirée de la vente de données."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans l'Oklahoma, le seuil est de 100 000 consommateurs. Il descend à 25 000 si l'entreprise tire plus de la moitié de ses revenus de la vente de données. Les sanctions peuvent atteindre 7 500 dollars par infraction."
+          },
+          {
+            "type": "paragraph",
+            "text": "Une entreprise européenne peut être concernée si elle a des clients dans ces États. Respecter le RGPD aide, mais ne dispense pas de vérifier les règles locales. Au départ, les entreprises de Louisiane disposeront d'un délai de 30 jours pour corriger un manquement signalé, jusqu'au 31 juillet 2027."
+          }
+        ]
+      }
+    ]
+  }
+}
