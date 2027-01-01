@@ -1,5 +1,6 @@
 {
   "editions": [
+    { "date": "2027-01-01", "headline_count": 17 },
     { "date": "2026-12-31", "headline_count": 17 },
     { "date": "2026-12-30", "headline_count": 16 },
     { "date": "2026-12-29", "headline_count": 16 },

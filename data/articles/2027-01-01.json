@@ -1,0 +1,532 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T05:45:08Z",
+  "categories": {
+    "ia": [
+      {
+        "title": "SpaceX ouvre la bêta de Grok 5, sa nouvelle IA pour le code et l'ingénierie",
+        "summary": "L'accès est limité à des testeurs et aux abonnés Ultra. Les performances annoncées proviennent surtout de tests internes à SpaceX et Tesla.",
+        "source": "TestingCatalog",
+        "url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/",
+        "published": "2026-12-31",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "SpaceX Super Intelligence, l'ancienne xAI d'Elon Musk, a ouvert la bêta de Grok 5 le 31 décembre. Il faut déposer une demande ou être abonné à l'offre Ultra. Aucune date de sortie générale n'a été donnée."
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon la presse spécialisée, le modèle compte 1 800 milliards de paramètres, soit moins que Grok 4.7 et ses 2 100 milliards. Son entraînement aurait duré 11 jours sur 220 000 processeurs Nvidia."
+          },
+          {
+            "type": "heading",
+            "text": "Des résultats à prendre avec prudence"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'entreprise annonce 85,3 % sur TeslaBench, contre 82,7 % pour Claude Opus 5.6. Mais TeslaBench est un test maison, que personne ne peut vérifier de l'extérieur. La société indépendante Artificial Analysis donne à la bêta une note de 60, contre 34 pour Grok 4.7."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les développeurs admis peuvent déjà utiliser le modèle dans leurs logiciels. Le tarif affiché est de 2 dollars par million de tokens (des fragments de mots) en entrée et de 6 dollars en sortie, avec une remise pendant la bêta."
+          }
+        ]
+      },
+      {
+        "title": "River AI publie River-1-Base, un modèle géant créé par quatre personnes",
+        "summary": "La start-up d'un cofondateur de xAI met en téléchargement un modèle de 2 660 milliards de paramètres. Elle évalue le calcul nécessaire à 7,5 millions de dollars.",
+        "source": "OfficeChai",
+        "url": "https://officechai.com/ai/former-xai-cofounder-igor-babuschkins-river-ai-releases-2-66-trillion-parameter-open-model-built-by-4-people-in-60-days-says-it-beats-deepseek-v4-pro-base/",
+        "published": "2026-12-31",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "River AI, fondée par Igor Babuschkin, a mis en ligne River-1-Base le 31 décembre. L'entreprise dit l'avoir construit à quatre en 60 jours environ. Le coût de 7,5 millions de dollars est sa propre estimation et ne porte que sur le calcul."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le modèle est très grand, mais n'active qu'environ 53 milliards de paramètres à la fois, ce qui réduit le coût de chaque réponse. River AI affirme qu'il dépasse DeepSeek V4 Pro Base dans la plupart des tests de code, de mathématiques et de raisonnement. Il reste derrière en culture générale."
+          },
+          {
+            "type": "heading",
+            "text": "Pas encore un assistant"
+          },
+          {
+            "type": "paragraph",
+            "text": "River-1-Base est un modèle brut : il complète du texte, mais n'a pas été entraîné à dialoguer. Une version plus aboutie est en préparation."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'usage commercial est autorisé. En revanche, toute IA entraînée ou améliorée grâce au modèle doit porter un nom qui commence par « River-1 »."
+          }
+        ]
+      },
+      {
+        "title": "Alibaba lance Qwen-Audio-4, trois IA pour parler, transcrire et générer la voix",
+        "summary": "La famille couvre la conversation en direct, la transcription dans 153 langues et la synthèse vocale. Les modèles sont payants et ne peuvent pas être téléchargés.",
+        "source": "MarkTechPost",
+        "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+        "published": "2026-12-31",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Alibaba a présenté Qwen-Audio-4 le 30 décembre. La version Live tient une conversation orale en temps réel, la version ASR transcrit la parole et la version TTS lit un texte à voix haute."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le modèle de transcription reconnaît 153 langues et distingue les personnes qui parlent pendant une réunion. Le modèle de synthèse vocale est arrivé en tête du classement d'Artificial Analysis, avec un score de 1 370. Les résultats de la version Live sont, eux, annoncés par Alibaba."
+          },
+          {
+            "type": "heading",
+            "text": "Des puces maison pour une partie de l'entraînement"
+          },
+          {
+            "type": "paragraph",
+            "text": "Alibaba dit avoir utilisé ses propres puces Zhenwu pour une partie de la phase finale d'entraînement. C'est un signal important pour un groupe chinois dont l'accès aux puces Nvidia est restreint."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les trois modèles ne sont proposés que par le service cloud d'Alibaba. Aucune version téléchargeable n'a été annoncée."
+          }
+        ]
+      },
+      {
+        "title": "Nvidia prévoirait d'investir 6,75 milliards de dollars chez Samsung Electro-Mechanics",
+        "summary": "L'objectif serait de sécuriser une pièce devenue rare, le support qui relie les puces d'IA au reste du serveur. Les deux entreprises n'ont pas confirmé le montant.",
+        "source": "Longbridge",
+        "url": "https://longbridge.com/en/news/310198366",
+        "published": "2026-12-31",
+        "tag": "business",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le quotidien coréen Korea Economic Daily rapporte que Nvidia s'apprête à financer de nouvelles usines de Samsung Electro-Mechanics, pour environ 9 000 milliards de wons. L'accord pourrait être signé en janvier 2027."
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon les reprises de l'article, environ 7 000 milliards de wons iraient au site de Sejong et 2 000 milliards à celui de Busan. Une nouvelle usine serait achevée en 2029."
+          },
+          {
+            "type": "heading",
+            "text": "Pourquoi cette pièce compte"
+          },
+          {
+            "type": "paragraph",
+            "text": "Un substrat est la plaque qui relie le processeur et sa mémoire à la carte du serveur. Les puces d'IA en demandent de plus en plus grands, difficiles à fabriquer sans défaut, et l'offre ne suit pas."
+          },
+          {
+            "type": "paragraph",
+            "text": "On ne sait pas encore si Nvidia prendrait une part du capital ou paierait ses commandes à l'avance."
+          }
+        ]
+      },
+      {
+        "title": "Google double le prix de Gemini 3.8 Flash pour les développeurs",
+        "summary": "Le tarif de lancement a pris fin le 31 décembre. Un million de tokens coûte désormais 1,50 dollar en entrée et 7,50 dollars en sortie.",
+        "source": "Google AI for Developers",
+        "url": "https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.8",
+        "published": "2027-01-01",
+        "tag": "business",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Depuis le 1er janvier, les entreprises qui intègrent Gemini 3.8 Flash à leurs logiciels paient deux fois plus cher. Le prix passe de 0,75 à 1,50 dollar par million de tokens envoyés, et de 3,75 à 7,50 dollars par million de tokens produits. Un token correspond à un fragment de mot."
+          },
+          {
+            "type": "paragraph",
+            "text": "La hausse était annoncée : la documentation de Google présentait le premier tarif comme une offre de lancement valable jusqu'au 31 décembre 2026. Selon le site mlq.ai, Gemini 3.6 Flash augmente dans les mêmes proportions."
+          },
+          {
+            "type": "heading",
+            "text": "Ce qu'il faut vérifier"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le changement concerne les développeurs qui paient à l'usage. Ceux qui ont fixé un plafond de dépenses ou un prix de vente à partir de l'ancien tarif ont intérêt à refaire leurs calculs."
+          }
+        ]
+      }
+    ],
+    "cyber": [
+      {
+        "title": "Permis et cartes d'identité : l'État confirme un vol de données chez France Titres",
+        "summary": "Les services en ligne sont suspendus et les sites publics du ministère de l'Intérieur ferment trois jours. Le pirate revendique 120 millions de lignes, un chiffre non confirmé.",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html",
+        "published": "2026-12-31",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "France Titres, l'ex-ANTS, gère les demandes de cartes d'identité, de passeports et de permis de conduire. Le ministre de l'Intérieur, Laurent Nuñez, avait d'abord parlé d'une intrusion sans vol de données. Le ministère a ensuite reconnu, le 31 décembre, une « compromission de données »."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le ministre a annoncé la fermeture pendant trois jours de tous les sites du ministère ouverts au public, le temps de les vérifier."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que contiendraient les fichiers"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le pirate, qui se fait appeler 0xRuby, affirme détenir 45 Go de données liées aux permis de conduire. Les extraits examinés par la presse contiennent des noms, des adresses, des dates de naissance, des téléphones et des e-mails. Franceinfo y a aussi trouvé des dizaines de copies de cartes d'identité et de passeports."
+          },
+          {
+            "type": "heading",
+            "text": "Une seule enquête pour quatre piratages"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le parquet de Paris soupçonne un « même acteur malveillant » d'avoir visé France Titres, l'Assemblée nationale, le cadastre et Parcoursup. Les quatre affaires sont réunies dans une enquête confiée à l'Office anti-cybercriminalité. Aucune arrestation n'a été annoncée."
+          },
+          {
+            "type": "paragraph",
+            "text": "En attendant, méfiez-vous des messages qui évoquent votre permis ou votre pièce d'identité, même s'ils contiennent des informations exactes sur vous."
+          }
+        ]
+      },
+      {
+        "title": "Parcoursup : le site d'information piraté, les dossiers des candidats épargnés selon le ministère",
+        "summary": "L'intrusion concerne des données de personnels et de prestataires. Le pirate revendique plus de deux millions de lignes.",
+        "source": "Ouest-France",
+        "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-apres-le-site-de-lassemblee-nationale-le-hackeur-oxruby-revendique-le-piratage-de-parcoursup-5e13c7ac-0517-11f2-9efb-48a3d252f214",
+        "published": "2026-12-31",
+        "tag": "cyberattaque",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le ministère de l'Enseignement supérieur a confirmé le 31 décembre le piratage du site public d'information de Parcoursup. Il va porter plainte. L'attaque est revendiquée par 0xRuby, le pseudonyme déjà associé aux piratages de l'Assemblée nationale et du cadastre."
+          },
+          {
+            "type": "paragraph",
+            "text": "D'après le ministère, les données touchées sont des noms, des prénoms et des e-mails professionnels d'agents et de prestataires. Le pirate dit lui-même ne pas avoir atteint la base qui contient les dossiers des candidats."
+          },
+          {
+            "type": "heading",
+            "text": "Quelles conséquences pour les lycéens"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le calendrier de la procédure ne change pas et la carte des formations reste accessible."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cette attaque est distincte de celle révélée en avril 2026, qui avait exposé les données de 705 000 candidats d'Occitanie."
+          }
+        ]
+      },
+      {
+        "title": "Datadog : un intrus a accédé à des clés techniques d'entreprises partenaires",
+        "summary": "L'éditeur de surveillance informatique met en cause les identifiants volés d'un employé. Les partenaires prévenus doivent remplacer leurs clés.",
+        "source": "The Star",
+        "url": "https://www.thestar.com.my/tech/tech-news/2027/01/01/hackers-breached-datadog-system-and-accessed-sensitive-data-the-information-reports",
+        "published": "2027-01-01",
+        "tag": "incident",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Datadog, dont les outils surveillent les serveurs et applications de nombreuses entreprises, a confirmé un incident révélé par The Information. Il concerne des comptes liés à son réseau de partenaires. Un « petit nombre » d'entre eux a été prévenu."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'intrus a pu consulter des clés d'API, des réglages de comptes, des noms d'utilisateur et des adresses e-mail. Une clé d'API fonctionne comme un mot de passe entre deux logiciels."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que l'on ne sait pas"
+          },
+          {
+            "type": "paragraph",
+            "text": "Datadog dit avoir coupé l'accès et n'avoir trouvé aucune modification des comptes. L'entreprise n'explique pas comment les identifiants de son employé ont fuité, ni si les clés ont été utilisées."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les partenaires contactés doivent renouveler les clés signalées et vérifier l'activité récente de leurs comptes."
+          }
+        ]
+      },
+      {
+        "title": "Fitness Park : des données d'adhérents exposées chez son prestataire Resamania",
+        "summary": "L'intrusion a été détectée le 28 décembre. L'enseigne parle d'une faible partie de ses clients, sans donner de chiffre.",
+        "source": "Fuites Infos",
+        "url": "https://fuitesinfos.fr/article/2026-12-31-fitness-park",
+        "published": "2026-12-31",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Fitness Park a prévenu des adhérents d'accès frauduleux au système de Resamania, le prestataire qui fournit son logiciel de gestion. Le nom, la date de naissance, les coordonnées et des informations d'abonnement sont concernés."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les données bancaires ne seraient pas touchées. L'enseigne ne précise pas si les informations ont été copiées ou seulement consultées. Les accès ont été coupés et l'enquête se poursuit."
+          },
+          {
+            "type": "heading",
+            "text": "Un secteur très visé"
+          },
+          {
+            "type": "paragraph",
+            "text": "Resamania avait déjà subi une fuite touchant plusieurs enseignes de sport. Hier, nous évoquions aussi le vol de coordonnées bancaires chez KeepCool et Neoness. Aucun lien n'est établi entre ces affaires."
+          },
+          {
+            "type": "paragraph",
+            "text": "Si vous êtes adhérent, méfiez-vous des messages réclamant un paiement ou une mise à jour de votre abonnement."
+          }
+        ]
+      },
+      {
+        "title": "Galeries Lafayette : les achats en ligne de clients exposés",
+        "summary": "Coordonnées, numéro de carte de fidélité et historique d'achats sont concernés. L'enseigne ne dit pas combien de clients sont touchés.",
+        "source": "Fuites Infos",
+        "url": "https://fuitesinfos.fr/article/2026-12-31-galeries-lafayette",
+        "published": "2026-12-31",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Les Galeries Lafayette ont écrit à des clients au sujet d'un incident de sécurité survenu le 29 décembre. Il touche les données liées aux commandes passées en ligne."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les informations concernées sont le nom, l'e-mail, le téléphone, les adresses de livraison et de facturation, le numéro de carte de fidélité et l'historique d'achats. Les coordonnées bancaires et les mots de passe ne le seraient pas."
+          },
+          {
+            "type": "heading",
+            "text": "Une cause inconnue"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le message n'indique ni l'origine de l'incident, ni si les données ont été copiées."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le risque principal est l'arnaque au faux colis ou au faux service client, crédible si elle cite un achat réel. Passez par le site officiel plutôt que par un lien reçu."
+          }
+        ]
+      }
+    ],
+    "ia_cyber_risques": [
+      {
+        "title": "Sécurité de l'IA : les géants du secteur auraient recruté des contrôleurs extérieurs",
+        "summary": "Un responsable américain affirme qu'ils ont respecté l'échéance du 31 décembre fixée avec la Maison-Blanche. Les noms des contrôleurs ne sont pas publics.",
+        "source": "Semafor",
+        "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+        "published": "2026-12-31",
+        "tag": "régulation",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Jay Clayton, directeur du renseignement national américain, a déclaré à Semafor que les signataires de l'accord de la Maison-Blanche sur la superintelligence avaient tenu leur première échéance. Chacun devait créer une équipe interne de contrôle et choisir une société extérieure pour surveiller son travail de sécurité."
+          },
+          {
+            "type": "paragraph",
+            "text": "Huit entreprises sont citées : OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon et Microsoft."
+          },
+          {
+            "type": "heading",
+            "text": "Un engagement sans sanction"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'accord est volontaire et ne prévoit aucune pénalité. Selon plusieurs médias, aucune entreprise n'a rendu public le nom de son contrôleur. On ignore aussi ce que ces sociétés pourront examiner et ce qui se passera si elles découvrent un problème grave."
+          },
+          {
+            "type": "paragraph",
+            "text": "La prochaine étape est fixée au 31 janvier 2027, avec des règles minimales de sécurité interne et des comités de contrôle indépendants."
+          }
+        ]
+      },
+      {
+        "title": "New York et le Colorado appliquent leurs lois sur l'IA depuis le 1er janvier",
+        "summary": "New York impose de signaler un incident grave sous 72 heures. Le Colorado encadre les chatbots et les décisions prises avec l'aide d'un algorithme.",
+        "source": "Morrison Foerster",
+        "url": "https://www.mofo.com/resources/insights/261202-us-ai-laws-2027-regulatory-calendar",
+        "published": "2026-12-02",
+        "tag": "régulation",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Deux États américains commencent l'année avec de nouvelles règles. À New York, le RAISE Act vise les développeurs des modèles d'IA les plus puissants. Dans le Colorado, deux textes portent sur des usages plus quotidiens."
+          },
+          {
+            "type": "heading",
+            "text": "New York : 72 heures pour signaler un incident"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les développeurs concernés doivent déclarer tout incident de sécurité critique sous 72 heures, ou sous 24 heures en cas de danger imminent pour des personnes. Ceux qui réalisent plus de 500 millions de dollars de revenus annuels doivent aussi publier leurs règles de sécurité. L'amende peut atteindre 1 million de dollars, puis 3 millions en cas de récidive."
+          },
+          {
+            "type": "heading",
+            "text": "Colorado : chatbots et décisions automatisées"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les chatbots ouverts au public doivent indiquer qu'ils sont des IA, protéger les mineurs et orienter vers une aide les personnes en détresse. Un second texte donne des droits aux personnes visées par une décision importante prise avec un algorithme, dont une explication et un réexamen par un humain."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pour ce second texte, le procureur général du Colorado aurait promis trois mois de tolérance après l'entrée en vigueur des règles d'application, prévue le 14 janvier."
+          }
+        ]
+      },
+      {
+        "title": "Licenciements chez Meta : la justice refuse de réintégrer 25 salariés qui mettent en cause l'IA",
+        "summary": "Le juge estime qu'ils n'ont pas prouvé avoir été choisis par un algorithme. Il ne rejette pas leurs accusations pour autant.",
+        "source": "Latin Times",
+        "url": "https://www.latintimes.com/judge-rejects-former-meta-employees-ai-layoff-bid-603757",
+        "published": "2026-12-30",
+        "tag": "justice",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le juge fédéral californien William Orrick a refusé le 30 décembre de rendre provisoirement leur poste à 25 anciens salariés de Meta. Ils ont perdu leur emploi dans le plan de mai 2026, qui a touché environ 8 000 personnes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ils affirment que Meta a utilisé des outils d'IA pour classer les employés, à partir notamment de l'activité de leur clavier et de leur écran. Ce système aurait désavantagé les personnes handicapées ou en congé protégé. Meta répond que les choix ont été faits par des responsables humains."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que dit la décision"
+          },
+          {
+            "type": "paragraph",
+            "text": "Pour le juge, les éléments présentés soulèvent des questions sur l'usage possible de l'IA dans l'évaluation des salariés. Mais ils ne montrent pas que les plaignants ont été sélectionnés à cause de leurs congés. Les pertes de salaire pourraient en outre être compensées plus tard."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'affaire continue devant des arbitres privés, comme le prévoient les contrats de Meta."
+          }
+        ]
+      },
+      {
+        "title": "Suite du vol de code chez Google : le FBI enquêterait sur le piratage de Gemini",
+        "summary": "L'information vient du Financial Times et le FBI refuse de la commenter. Aucun pays ni groupe n'a été désigné.",
+        "source": "LBC",
+        "url": "https://www.lbc.co.uk/article/fbi-investigating-theft-of-google-ai-tools-5Hjdq2y_2/",
+        "published": "2026-12-30",
+        "tag": "incident",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le FBI enquête sur le vol de code de Gemini 4 Hydrogen et Gemini 4 Carbon, selon le Financial Times. Le service n'a ni confirmé ni démenti. Google avait révélé le 29 décembre cette intrusion, survenue les 24 et 25 décembre, et dit coopérer avec les forces de l'ordre."
+          },
+          {
+            "type": "heading",
+            "text": "Peut-on recréer Gemini avec ce code ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce serait « difficile », selon une source proche de l'enquête citée par le journal. Un modèle dépend surtout de ses poids, c'est-à-dire de ce qu'il a appris pendant l'entraînement."
+          },
+          {
+            "type": "paragraph",
+            "text": "Google ne dit toujours pas clairement si ces poids ont été copiés. L'entreprise a jugé l'incident assez important pour le signaler au gendarme boursier américain."
+          }
+        ]
+      }
+    ],
+    "rgpd": [
+      {
+        "title": "Californie : les navigateurs doivent proposer un bouton contre la vente de données",
+        "summary": "La règle s'applique depuis le 1er janvier. Dans Chrome et Safari, l'option existe ou arrive, mais elle est désactivée par défaut.",
+        "source": "Engadget",
+        "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+        "published": "2026-12-31",
+        "tag": "réglementation",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La loi californienne AB 566, dite « Opt Me Out Act », oblige les éditeurs de navigateurs à intégrer un réglage simple pour refuser la vente et le partage de ses données. Une fois activé, le navigateur transmet ce refus à chaque site visité."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les sites soumis à la loi californienne sur les données devaient déjà respecter ce signal. La nouveauté est que les grands navigateurs doivent désormais permettre de l'envoyer, sans extension à installer."
+          },
+          {
+            "type": "heading",
+            "text": "Où trouver l'option"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple a ajouté le réglage « Global Privacy Control » dans Safari 27.3. Google le déploie progressivement dans Chrome 157, pour les profils qu'il situe en Californie. Firefox le propose déjà, tandis que Brave et DuckDuckGo l'activent d'office."
+          },
+          {
+            "type": "paragraph",
+            "text": "La loi n'impose pas que l'option soit active par défaut. Elle n'a pas non plus d'effet automatique en Europe, où le RGPD et les règles sur les cookies reposent sur une autre logique : le consentement préalable."
+          }
+        ]
+      },
+      {
+        "title": "États-Unis : le Delaware étend sa loi sur les données à des entreprises plus petites",
+        "summary": "Depuis le 1er janvier, 10 000 consommateurs suffisent pour être concerné, contre 35 000 auparavant. Les adolescents sont aussi mieux protégés.",
+        "source": "OneTrust",
+        "url": "https://www.onetrust.com/blog/delaware-hb-380-amendments-what-changes-under-the-dpdpa-in-2027/",
+        "published": "2027-01-01",
+        "tag": "réglementation",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le Delaware durcit sa loi sur les données personnelles avec un texte signé le 2 septembre 2026, le HB 380. Une entreprise est désormais concernée dès qu'elle traite les données de 10 000 habitants de l'État, hors simples paiements."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le seuil tombe à 5 000 personnes si l'entreprise tire plus de 20 % de ses revenus de la vente de données."
+          },
+          {
+            "type": "heading",
+            "text": "Ce qui change aussi"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les informations sensibles déduites d'autres données sont maintenant couvertes : deviner l'état de santé d'une personne à partir de ses achats, par exemple. Les 13-17 ans bénéficient de protections supplémentaires, et les entreprises doivent mieux vérifier les tiers à qui elles transmettent des données."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cette réforme s'ajoute aux nouvelles lois de Louisiane et d'Oklahoma, présentées dans notre édition d'hier."
+          }
+        ]
+      },
+      {
+        "title": "Réforme du RGPD : Max Schrems alerte sur un affaiblissement des droits des Européens",
+        "summary": "Le militant craint que certaines données de pistage échappent au règlement. Le projet européen « Digital Omnibus » n'est pas encore adopté.",
+        "source": "heise online",
+        "url": "https://www.heise.de/en/news/40C3-Data-privacy-could-get-swept-up-in-the-omnibus-11572168.html",
+        "published": "2026-12-27",
+        "tag": "politique",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le fondateur de l'association noyb est intervenu le 27 décembre au congrès de hackers 40C3, en Allemagne. Il y a critiqué le « Digital Omnibus », un projet européen qui modifierait notamment le RGPD."
+          },
+          {
+            "type": "heading",
+            "text": "Deux points contestés"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le premier concerne les données pseudonymisées, comme les identifiants de pistage ou d'appareil. Si elles sortaient du RGPD, les entreprises pourraient les exploiter bien plus librement."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le second porte sur l'entraînement des IA, qui bénéficierait de larges exceptions. Selon Max Schrems, des données accumulées pendant des décennies pourraient être réutilisées sans réelle obligation d'informer les personnes."
+          },
+          {
+            "type": "heading",
+            "text": "Où en est le texte"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les États membres ont fixé leur position, mais le Parlement européen n'a pas encore arrêté la sienne. Les autorités européennes de protection des données ont elles aussi rejeté plusieurs des changements proposés, selon noyb."
+          }
+        ]
+      }
+    ]
+  }
+}
