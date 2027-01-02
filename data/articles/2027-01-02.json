@@ -1,0 +1,558 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T05:45:19Z",
+  "categories": {
+    "ia": [
+      {
+        "title": "Arcee AI publie Neo-Flash et Neo-Lite, deux grands modèles ouverts",
+        "summary": "Les deux modèles comptent 426 et 206 milliards de paramètres et sont téléchargeables depuis le 1er janvier. Ce sont des versions brutes, pas encore adaptées à la conversation.",
+        "source": "AlphaSignal",
+        "url": "https://alphasignal.ai/news/arcee-releases-neo-flash-a-426b-sparse-model-that-loops-layers-3-times",
+        "published": "2027-01-01",
+        "tag": "lancement",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La société américaine Arcee AI a publié le 1er janvier les poids de Neo-Flash-Base et de Neo-Lite-Base sur la plateforme Hugging Face. Le premier compte 426 milliards de paramètres, mais n'en active qu'environ 7 milliards à chaque calcul. Le second en compte 206 milliards, dont environ 4 milliards actifs."
+          },
+          {
+            "type": "heading",
+            "text": "Des couches réutilisées trois fois"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les deux modèles font passer l'information trois fois dans leurs couches centrales. Ils peuvent traiter jusqu'à 512 000 tokens à la fois, le token étant un petit morceau de texte."
+          },
+          {
+            "type": "paragraph",
+            "text": "Neo-Lite a été entraîné sur 65 000 milliards de tokens. Arcee présente ce volume comme le plus élevé rendu public pour un modèle ouvert."
+          },
+          {
+            "type": "heading",
+            "text": "Pas encore un assistant"
+          },
+          {
+            "type": "paragraph",
+            "text": "Il s'agit de modèles « de base » : ils complètent du texte, mais n'ont pas appris à suivre des consignes. Arcee annonce des versions adaptées et un rapport technique. Les performances avancées viennent de l'entreprise et n'ont pas été vérifiées de façon indépendante."
+          }
+        ]
+      },
+      {
+        "title": "Nvidia prépare un modèle Nemotron de 2 000 milliards de paramètres pour 2027",
+        "summary": "Un chercheur du groupe a évoqué ce futur modèle phare dans une interview. Nvidia ne l'a pas annoncé officiellement et aucune date précise n'est connue.",
+        "source": "TrendForce",
+        "url": "https://www.trendforce.com/news/2026/12/30/news-nvidia-eyes-2-trillion-parameter-ai-model-for-2027-taiwans-suppliers-from-tsmc-to-foxconn-could-benefit",
+        "published": "2026-12-30",
+        "tag": "recherche",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "George Grigorev, chercheur chez Nvidia, a indiqué que l'entreprise développe un modèle Nemotron d'environ 2 000 milliards de paramètres. Environ 100 milliards seraient utilisés à chaque calcul, soit 5 % du total."
+          },
+          {
+            "type": "paragraph",
+            "text": "Il a parlé d'une sortie dans le courant de 2027. Certains médias évoquent la fin de l'année, mais le chercheur n'a pas donné de mois."
+          },
+          {
+            "type": "heading",
+            "text": "Un fabricant de puces qui conçoit aussi des modèles"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nvidia vend surtout les processeurs qui font tourner l'IA, mais développe aussi sa propre famille de modèles, Nemotron. Selon George Grigorev, l'équipe cherche avant tout un modèle efficace sur la prochaine génération de matériel."
+          },
+          {
+            "type": "paragraph",
+            "text": "Aucun résultat de test n'a été publié pour ce modèle. Ses caractéristiques peuvent donc encore changer."
+          }
+        ]
+      },
+      {
+        "title": "États-Unis : le régulateur aérien pourra acheter jusqu'à 10 % d'une start-up d'IA",
+        "summary": "La FAA a obtenu une option sur Air Space Intelligence, dont le logiciel aide à gérer le trafic aérien. Elle est aussi le client et l'autorité de contrôle de cette entreprise.",
+        "source": "The Hill",
+        "url": "https://thehill.com/policy/transportation/6311124-faa-signs-ai-startup-deal/",
+        "published": "2026-12-31",
+        "tag": "business",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La FAA, l'agence américaine de l'aviation civile, a signé le 31 décembre un accord avec Air Space Intelligence. Cette start-up de Boston développe un logiciel d'IA pour la gestion du trafic aérien. L'accord permet à l'État d'acquérir jusqu'à 10 % du capital."
+          },
+          {
+            "type": "paragraph",
+            "text": "Il s'agit d'une option : la FAA n'a rien payé au départ et n'est pas obligée d'acheter. L'entreprise avait été valorisée 3 milliards de dollars en octobre."
+          },
+          {
+            "type": "heading",
+            "text": "Un contrat de 875 millions de dollars"
+          },
+          {
+            "type": "paragraph",
+            "text": "Air Space Intelligence a remporté en juin un contrat de douze ans avec la FAA, d'une valeur maximale de 875 millions de dollars. Il porte sur un outil appelé SMART."
+          },
+          {
+            "type": "heading",
+            "text": "Un possible conflit d'intérêts"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'agence pourrait devenir actionnaire d'une société qu'elle paie et qu'elle surveille. Un contrôleur aérien a par ailleurs signalé que le déploiement rapide de SMART avait semé la confusion. La FAA répond que l'outil ne remplace pas les contrôleurs, qui gardent la décision finale."
+          }
+        ]
+      },
+      {
+        "title": "Ariane remplace la Dinum et devient l'autorité de l'État pour l'IA",
+        "summary": "La nouvelle structure existe depuis le 1er janvier. Elle pourra imposer des outils numériques communs aux ministères.",
+        "source": "Weka",
+        "url": "https://www.weka.fr/actualite/administration/article/numerique-la-dinum-est-morte-vive-ariane-231777/",
+        "published": "2026-12-07",
+        "tag": "institution",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La Direction interministérielle du numérique (Dinum) a laissé la place le 1er janvier à Ariane, l'« Autorité de référence de l'intelligence artificielle et du numérique de l'État ». Le changement était prévu par un décret paru au Journal officiel le 27 novembre 2026."
+          },
+          {
+            "type": "heading",
+            "text": "Ce qui change pour les ministères"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ariane est rattachée au Premier ministre. Elle peut rendre obligatoires des outils partagés entre les ministères et examine les grands projets numériques de l'État, y compris ceux qui utilisent l'IA."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les systèmes classifiés ne relèvent pas de sa compétence."
+          },
+          {
+            "type": "heading",
+            "text": "Une deuxième direction pour les usages"
+          },
+          {
+            "type": "paragraph",
+            "text": "Un autre décret crée la Direction interministérielle de la transformation et des services publics. Elle accompagnera les ministères dans leurs usages de l'IA, tandis qu'Ariane s'occupera du socle technique."
+          }
+        ]
+      }
+    ],
+    "cyber": [
+      {
+        "title": "Michelin touché par une cyberattaque, une partie de ses systèmes isolée",
+        "summary": "Le fabricant de pneus a confirmé l'incident le 1er janvier. Il prévient que certains services peuvent être perturbés, sans dire si des données ont été volées.",
+        "source": "Ouest-France",
+        "url": "https://www.ouest-france.fr/societe/cyberattaque/les-systemes-informatiques-de-michelin-victimes-dune-cyberattaque-8db3988c-0604-11f2-8d15-f9bf5d599aa3",
+        "published": "2027-01-01",
+        "tag": "cyberattaque",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Michelin a annoncé le 1er janvier, dans un communiqué, qu'un incident de cybersécurité touche une partie de ses systèmes informatiques. Le groupe a précisé à l'AFP l'avoir détecté le dimanche 27 décembre, tard dans la soirée."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les systèmes concernés ont été isolés. Selon Michelin, ces mesures peuvent perturber certaines applications et affecter ses services."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que l'on ne sait pas encore"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le groupe n'indique ni l'origine de l'attaque, ni les pays ou les sites touchés, ni la date d'un retour à la normale. Il n'a pas dit s'il s'agissait d'un rançongiciel, un logiciel qui bloque les systèmes pour réclamer de l'argent."
+          },
+          {
+            "type": "paragraph",
+            "text": "Michelin est aussi client de Basware, un prestataire de facturation piraté en décembre. Aucun lien entre les deux affaires n'a été confirmé."
+          }
+        ]
+      },
+      {
+        "title": "iPhone : des sites piratés tentent de voler les sessions de connexion",
+        "summary": "L'outil d'attaque d0wnp0ur vise les versions 27.0 à 27.2.1 d'iOS. Il suffit d'ouvrir une page piégée, mais la mise à jour bloque l'attaque.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+        "published": "2027-01-01",
+        "tag": "faille",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Les sociétés iVerify et Report URI ont décrit le 31 décembre un nouvel outil d'attaque contre les iPhone, nommé d0wnp0ur. Il a été trouvé sur des sites web piratés et cherche à voler les cookies de session, ces fichiers qui vous gardent connecté à vos comptes."
+          },
+          {
+            "type": "paragraph",
+            "text": "La victime n'a rien à télécharger : ouvrir la page peut suffire."
+          },
+          {
+            "type": "heading",
+            "text": "Une attaque encore peu fiable"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans les essais d'iVerify, l'outil n'a fonctionné que 3 fois sur 21, sur un iPhone virtuel. L'entreprise n'a confirmé aucun piratage réussi en dehors de son laboratoire."
+          },
+          {
+            "type": "heading",
+            "text": "Que faire ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "La principale faille, CVE-2026-132519, a été corrigée par Apple le 14 décembre dans iOS 27.3. iVerify conseille d'installer iOS ou iPadOS 27.3.1, ou une version plus récente. Les iPad qui ne prennent pas en charge la version 27 doivent passer à iPadOS 26.7.4."
+          },
+          {
+            "type": "paragraph",
+            "text": "Si vous avez visité un site suspect avant la mise à jour, déconnectez-vous de vos comptes importants, puis reconnectez-vous."
+          }
+        ]
+      },
+      {
+        "title": "Sellsy : les IBAN de ses clients exposés, la plateforme coupée jusqu'au 4 janvier",
+        "summary": "Un intrus a accédé à un environnement de test du logiciel français de facturation. Le nombre d'entreprises touchées n'est pas connu.",
+        "source": "Cyberattaque.org",
+        "url": "https://www.cyberattaque.org/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quatre-jours/",
+        "published": "2027-01-01",
+        "tag": "fuite de données",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Sellsy, un logiciel français de facturation et de gestion commerciale, a prévenu ses clients d'un accès non autorisé détecté le 30 décembre. L'intrusion a visé un environnement de test, séparé du service utilisé au quotidien."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les données exposées comprennent l'IBAN, le BIC et le nom de la banque des entreprises clientes, ainsi que des informations de prélèvement. Selon Sellsy, les coordonnées bancaires des clients et fournisseurs enregistrées par ces entreprises ne sont pas concernées."
+          },
+          {
+            "type": "heading",
+            "text": "Un service suspendu"
+          },
+          {
+            "type": "paragraph",
+            "text": "La plateforme est fermée le temps des vérifications. La reprise des principaux services est prévue le lundi 4 janvier, si les contrôles sont terminés."
+          },
+          {
+            "type": "heading",
+            "text": "Les précautions à prendre"
+          },
+          {
+            "type": "paragraph",
+            "text": "Surveillez les prélèvements sur le compte concerné. Vérifiez par téléphone toute demande de paiement inhabituelle ou tout changement de RIB, et méfiez-vous d'un message qui vous demanderait de « réactiver » votre compte Sellsy."
+          }
+        ]
+      },
+      {
+        "title": "Ministère du Logement : un pirate dit vendre les données de 13,3 millions de personnes",
+        "summary": "0xRuby affirme détenir des dossiers de demande de logement social. Le ministère n'a pas confirmé et les chiffres ne sont pas vérifiés.",
+        "source": "Fuites Infos",
+        "url": "https://fuitesinfos.fr/article/2027-01-01-ministere-de-la-ville-et-du-logement",
+        "published": "2027-01-01",
+        "tag": "revendication",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le pirate 0xRuby a mis en vente le 1er janvier, sur un forum cybercriminel, des fichiers qu'il attribue au ministère de la Ville et du Logement. Il revendique environ 1,45 milliard d'enregistrements, qui concerneraient 13,3 millions de personnes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ces chiffres viennent du vendeur. Une même personne pourrait y apparaître plusieurs fois, et nous n'avons trouvé aucune confirmation publique du ministère."
+          },
+          {
+            "type": "heading",
+            "text": "Des informations sensibles"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les fichiers contiendraient des demandes de logement social, des revenus, des montants de loyers et d'aides, des adresses et des numéros de téléphone. Le site Cyberattaque.org dit avoir vu un échantillon avec des noms, des coordonnées et des dates de naissance."
+          },
+          {
+            "type": "heading",
+            "text": "Attention aux faux messages"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le même pseudonyme est associé aux piratages récents de France Titres, du cadastre, de l'Assemblée nationale et de Parcoursup. Si l'on vous contacte au sujet de votre dossier de logement, rappelez vous-même l'organisme à son numéro officiel."
+          }
+        ]
+      },
+      {
+        "title": "Suite des piratages de 0xRuby : le site de Bourges attaqué pour viser le ministre de l'Intérieur",
+        "summary": "La page d'accueil interpellait Laurent Nuñez, originaire de la ville. Bourges a porté plainte et cherche à savoir si des données ont été volées.",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-ville-de-bourges-a-porte-plainte-apres-le-piratage-de-son-site-internet_8352509.html",
+        "published": "2027-01-01",
+        "tag": "cyberattaque",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le site de la ville de Bourges a été piraté dans la nuit du 31 décembre au 1er janvier. Un message en anglais, signé 0xRuby, s'adressait à Laurent Nuñez et lui demandait s'il avait grandi là."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les agents d'astreinte ont coupé l'accès au site. Il était toujours inaccessible vendredi et la ville a porté plainte."
+          },
+          {
+            "type": "heading",
+            "text": "Des données volées ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Une vérification est en cours. Le pirate affirme qu'il ne vendra ni ne publiera de données, et aucun vol n'est confirmé."
+          },
+          {
+            "type": "heading",
+            "text": "Une série d'attaques contre l'État"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le parquet de Paris soupçonne un même auteur d'avoir piraté France Titres, l'Assemblée nationale, le cadastre et Parcoursup. Par précaution, le fisc a aussi fermé impots.gouv.fr jusqu'au lundi 4 janvier au matin. Il assure que ce site n'a pas été attaqué."
+          }
+        ]
+      },
+      {
+        "title": "Suite de la faille HaloPSA : les agences américaines ont jusqu'au 3 janvier pour la corriger",
+        "summary": "La CISA confirme que Halo2Shell est exploitée. Les entreprises qui hébergent elles-mêmes ce logiciel sont les plus exposées.",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+        "published": "2027-01-01",
+        "tag": "faille critique",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La CISA, l'agence américaine de cybersécurité, a ajouté le 31 décembre la faille CVE-2026-160777 à sa liste des failles exploitées. Les administrations fédérales civiles ont trois jours pour agir, en plein week-end du Nouvel An."
+          },
+          {
+            "type": "paragraph",
+            "text": "Surnommée Halo2Shell, elle touche HaloPSA, un logiciel de gestion de tickets utilisé par des prestataires informatiques. Un attaquant peut obtenir des droits d'administrateur sans mot de passe. Sa gravité est notée 9,3 sur 10."
+          },
+          {
+            "type": "heading",
+            "text": "Qui doit agir ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les attaques visent les installations gérées par les clients eux-mêmes et non mises à jour. Les versions corrigées signalées sont la 2.250.115 (stable) et la 2.264.9 (bêta). Selon un média spécialisé, les versions hébergées par l'éditeur ont été corrigées le 28 décembre."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'échéance ne s'impose qu'aux administrations américaines, mais l'urgence est la même pour toutes les entreprises concernées."
+          }
+        ]
+      }
+    ],
+    "ia_cyber_risques": [
+      {
+        "title": "Suite de la loi sur les puces d'IA : les nouvelles limites vers la Chine entrent en vigueur",
+        "summary": "Le texte est devenu loi sans la signature de Donald Trump. Pékin promet des contre-mesures, mais n'en a annoncé aucune.",
+        "source": "Particle",
+        "url": "https://particle.news/story/us-export-controls-on-advanced-chips-take-effect-after-trump-declines-to-sign",
+        "published": "2027-01-01",
+        "tag": "régulation",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La loi américaine sur le contrôle des exportations de puces est entrée en vigueur en ce début d'année. Donald Trump ne l'a ni signée ni bloquée, ce qui a suffi à la rendre applicable. La plupart des médias retiennent la date du 1er janvier, d'autres celle du 2."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que prévoit le texte"
+          },
+          {
+            "type": "paragraph",
+            "text": "La loi limite la vente à la Chine des puces d'IA les plus avancées et des machines qui servent à les fabriquer. L'amende civile maximale passe de 300 000 dollars à 1,2 million de dollars par infraction."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le ministère américain du Commerce doit encore fixer les détails d'application, qui détermineront les produits réellement bloqués."
+          },
+          {
+            "type": "heading",
+            "text": "La réaction chinoise"
+          },
+          {
+            "type": "paragraph",
+            "text": "Pékin avait promis de répondre avec fermeté. Selon Reuters, le pays étudiait à la fin décembre de nouvelles restrictions sur les terres rares, des métaux essentiels à l'électronique. Aucune mesure n'a été annoncée à ce stade."
+          }
+        ]
+      },
+      {
+        "title": "Suite de l'affaire Claude Desktop : des utilisateurs poursuivent Anthropic en justice",
+        "summary": "Ils reprochent à l'éditeur d'avoir inspecté leurs ordinateurs sans accord. Anthropic parle d'un test antifraude, arrêté depuis.",
+        "source": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+        "published": "2026-12-31",
+        "tag": "procès",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Deux abonnés à Claude ont déposé une plainte le 30 décembre devant un tribunal fédéral de Californie. Ils veulent la transformer en action collective. Le site MLQ.ai compte désormais trois procédures de ce type contre Anthropic."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que dit la plainte"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les plaignants affirment que des mises à jour de Claude Desktop ont installé un module caché, Umber Finch, qui examinait leur ordinateur sans leur consentement. Ils le comparent à un logiciel espion et demandent des dommages et intérêts."
+          },
+          {
+            "type": "heading",
+            "text": "La réponse d'Anthropic"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'entreprise évoque un test de prévention de la fraude, mené du 15 au 27 décembre sur moins de 10 % des comptes. Elle reconnaît que le code allait plus loin que nécessaire, et dit l'avoir retiré et avoir supprimé les données."
+          },
+          {
+            "type": "paragraph",
+            "text": "Aucun juge ne s'est encore prononcé sur les faits, ni sur la possibilité d'une action collective."
+          }
+        ]
+      },
+      {
+        "title": "OpenAI : l'application Codex envoyait du code malgré le refus des utilisateurs",
+        "summary": "Le bug remonte à juin et touchait des modifications non enregistrées dans Git. OpenAI a désactivé la fonction en cause.",
+        "source": "DailyAI",
+        "url": "https://dailyai.com/2026/12/openai-codex-app-sent-code-analytics-off/",
+        "published": "2026-12-31",
+        "tag": "incident",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "OpenAI a reconnu le 31 décembre que son application de bureau Codex, destinée aux développeurs, envoyait des morceaux de code à ses serveurs. Cela se produisait même quand l'utilisateur avait désactivé la collecte de statistiques."
+          },
+          {
+            "type": "heading",
+            "text": "Un réglage ignoré"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le problème vient d'une version publiée en juin. Une partie du programme ne vérifiait pas le choix de l'utilisateur. Les envois pouvaient contenir des modifications en cours et de nouveaux fichiers, jusqu'à environ 1 Mo par requête."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lors d'un test, de fausses clés d'accès placées dans le code ont bien été transmises. De vrais secrets ont donc pu partir de la même façon."
+          },
+          {
+            "type": "heading",
+            "text": "La réponse d'OpenAI"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tibo Sottiaux, responsable de Codex, a parlé d'une erreur regrettable. Il promet un audit de l'application et une liste des données collectées. OpenAI affirme que le refus de l'entraînement des modèles a été respecté."
+          },
+          {
+            "type": "paragraph",
+            "text": "Si vous utilisez Codex, mettez l'application à jour et remplacez les clés d'accès qui ont pu figurer dans du code non enregistré."
+          }
+        ]
+      }
+    ],
+    "rgpd": [
+      {
+        "title": "Anthropic a transmis par erreur des titres de conversations Claude à un prestataire",
+        "summary": "L'envoi à la société antifraude Sift a duré de juin 2024 à décembre 2026. Des données de localisation sont aussi concernées sur mobile.",
+        "source": "Quartz",
+        "url": "https://qz.com/anthropic-apologizes-claude-chat-titles-location-data-sift-010127",
+        "published": "2027-01-01",
+        "tag": "vie privée",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Anthropic a présenté ses excuses pour avoir envoyé à Sift, un prestataire de lutte contre la fraude, les titres de conversations, de projets et de documents créés avec Claude. L'entreprise parle d'un envoi involontaire, qui a duré deux ans et demi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Toutes les formules sont concernées, sur le web et dans l'application de bureau. Un titre peut suffire à révéler un sujet personnel ou professionnel."
+          },
+          {
+            "type": "heading",
+            "text": "La localisation aussi"
+          },
+          {
+            "type": "paragraph",
+            "text": "Sur mobile, Sift a pu recueillir la position de l'appareil si l'utilisateur avait autorisé l'application à y accéder. Cela vise les versions publiées entre septembre 2025 et juillet 2026."
+          },
+          {
+            "type": "heading",
+            "text": "Et maintenant ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Anthropic dit travailler avec Sift à la suppression des données. Le prestataire affirme ne pas avoir utilisé les titres pour entraîner ses modèles. Le directeur technique, Rahul Patil, promet un audit de tous les prestataires."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'API et Claude Code dans le terminal ne sont pas touchés, selon l'entreprise. Cette affaire est distincte du module Umber Finch, révélé quelques jours plus tôt."
+          }
+        ]
+      },
+      {
+        "title": "Californie : les téléphones et ordinateurs doivent transmettre la tranche d'âge aux applications",
+        "summary": "La règle s'applique depuis le 1er janvier. L'âge est simplement déclaré, sans pièce d'identité.",
+        "source": "Startup Fortune",
+        "url": "https://startupfortune.com/california-apps-must-now-ask-apple-and-google-for-users-age-brackets",
+        "published": "2027-01-01",
+        "tag": "législation",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Une nouvelle loi californienne, l'AB 1043, s'applique depuis le 1er janvier. Lors de la création d'un compte, le système de l'appareil doit demander l'âge ou la date de naissance de l'utilisateur. Apple et Google figurent parmi les principales entreprises concernées."
+          },
+          {
+            "type": "heading",
+            "text": "Une tranche d'âge, pas une date de naissance"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les applications reçoivent seulement une catégorie : moins de 13 ans, 13 à 15 ans, 16 à 17 ans, ou 18 ans et plus. Elles doivent demander cette information au téléchargement et au premier lancement."
+          },
+          {
+            "type": "paragraph",
+            "text": "La loi n'exige pas de pièce d'identité. L'âge déclaré peut donc être faux."
+          },
+          {
+            "type": "heading",
+            "text": "Un délai pour l'existant"
+          },
+          {
+            "type": "paragraph",
+            "text": "Une période de transition court jusqu'au 1er juillet 2027 pour les appareils et applications déjà sur le marché. Google interdit d'utiliser cette information pour la publicité ou le profilage."
+          }
+        ]
+      },
+      {
+        "title": "États-Unis : le New Hampshire interdit la vente des données personnelles des enfants",
+        "summary": "L'interdiction est en vigueur depuis le 1er janvier. Elle complète la loi de l'État sur la vie privée.",
+        "source": "New Hampshire General Court",
+        "url": "https://gc.nh.gov/bill_Status/pdf.aspx?id=33954&q=billVersion",
+        "published": "2026-06-19",
+        "tag": "législation",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Le New Hampshire interdit depuis le 1er janvier aux entreprises soumises à sa loi sur la vie privée de vendre les données personnelles d'un enfant. Le texte, HB 1460, avait été promulgué le 19 juin 2026."
+          },
+          {
+            "type": "heading",
+            "text": "Qui est concerné ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Selon les analyses publiées, la loi reprend la définition fédérale de l'enfant, soit une personne de moins de 13 ans. Les entreprises trop petites pour relever de la loi générale de l'État ne sont pas visées."
+          },
+          {
+            "type": "heading",
+            "text": "Comment la règle est-elle appliquée ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le contrôle revient au ministère de la Justice de l'État. Les familles ne peuvent pas poursuivre elles-mêmes une entreprise sur la base de ce texte."
+          },
+          {
+            "type": "paragraph",
+            "text": "D'autres États américains ont renforcé leurs règles à la même date. Il n'existe toujours pas de loi fédérale générale sur les données personnelles, comparable au RGPD européen."
+          }
+        ]
+      }
+    ]
+  }
+}
